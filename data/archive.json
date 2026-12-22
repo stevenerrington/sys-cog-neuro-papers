@@ -40,8 +40,8 @@
 "predictive coding",
 "Predictive coding",
 "single-neuron",
-"auditory",
 "Auditory",
+"auditory",
 "macaque",
 "Humans"
 ],
@@ -87,15 +87,15 @@
 "computational model",
 "auditory memor",
 "vocalization",
-"Songbirds",
 "sequences",
+"Songbirds",
 "memories",
 "auditory",
 "cooling",
-"speech",
-"humans",
 "recall",
-"memory"
+"speech",
+"memory",
+"humans"
 ],
 "breakdown": {
 "auditory": 7.5,
@@ -194,10 +194,10 @@
 "syntactic",
 "listening",
 "acoustic",
-"speech",
-"Prosod",
-"Syntax",
 "prosod",
+"speech",
+"Syntax",
+"Prosod",
 "syntax",
 "MEG"
 ],
@@ -239,9 +239,9 @@
 "auditory",
 "hearing",
 "speech",
-"sounds",
-"adults",
 "memory",
+"adults",
+"sounds",
 "sound"
 ],
 "breakdown": {
@@ -288,61 +288,14 @@
 "sequential",
 "sequences",
 "sequence",
-"macaque",
 "monkeys",
 "spiking",
+"macaque",
 "memory"
 ],
 "breakdown": {
 "memory": 0.7,
 "sequences": 7.8
-}
-},
-"doi:10.1016/j.cognition.2026.106786": {
-"id": "doi:10.1016/j.cognition.2026.106786",
-"doi": "10.1016/j.cognition.2026.106786",
-"pmid": "43067298",
-"title": "A free energy principle account of musical valence, arousal, and emotionality.",
-"authors": "Ishida K, Nittono H.",
-"abstract": "Musical emotions appear to be evoked through predictions about upcoming sounds. Some studies have proposed that based on the free energy (FE) principle, which posits that the human perceives so as to minimize FE, (variational) FE dynamics are related to emotion elicitation under predictive processing. The present study investigated whether musical emotions are elicited by the realization of an expected reduction in FE through a subsequent smaller prediction error that occurs during perceptual inferences while listening to music. In a four-chord progression, the degree of expected FE reduction (larger/smaller) and subsequent prediction error size (larger/smaller) were manipulated at the third and fourth positions, respectively. In an online experiment, 200 participants rated their valence, arousal, and emotionality (a state of being emotionally engaged) upon hearing the third and fourth chords. Afterward, they clicked on a body-map region corresponding to the bodily location where they experienced a physical sensation when listening to the chord. When a larger FE reduction was expected, a subsequent chord with a smaller prediction error elicited stronger pleasure, arousal, and head sensation than a chord with a larger prediction error, which reflects the realized larger FE reduction. These findings suggest that an FE reduction may underlie emotion elicitation while listening to music.",
-"date": "2026-11-21",
-"source": "Cognition",
-"journal_names": [
-"Cognition",
-"Cognition",
-"Cognition"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1016/j.cognition.2026.106786",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-24",
-"jgroup": "cognitive",
-"score": 23.25,
-"topics": [
-"auditory",
-"predictive_coding"
-],
-"species": [
-"human"
-],
-"methods": [],
-"hits": [
-"predictive processing",
-"prediction error",
-"free energy",
-"listening",
-"musical",
-"hearing",
-"Musical",
-"sounds",
-"human",
-"music"
-],
-"breakdown": {
-"auditory": 9.0,
-"predictive_coding": 9.6
 }
 },
 "doi:10.64898/2026.12.07.771847": {
@@ -376,10 +329,10 @@
 "intracranial"
 ],
 "hits": [
-"electrocorticograph",
 "vocal communication",
-"vocal control",
+"electrocorticograph",
 "single neuron",
+"vocal control",
 "vocalization",
 "acoustic",
 "marmoset",
@@ -427,8 +380,8 @@
 "hits": [
 "predictive processing",
 "Predictive Processing",
-"surprisal",
 "listeners",
+"surprisal",
 "listening",
 "acoustic",
 "syllabl",
@@ -522,12 +475,12 @@
 ],
 "hits": [
 "superior temporal gyrus",
-"vocalization",
 "participants",
-"auditory",
+"vocalization",
 "Auditory",
-"speech",
+"auditory",
 "prosod",
+"speech",
 "fMRI"
 ],
 "breakdown": {
@@ -569,13 +522,13 @@
 "hits": [
 "vocal communication",
 "vocal learning",
+"Zebra finch",
 "tone bursts",
 "zebra finch",
-"Zebra finch",
 "Acoustic",
-"auditory",
-"acoustic",
 "Auditory",
+"acoustic",
+"auditory",
 "hearing",
 "adults",
 "sound"
@@ -618,12 +571,12 @@
 "single_unit"
 ],
 "hits": [
-"vocal learning",
 "single neurons",
+"vocal learning",
 "zebra finch",
+"Auditory",
 "songbird",
 "auditory",
-"Auditory",
 "syllabl",
 "sounds"
 ],
@@ -703,13 +656,13 @@
 "hits": [
 "vocal turn-taking",
 "vocal production",
-"vocal exchange",
 "single neurons",
+"vocal exchange",
 "vocalization",
 "conspecific",
 "marmosets",
-"auditory",
-"acoustic"
+"acoustic",
+"auditory"
 ],
 "breakdown": {
 "auditory": 3.0,
@@ -748,10 +701,10 @@
 "consolidation",
 "memories",
 "auditory",
-"sounds",
-"Memory",
-"adults",
 "memory",
+"adults",
+"Memory",
+"sounds",
 "sound",
 "EEG"
 ],
@@ -791,8 +744,8 @@
 "hits": [
 "local field potential",
 "neuronal activity",
-"optogenetic",
 "Optogenetic",
+"optogenetic",
 "marmosets"
 ],
 "breakdown": {
@@ -906,10 +859,10 @@
 "hits": [
 "neuronal population",
 "listening",
-"auditory",
 "acoustic",
-"Hearing",
+"auditory",
 "hearing",
+"Hearing",
 "speech",
 "Heschl",
 "human",
@@ -948,8 +901,8 @@
 "single_unit"
 ],
 "hits": [
-"optogenetic",
 "Optogenetic",
+"optogenetic",
 "multi-unit",
 "sequence",
 "Macaque"
@@ -990,10 +943,10 @@
 "ultrasonic vocali",
 "vocalization",
 "sequence",
-"auditory",
 "acoustic",
-"mice",
-"USVs"
+"auditory",
+"USVs",
+"mice"
 ],
 "breakdown": {
 "auditory": 3.0,
@@ -1038,8 +991,8 @@
 "predictive processing",
 "population coding",
 "optogenetic",
-"auditory",
 "acoustic",
+"auditory",
 "sound",
 "mice"
 ],
@@ -1079,12 +1032,12 @@
 ],
 "hits": [
 "rhythmic",
+"melodic",
 "oddball",
 "musical",
-"melodic",
-"melody",
 "rhythm",
 "Humans",
+"melody",
 "Music",
 "music",
 "fMRI"
@@ -1125,8 +1078,8 @@
 "hits": [
 "medial geniculate",
 "vocalization",
-"auditory",
 "acoustic",
+"auditory",
 "sounds",
 "human",
 "fMRI"
@@ -1165,8 +1118,8 @@
 "hits": [
 "Speech production",
 "vocal production",
-"vocalization",
 "Vocalization",
+"vocalization",
 "Speech",
 "human"
 ],
@@ -1368,9 +1321,9 @@
 ],
 "hits": [
 "participants",
+"Auditory",
 "deviants",
 "auditory",
-"Auditory",
 "oddball",
 "tones",
 "MEG"
@@ -1412,8 +1365,8 @@
 "predictive processing",
 "predictive coding",
 "Participants",
-"auditory",
 "Auditory",
+"auditory",
 "tones",
 "EEG"
 ],
@@ -1452,8 +1405,8 @@
 "magnetoencephalogra",
 "envelope tracking",
 "neural tracking",
-"surprisal",
 "listeners",
+"surprisal",
 "speech"
 ],
 "breakdown": {
@@ -1496,8 +1449,8 @@
 "hits": [
 "participants",
 "surprisal",
-"auditory",
 "acoustic",
+"auditory",
 "speech",
 "Speech",
 "EEG"
@@ -1543,8 +1496,8 @@
 "participants",
 "surprisal",
 "listening",
-"auditory",
 "acoustic",
+"auditory",
 "EEG"
 ],
 "breakdown": {
@@ -1585,8 +1538,8 @@
 "oddball",
 "speech",
 "sounds",
-"human",
 "sound",
+"human",
 "EEG"
 ],
 "breakdown": {
@@ -1623,8 +1576,8 @@
 "sequential",
 "sequence",
 "monkeys",
-"rhesus",
-"memory"
+"memory",
+"rhesus"
 ],
 "breakdown": {
 "memory": 0.7,
@@ -1660,8 +1613,8 @@
 "sequences",
 "sequence",
 "monkeys",
-"rhesus",
-"memory"
+"memory",
+"rhesus"
 ],
 "breakdown": {
 "memory": 0.7,
@@ -1699,11 +1652,11 @@
 "hits": [
 "computational model",
 "Listeners",
-"auditory",
 "acoustic",
+"auditory",
 "cochlea",
-"Cochlea",
 "hearing",
+"Cochlea",
 "speech",
 "spike"
 ],
@@ -1740,12 +1693,12 @@
 "fmri"
 ],
 "hits": [
-"Prediction error",
-"Prediction Error",
 "prediction error",
+"Prediction Error",
+"Prediction error",
 "listeners",
-"Surprise",
 "surprise",
+"Surprise",
 "human",
 "fMRI"
 ],
@@ -1788,8 +1741,8 @@
 "fiber photometry",
 "vocalization",
 "Chemogenetic",
-"auditory",
 "Auditory",
+"auditory",
 "hearing",
 "mice"
 ],
@@ -1876,8 +1829,8 @@
 "sequences",
 "auditory",
 "musical",
-"tones",
 "music",
+"tones",
 "MEG"
 ],
 "breakdown": {
@@ -1918,8 +1871,8 @@
 "Neural tracking",
 "neural tracking",
 "sequences",
-"auditory",
 "acoustic",
+"auditory",
 "hearing",
 "speech",
 "humans",
@@ -2053,14 +2006,14 @@
 ],
 "methods": [],
 "hits": [
-"Prediction error",
-"Prediction Error",
 "prediction error",
+"Prediction Error",
+"Prediction error",
 "consolidation",
 "chemogenetic",
 "memories",
-"Memory",
 "memory",
+"Memory",
 "rats"
 ],
 "breakdown": {
@@ -2103,11 +2056,11 @@
 "hits": [
 "auditory",
 "speech",
-"human",
-"pitch",
-"sound",
-"tones",
 "music",
+"pitch",
+"tones",
+"sound",
+"human",
 "fMRI"
 ],
 "breakdown": {
@@ -2145,8 +2098,8 @@
 "hits": [
 "intracranial",
 "Acoustic",
-"auditory",
 "acoustic",
+"auditory",
 "cochlea",
 "Cochlea",
 "lesion",
@@ -2194,6 +2147,46 @@
 ],
 "breakdown": {
 "auditory": 9.0
+}
+},
+"doi:10.64898/2026.12.18.775297": {
+"id": "doi:10.64898/2026.12.18.775297",
+"doi": "10.64898/2026.12.18.775297",
+"title": "Psilocybin dose and musical expertise differentially shape spontaneous musical improvisation",
+"authors": "Muller, S. A.; Cavanna, F.; de la Fuente, L. A.; Bruno, N. M.; D'Amelio, T. A.; Pallavicini, C.; Tagliazucchi, E.",
+"abstract": "Psychedelics profoundly alter the perception and appreciation of music, yet their effects on musical production remain poorly understood. Using a semi-naturalistic experimental design, we investigated how two doses of psilocybin-containing mushrooms influenced spontaneous musical improvisation in 21 participants with and without prior musical training. Participants improvised on a MIDI keyboard, allowing us to quantify temporal and structural features of their performances. The higher dose increased mean note duration, whereas musical training was associated with differences in melodic structure and performance technique. Principal component analysis identified two dimensions broadly reflecting melodic organization and execution technique, and rhythmic flexibility, which were differentially sensitive to musical training and psychedelic dose, respectively. Computational modeling revealed that musical expertise was associated with higher information content in melodic sequences, whereas the higher dose increased the information content and predictive entropy of note durations. Together, these findings suggest that psilocybin-containing mushrooms influence the temporal organization of spontaneous musical behavior, while melodic structure is more strongly associated with prior musical expertise. More broadly, our results illustrate how semi-naturalistic experiments can provide quantitative insights into the effects of psychedelics on complex, self-generated behavior.",
+"date": "2026-12-21",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775297v1",
+"institution": "Universidad de Buenos Aires",
+"published_doi": null,
+"pubtype": "new results",
+"first_seen": "2026-12-22",
+"jgroup": null,
+"score": 13.5,
+"topics": [
+"auditory",
+"sequences"
+],
+"species": [
+"human"
+],
+"methods": [
+"modelling"
+],
+"hits": [
+"Computational model",
+"participants",
+"sequences",
+"rhythmic",
+"melodic",
+"musical",
+"music"
+],
+"breakdown": {
+"auditory": 9.0,
+"sequences": 1.3
 }
 },
 "doi:10.64898/2026.12.02.770731": {
@@ -2310,11 +2303,11 @@
 "cortical tracking",
 "listening",
 "auditory",
-"Hearing",
 "hearing",
+"Hearing",
 "speech",
-"adults",
 "memory",
+"adults",
 "EEG"
 ],
 "breakdown": {
@@ -2480,8 +2473,8 @@
 "Predictive processing",
 "listening",
 "rhythmic",
-"auditory",
 "Auditory",
+"auditory",
 "rhythms",
 "sounds",
 "humans",
@@ -2527,12 +2520,12 @@
 "single_unit"
 ],
 "hits": [
-"optogenetic",
 "single-unit",
+"optogenetic",
 "auditory",
-"humans",
 "recall",
 "memory",
+"humans",
 "mice"
 ],
 "breakdown": {
@@ -2611,8 +2604,8 @@
 "vocalization",
 "auditory",
 "cochlea",
-"infants",
 "hearing",
+"infants",
 "speech"
 ],
 "breakdown": {
@@ -2655,8 +2648,8 @@
 "auditory",
 "Sounds",
 "sounds",
-"sound",
-"mouse"
+"mouse",
+"sound"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -2738,8 +2731,8 @@
 "population activity",
 "vocal behavior",
 "contact calls",
-"vocalization",
 "inactivation",
+"vocalization",
 "acoustic",
 "auditory",
 "gerbils",
@@ -2780,12 +2773,12 @@
 ],
 "hits": [
 "Participants",
-"Rhythmic",
 "rhythmic",
+"Rhythmic",
 "rhythm",
-"Rhythm",
-"lesion",
 "memory",
+"lesion",
+"Rhythm",
 "Music"
 ],
 "breakdown": {
@@ -2861,8 +2854,8 @@
 "hits": [
 "local field potential",
 "rhythmic",
-"auditory",
 "Auditory",
+"auditory",
 "rhythms",
 "mice"
 ],
@@ -2900,11 +2893,11 @@
 "hits": [
 "Listeners",
 "auditory",
-"Hearing",
 "hearing",
+"Hearing",
 "sounds",
-"human",
 "sound",
+"human",
 "EEG"
 ],
 "breakdown": {
@@ -2942,9 +2935,9 @@
 "auditory",
 "Musical",
 "rhythm",
-"human",
 "Music",
 "music",
+"human",
 "EEG"
 ],
 "breakdown": {
@@ -2981,9 +2974,9 @@
 "sequential",
 "Chunking",
 "chunking",
-"Memory",
 "recall",
 "memory",
+"Memory",
 "Human"
 ],
 "breakdown": {
@@ -3025,8 +3018,8 @@
 "hits": [
 "neural tracking",
 "participants",
-"auditory",
 "acoustic",
+"auditory",
 "musical",
 "Music",
 "music",
@@ -3110,11 +3103,11 @@
 "hits": [
 "listeners",
 "Listeners",
-"auditory",
 "acoustic",
+"auditory",
 "listener",
-"musical",
 "hearing",
+"musical",
 "speech",
 "sounds",
 "music",
@@ -3430,8 +3423,8 @@
 "pure-tone",
 "auditory",
 "cochlea",
-"Cochlea",
 "hearing",
+"Cochlea",
 "lesion",
 "Human"
 ],
@@ -3466,8 +3459,8 @@
 "fmri"
 ],
 "hits": [
-"auditory",
 "acoustic",
+"auditory",
 "speech",
 "memory",
 "fMRI"
@@ -3512,8 +3505,8 @@
 "consolidation",
 "sequences",
 "sequence",
-"rodent",
 "memory",
+"rodent",
 "human"
 ],
 "breakdown": {
@@ -3654,46 +3647,6 @@
 "memory": 0.7
 }
 },
-"doi:10.64898/2026.12.09.772631": {
-"id": "doi:10.64898/2026.12.09.772631",
-"doi": "10.64898/2026.12.09.772631",
-"pmid": null,
-"title": "Population coding of sound at single-cell resolution in the living cochlea",
-"authors": "Presker MA, Lin S, Molina G, Ohlemiller KK, Han EB, Holy TE, Kim J.",
-"abstract": "ABSTRACT Sensory systems rely on population coding to accurately represent complex external stimuli. A fundamental challenge for the auditory system is to preserve fine frequency discrimination across an extraordinary range of sound levels. This challenge begins in the cochlea, where a single acoustic stimulus engages multiple inner hair cells (IHCs), the primary sensory receptors of the auditory system, which have overlapping frequency selectivity and level-dependent responses. Yet how these responses are organized into a population code remains largely unknown because of the technical challenges of accessing the cochlea while preserving hearing function. Here, using two-photon calcium imaging in the intact, functional cochlea, we resolved sound-evoked population activity at single-cell resolution in vivo . Individual IHCs exhibited sharp, uniform frequency tuning comparable to auditory nerve population responses. Spatial mapping of these responses revealed cellular-scale tonotopy, with increasing sound level progressively recruiting a broader population of IHCs. Across IHCs, these responses exhibited a shared low-dimensional structure whose dominant variation followed cochlear tonotopy. Notably, with increasing sound level, responses preferentially plateaued near the characteristic frequency (frequency of greatest sensitivity) but often continued to increase at lower frequencies. This differential response growth produced systematic downward shifts in best frequency (frequency of maximal response) with increasing sound level, closely matching predictions from cochlear traveling-wave models. Despite these shifts, collective IHC activity patterns preserved frequency information across sound levels for stimuli, with decoding accuracy improving as more cells were included. By revealing how individual sensory receptor responses are organized into a population code in vivo , our work bridges a critical gap between cochlear mechanics and auditory neural coding.",
-"date": "2026-12-11",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.12.09.772631",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-12-16",
-"jgroup": null,
-"score": 11.5,
-"topics": [
-"auditory"
-],
-"species": [],
-"methods": [
-"single_unit",
-"imaging"
-],
-"hits": [
-"calcium imaging",
-"single-cell",
-"auditory",
-"acoustic",
-"cochlea",
-"tonotop",
-"hearing",
-"sound"
-],
-"breakdown": {
-"auditory": 9.0
-}
-},
 "doi:10.1371/journal.pcbi.1013964": {
 "id": "doi:10.1371/journal.pcbi.1013964",
 "doi": "10.1371/journal.pcbi.1013964",
@@ -3732,6 +3685,44 @@
 "speech",
 "sound",
 "spike"
+],
+"breakdown": {
+"auditory": 9.0
+}
+},
+"doi:10.64898/2026.12.09.772631": {
+"id": "doi:10.64898/2026.12.09.772631",
+"doi": "10.64898/2026.12.09.772631",
+"title": "Population coding of sound at single-cell resolution in the living cochlea",
+"authors": "Presker, M. A.; Lin, S.; Molina, G.; Ohlemiller, K. K.; Han, E. B.; Holy, T. E.; Kim, J.",
+"abstract": "ABSTRACT Sensory systems rely on population coding to accurately represent complex external stimuli. A fundamental challenge for the auditory system is to preserve fine frequency discrimination across an extraordinary range of sound levels. This challenge begins in the cochlea, where a single acoustic stimulus engages multiple inner hair cells (IHCs), the primary sensory receptors of the auditory system, which have overlapping frequency selectivity and level-dependent responses. Yet how these responses are organized into a population code remains largely unknown because of the technical challenges of accessing the cochlea while preserving hearing function. Here, using two-photon calcium imaging in the intact, functional cochlea, we resolved sound-evoked population activity at single-cell resolution in vivo . Individual IHCs exhibited sharp, uniform frequency tuning comparable to auditory nerve population responses. Spatial mapping of these responses revealed cellular-scale tonotopy, with increasing sound level progressively recruiting a broader population of IHCs. Across IHCs, these responses exhibited a shared low-dimensional structure whose dominant variation followed cochlear tonotopy. Notably, with increasing sound level, responses preferentially plateaued near the characteristic frequency (frequency of greatest sensitivity) but often continued to increase at lower frequencies. This differential response growth produced systematic downward shifts in best frequency (frequency of maximal response) with increasing sound level, closely matching predictions from cochlear traveling-wave models. Despite these shifts, collective IHC activity patterns preserved frequency information across sound levels for stimuli, with decoding accuracy improving as more cells were included. By revealing how individual sensory receptor responses are organized into a population code in vivo , our work bridges a critical gap between cochlear mechanics and auditory neural coding.",
+"date": "2026-12-17",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772631v1",
+"institution": "Washington University School of Medicine",
+"published_doi": null,
+"pubtype": "new results",
+"first_seen": "2026-12-16",
+"jgroup": null,
+"score": 11.5,
+"topics": [
+"auditory"
+],
+"species": [],
+"methods": [
+"single_unit",
+"imaging"
+],
+"hits": [
+"calcium imaging",
+"single-cell",
+"acoustic",
+"auditory",
+"cochlea",
+"hearing",
+"tonotop",
+"sound"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -3844,8 +3835,8 @@
 "methods": [],
 "hits": [
 "pure-tone",
-"auditory",
 "Auditory",
+"auditory",
 "cochlea",
 "speech",
 "Speech",
@@ -3882,8 +3873,8 @@
 "rhythmic",
 "musical",
 "rhythm",
-"human",
-"music"
+"music",
+"human"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -3962,11 +3953,11 @@
 "acoustic",
 "speech",
 "rhythm",
-"human",
-"pitch",
 "Music",
+"Pitch",
 "music",
-"Pitch"
+"pitch",
+"human"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4005,13 +3996,13 @@
 "Participants",
 "pure tones",
 "Listeners",
-"auditory",
-"acoustic",
 "Auditory",
+"acoustic",
+"auditory",
 "sounds",
 "timbre",
-"sound",
-"pitch"
+"pitch",
+"sound"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4049,8 +4040,8 @@
 "tonotop",
 "sounds",
 "humans",
-"sound",
 "Sound",
+"sound",
 "bats"
 ],
 "breakdown": {
@@ -4084,8 +4075,8 @@
 "methods": [],
 "hits": [
 "cochlea",
-"infants",
 "hearing",
+"infants",
 "speech",
 "sound"
 ],
@@ -4121,8 +4112,8 @@
 "hits": [
 "auditory",
 "cochlea",
-"infants",
 "hearing",
+"infants",
 "speech",
 "sounds"
 ],
@@ -4193,9 +4184,9 @@
 "hits": [
 "listening",
 "auditory",
-"human",
+"music",
 "sound",
-"music"
+"human"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4234,8 +4225,8 @@
 "listeners",
 "listening",
 "hearing",
-"speech",
-"Speech"
+"Speech",
+"speech"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4271,9 +4262,9 @@
 "Listeners",
 "auditory",
 "sounds",
-"human",
+"tones",
 "sound",
-"tones"
+"human"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4385,8 +4376,8 @@
 "listening",
 "auditory",
 "hearing",
-"speech",
 "Speech",
+"speech",
 "adults"
 ],
 "breakdown": {
@@ -4426,10 +4417,10 @@
 "hits": [
 "auditory",
 "cochlea",
-"Cochlea",
 "hearing",
-"human",
-"Mouse"
+"Cochlea",
+"Mouse",
+"human"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4467,10 +4458,48 @@
 "neuronal ensemble",
 "calcium imaging",
 "photostimulat",
-"optogenetic",
 "Optogenetic",
+"optogenetic",
 "ChRmine",
 "murine"
+],
+"breakdown": {
+"optogenetics": 7.2
+}
+},
+"doi:10.64898/2026.12.18.775294": {
+"id": "doi:10.64898/2026.12.18.775294",
+"doi": "10.64898/2026.12.18.775294",
+"title": "Structure-guided design of a high-performance, deep blue-light-activated channelrhodopsin, PsUltra",
+"authors": "Torres Vera, H. L.; Sridharan, S.; Zazzi, A.; Zhang, L.; Gopakumar, K.; Smith, B. E.; Adesnik, H.; Brohawn, S. G.",
+"abstract": "Blue-light-activated channelrhodopsins are valuable for multiplexed optogenetics, where they can be driven independently of red-centered actuators or paired with spectrally separable activity indicators. They generate smaller photocurrents than green- and red-centered channelrhodopsins, requiring higher light intensities for reliable stimulation. PsChR2 is a deep blue-centered, sodium-selective channelrhodopsin with high unitary conductance, making it an attractive scaffold for engineering improved variants. Here we report the structure-guided optimization of PsChR2 into a high-performance variant, PsUltra. A 2.81 [A] dark-state cryo-EM structure of PsChR2 shows the retinal bound in an all-trans, 15-anti, 6-s-cis geometry associated with blue-shifted absorption, and a three-part ion conduction pathway. Through targeted mutagenesis at 24 positions, we find that photocurrent amplitude and closing kinetics can be tuned separately: I77A just extracellular of the central constriction raises peak photocurrent 2.9-fold, while G142A at the retinal ring slows closing 3.3-fold. The double mutant, PsUltra, produces 6.1-fold larger peak photocurrents than wild type, with 2.5-fold higher unitary conductance, and carries 13-fold more charge per light pulse. Structures of a slow-closing PsUltra variant in dark and light-exposed states show that these substitutions act locally, widening the central constriction to increase conductance. PsUltra gives larger peak photocurrents than any channelrhodopsin tested, including ChRmine. It is also more light-sensitive than commonly used blue-centered ChRs and drives spike-locked firing in cortical neurons at five- to seven-fold lower irradiance. PsUltra supports all-optical experiments in awake mice, driving cortical neurons at low power with simultaneous GCaMP6s imaging. We expect PsUltra to expand what is possible in multiplexed and large-scale optogenetic experiments where blue-centered actuators have been the limitation.",
+"date": "2026-12-21",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775294v1",
+"institution": "University of California Berkeley",
+"published_doi": null,
+"pubtype": "new results",
+"first_seen": "2026-12-22",
+"jgroup": null,
+"score": 11.15,
+"topics": [
+"optogenetics"
+],
+"species": [
+"rodent"
+],
+"methods": [
+"single_unit",
+"imaging"
+],
+"hits": [
+"channelrhodopsin",
+"optogenetic",
+"ChRmine",
+"spike",
+"GCaMP",
+"mice"
 ],
 "breakdown": {
 "optogenetics": 7.2
@@ -4542,8 +4571,8 @@
 "hits": [
 "ultrasonic vocali",
 "vocal behavior",
-"vocalization",
 "Vocalization",
+"vocalization",
 "mice"
 ],
 "breakdown": {
@@ -4579,16 +4608,16 @@
 ],
 "hits": [
 "pure tones",
-"auditory",
-"acoustic",
 "Auditory",
+"acoustic",
+"auditory",
 "spiking",
-"melody",
 "ferret",
 "sounds",
-"sound",
+"melody",
+"Pitch",
 "pitch",
-"Pitch"
+"sound"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4660,10 +4689,10 @@
 ],
 "hits": [
 "pure tone",
-"Hearing",
 "hearing",
-"lesion",
+"Hearing",
 "recall",
+"lesion",
 "Human"
 ],
 "breakdown": {
@@ -4783,60 +4812,14 @@
 "auditory",
 "deviant",
 "sounds",
-"sound",
 "Human",
+"sound",
 "EEG"
 ],
 "breakdown": {
 "auditory": 4.5,
 "predictive_coding": 1.6,
 "sequences": 1.3
-}
-},
-"doi:10.1093/brain/awag396": {
-"id": "doi:10.1093/brain/awag396",
-"doi": "10.1093/brain/awag396",
-"pmid": "43066526",
-"title": "Cerebellar optogenetic stimulation restores motor cortex activity and behaviour after stroke.",
-"authors": "Kopchock Iii RJ, Chiang T, Chen H, Ko JH, Demirag Z, Radit NT, Cheng MY, Steinberg GK.",
-"abstract": "Stroke causes severe motor deficits, but functional recovery can occur through neural circuit reorganization in areas adjacent to and remote from the infarct. Optogenetic stimulation can modulate neuronal activity and improve recovery in experimental models, yet the population-level cortical dynamics underlying these effects remain poorly understood. The lateral cerebellar nucleus projects to the cortex via the dentatothalamocortical pathway and represents a promising target for remote neuromodulation after stroke. We performed longitudinal one-photon calcium imaging of ipsilesional primary motor cortex layer V neurons in awake, behaving mice (n = 13) following transient middle cerebral artery occlusion. Mice received optogenetic stimulation of the contralesional lateral cerebellar nucleus using CaMKII-driven Channelrhodopsin-2 on post-stroke days 5 through 14. Stimulation-treated and non-stimulated stroke mice were compared across behavioral and neural activity measures for up to 28 days post-stroke. Stroke significantly reduced ipsilesional motor cortex population activity during the subacute phase, with decreased calcium peak frequency (p < 0.001) and amplitude (p = 0.004). Reduced frequency was strongly associated with lesion size at post-stroke day 6 (r² = 0.88, p < 0.001), and reduced amplitude was similarly associated with lesion size at post-stroke day 9 (r² = 0.39, p = 0.022). Cerebellar stimulation counteracted these deficits, significantly increasing both frequency (p = 0.017) and amplitude (p < 0.001) and improving behavioral recovery on the rotating beam task (p = 0.027). Critically, in stimulated animals, motor cortex activity was no longer coupled to lesion size, indicating that stimulation decoupled cortical dynamics from injury severity. Early post-stroke functional connection density among motor cortex neurons predicted long-term behavioral outcome in non-stimulated animals (r² = 0.50, p = 0.033), but this relationship was abolished by stimulation, suggesting that cerebellar stimulation reshaped the recovery trajectory independently of initial network disruption. Stroke also shifted neuronal populations toward minimally active states, and stimulation preserved a higher proportion of moderately active neurons (p = 0.029). These findings define population-level changes in peri-lesional motor cortex after stroke at cellular resolution and demonstrate that cerebellar optogenetic stimulation counteracts stroke-induced cortical dysfunction, decouples recovery from lesion burden, and promotes functional recovery.",
-"date": "2026-11-21",
-"source": "Brain",
-"journal_names": [
-"Brain : a journal of neurology",
-"Brain",
-"Brain"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1093/brain/awag396",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-24",
-"jgroup": "clinical",
-"score": 10.35,
-"topics": [
-"optogenetics"
-],
-"species": [
-"rodent"
-],
-"methods": [
-"single_unit",
-"imaging",
-"perturbation"
-],
-"hits": [
-"neuronal activity",
-"Channelrhodopsin",
-"calcium imaging",
-"optogenetic",
-"Optogenetic",
-"lesion",
-"mice"
-],
-"breakdown": {
-"optogenetics": 6.0
 }
 },
 "doi:10.7554/elife.110466": {
@@ -4904,11 +4887,11 @@
 ],
 "methods": [],
 "hits": [
-"Inferior Colliculus",
 "inferior colliculus",
-"auditory",
-"acoustic",
+"Inferior Colliculus",
 "Auditory",
+"acoustic",
+"auditory",
 "cochlea",
 "hearing",
 "mice"
@@ -5104,9 +5087,9 @@
 "listening",
 "auditory",
 "musical",
-"pitch",
 "Music",
 "music",
+"pitch",
 "EEG"
 ],
 "breakdown": {
@@ -5185,10 +5168,10 @@
 "sequence",
 "memories",
 "rhythms",
-"Memory",
-"Recall",
 "recall",
 "memory",
+"Memory",
+"Recall",
 "human",
 "MEG"
 ],
@@ -5228,9 +5211,9 @@
 "listening",
 "rhythmic",
 "auditory",
-"musical",
-"Musical",
 "rhythms",
+"Musical",
+"musical",
 "rhythm",
 "EEG"
 ],
@@ -5278,6 +5261,41 @@
 ],
 "breakdown": {
 "auditory": 3.0
+}
+},
+"doi:10.64898/2026.12.14.774066": {
+"id": "doi:10.64898/2026.12.14.774066",
+"doi": "10.64898/2026.12.14.774066",
+"title": "Deep brain imaging in songbirds with large-field-of-view three-photon microscopy",
+"authors": "Frostig, H.; Shvedov, N. R.; Mertz, J. C.; Scott, B. B.",
+"abstract": "Songbirds are a valuable model system for studying the neural basis of complex learned behaviors. In vivo imaging enables direct observation of the cellular dynamics that support these behaviors, as well as the ongoing remodeling of the underlying neural circuits. However, previous in vivo optical imaging studies through intact brain tissue in songbirds have been limited to depths of [≤] 350 m, preventing access to deeper neuronal populations involved in song. Here, we overcome this limitation by employing a recently developed large-field-of-view three-photon microscope, achieving cellular-resolution imaging throughout the volume of song nucleus HVC. We capture neuronal migration at a depth of 1 mm below the dura and demonstrate cellular-resolution imaging of the juvenile brain through the intact skull. Together, these results establish this deep-tissue imaging technique as a versatile tool for studying the biology of vocal learning circuits in vivo.",
+"date": "2026-12-21",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774066v1",
+"institution": "Boston University",
+"published_doi": null,
+"pubtype": "new results",
+"first_seen": "2026-12-22",
+"jgroup": null,
+"score": 10.0,
+"topics": [
+"vocalisations"
+],
+"species": [
+"other"
+],
+"methods": [
+"single_unit"
+],
+"hits": [
+"neuronal population",
+"vocal learning",
+"Songbirds",
+"songbirds"
+],
+"breakdown": {
+"vocalisations": 8.0
 }
 },
 "doi:10.64898/2026.11.28.769918": {
@@ -5352,8 +5370,8 @@
 "sequence",
 "memories",
 "ordinal",
-"Memory",
 "memory",
+"Memory",
 "EEG"
 ],
 "breakdown": {
@@ -5433,9 +5451,9 @@
 "species": [],
 "methods": [],
 "hits": [
+"predictive coding",
 "Predictive Coding",
 "prediction errors",
-"predictive coding",
 "precision-weight"
 ],
 "breakdown": {
@@ -5650,10 +5668,10 @@
 ],
 "methods": [],
 "hits": [
-"auditory",
 "Auditory",
-"Hearing",
+"auditory",
 "hearing",
+"Hearing",
 "humans"
 ],
 "breakdown": {
@@ -5687,8 +5705,8 @@
 "methods": [],
 "hits": [
 "Auditory",
-"children",
 "auditory",
+"children",
 "hearing"
 ],
 "breakdown": {
@@ -5766,8 +5784,8 @@
 "sequences",
 "sequence",
 "macaque",
-"human",
-"mouse"
+"mouse",
+"human"
 ],
 "breakdown": {
 "sequences": 2.6
@@ -5802,8 +5820,8 @@
 ],
 "hits": [
 "Focused Ultrasound",
-"auditory",
 "Auditory",
+"auditory",
 "tonotop",
 "mouse"
 ],
@@ -5841,13 +5859,13 @@
 ],
 "hits": [
 "mismatch negativity",
-"surprise",
 "patients",
-"auditory",
 "Auditory",
+"surprise",
+"auditory",
 "oddball",
-"MEG",
-"MMN"
+"MMN",
+"MEG"
 ],
 "breakdown": {
 "auditory": 1.5,
@@ -5949,8 +5967,8 @@
 "methods": [],
 "hits": [
 "rhythmic",
-"auditory",
 "Auditory",
+"auditory",
 "musical",
 "Music",
 "music"
@@ -6018,8 +6036,8 @@
 "methods": [],
 "hits": [
 "Acoustic",
-"auditory",
 "acoustic",
+"auditory",
 "hearing",
 "sound"
 ],
@@ -6124,12 +6142,12 @@
 "methods": [],
 "hits": [
 "musical",
-"melody",
 "rhythm",
 "timbre",
-"pitch",
+"melody",
 "Music",
-"music"
+"music",
+"pitch"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -6477,9 +6495,9 @@
 "delayed-match",
 "participants",
 "auditory",
-"Memory",
 "recall",
 "memory",
+"Memory",
 "EEG"
 ],
 "breakdown": {
@@ -6511,8 +6529,8 @@
 ],
 "methods": [],
 "hits": [
-"ordinal",
-"baboons"
+"baboons",
+"ordinal"
 ],
 "breakdown": {
 "sequences": 5.2
@@ -6630,10 +6648,10 @@
 "hits": [
 "vocalization",
 "intracranial",
-"humans",
-"Memory",
 "recall",
-"memory"
+"memory",
+"Memory",
+"humans"
 ],
 "breakdown": {
 "memory": 3.5,
@@ -6715,9 +6733,9 @@
 "Computational model",
 "Focused Ultrasound",
 "memories",
-"humans",
-"Memory",
 "memory",
+"Memory",
+"humans",
 "BOLD"
 ],
 "breakdown": {
@@ -6793,12 +6811,12 @@
 "hits": [
 "single neurons",
 "listening",
-"auditory",
 "acoustic",
-"Hearing",
+"auditory",
 "hearing",
-"gerbil",
+"Hearing",
 "lesion",
+"gerbil",
 "sound"
 ],
 "breakdown": {
@@ -6885,6 +6903,36 @@
 "memory": 2.8
 }
 },
+"doi:10.64898/2026.12.18.775305": {
+"id": "doi:10.64898/2026.12.18.775305",
+"doi": "10.64898/2026.12.18.775305",
+"title": "Interpretable and reusable dynamics emerge through sequence learning",
+"authors": "Ivan, M.-I.; Giannakakis, E.; Wert-Carvajal, C.; Clopath, C.",
+"abstract": "Flexible behaviour relies on the ability to reuse familiar elements and combine them into new structured sequences. Neural recordings increasingly reveal representations of such compositional structure, but how these representations arise through learning and to what extent they can be flexibly reused remain unclear. Here, we ask whether such structure can emerge in a recurrent network as it learns to generate structured sequences. A recurrent network could in principle learn the sequences by memorising input-output mappings or exploiting task-specific shortcuts. Instead, we find that the network develops smooth count-dependent trajectories, phase-selective activity, ordinal-position modulation within repeated segments, and partial separation between abstract role structure and symbol identity. We then show that these learned dynamics are reusable across symbol content and time. Pretraining on a set of symbols facilitates learning a second, simultaneous sequence with new symbols, even with frozen recurrent connectivity, while similar recurrent dynamics reappear across successive cycles when the network is trained to generate the same sequence in a loop. Together, these results suggest that the task itself can give rise to structured, reusable neural dynamics without explicit supervision of the underlying internal computations.",
+"date": "2026-12-21",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775305v1",
+"institution": "Imperial College London",
+"published_doi": null,
+"pubtype": "new results",
+"first_seen": "2026-12-22",
+"jgroup": null,
+"score": 7.8,
+"topics": [
+"sequences"
+],
+"species": [],
+"methods": [],
+"hits": [
+"sequences",
+"sequence",
+"ordinal"
+],
+"breakdown": {
+"sequences": 7.8
+}
+},
 "doi:10.1016/j.neubiorev.2026.107137": {
 "id": "doi:10.1016/j.neubiorev.2026.107137",
 "doi": "10.1016/j.neubiorev.2026.107137",
@@ -6917,8 +6965,8 @@
 "eeg_meg"
 ],
 "hits": [
-"statistical learning",
 "Statistical learning",
+"statistical learning",
 "participants",
 "EEG"
 ],
@@ -6952,8 +7000,8 @@
 "eeg_meg"
 ],
 "hits": [
-"sequences",
 "Sequences",
+"sequences",
 "adults",
 "ERP"
 ],
@@ -7020,8 +7068,8 @@
 "species": [],
 "methods": [],
 "hits": [
-"Conspecific",
 "conspecific",
+"Conspecific",
 "sequence"
 ],
 "breakdown": {
@@ -7062,10 +7110,10 @@
 "fmri"
 ],
 "hits": [
-"Serial order",
 "participants",
-"Memory",
+"Serial order",
 "memory",
+"Memory",
 "fMRI"
 ],
 "breakdown": {
@@ -7100,8 +7148,8 @@
 ],
 "methods": [],
 "hits": [
-"vocalization",
 "Participants",
+"vocalization",
 "Listening",
 "listeners",
 "listening",
@@ -7355,9 +7403,9 @@
 "species": [],
 "methods": [],
 "hits": [
-"acoustic",
 "Acoustic",
-"auditory"
+"auditory",
+"acoustic"
 ],
 "breakdown": {
 "auditory": 7.5
@@ -7559,8 +7607,8 @@
 "methods": [],
 "hits": [
 "participants",
-"sound",
-"Sound"
+"Sound",
+"sound"
 ],
 "breakdown": {
 "auditory": 6.0
@@ -7663,8 +7711,8 @@
 "hits": [
 "prediction error",
 "auditory",
-"Memory",
 "memory",
+"Memory",
 "human"
 ],
 "breakdown": {
@@ -7945,11 +7993,11 @@
 ],
 "hits": [
 "computational model",
-"recollection",
 "participants",
-"Memory",
+"recollection",
 "recall",
 "memory",
+"Memory",
 "EEG"
 ],
 "breakdown": {
@@ -7986,9 +8034,9 @@
 "fiber photometry",
 "chemogenetic",
 "optogenetic",
-"lesion",
 "recall",
-"memory"
+"memory",
+"lesion"
 ],
 "breakdown": {
 "optogenetics": 1.2,
@@ -8154,11 +8202,11 @@
 ],
 "methods": [],
 "hits": [
-"optogenetic",
 "Optogenetic",
+"optogenetic",
 "memory",
-"human",
-"mouse"
+"mouse",
+"human"
 ],
 "breakdown": {
 "optogenetics": 4.8,
@@ -8234,8 +8282,8 @@
 ],
 "hits": [
 "memories",
-"adults",
 "recall",
+"adults",
 "fMRI"
 ],
 "breakdown": {
@@ -8274,10 +8322,10 @@
 "fmri"
 ],
 "hits": [
-"Children",
 "memories",
-"Memory",
+"Children",
 "memory",
+"Memory",
 "fMRI"
 ],
 "breakdown": {
@@ -8358,8 +8406,8 @@
 "Focused ultrasound",
 "acoustic",
 "voxel",
-"human",
-"spike"
+"spike",
+"human"
 ],
 "breakdown": {
 "auditory": 1.5
@@ -8435,12 +8483,45 @@
 "hits": [
 "neural network model",
 "firing rates",
-"memories",
 "mnemonic",
+"memories",
 "memory"
 ],
 "breakdown": {
 "memory": 4.2
+}
+},
+"doi:10.64898/2026.12.18.775154": {
+"id": "doi:10.64898/2026.12.18.775154",
+"doi": "10.64898/2026.12.18.775154",
+"title": "Tracking stimulus-driven foetal responses across sensory modalities with 2D ultrasound: a longitudinal study along the third trimester",
+"authors": "Poles, K.; Ferrari, S. R.; Rossi Sebastiano, A.; Nastruzzo, R.; Oberto, M.; Garbarini, F.",
+"abstract": "The development of foetal sensory responsiveness remains poorly understood, particularly regarding the temporal dynamics and spatial orientation of motor responses to non-visual stimulation. Using a longitudinal, multimodal and multi-measure approach across two studies on third-trimester foetuses, we investigated their responsiveness to lateralized acoustic and vibrotactile stimulations. Using 2D ultrasound, we compared eye-lens and head movement frequency before, during, and after stimulation, examining both the temporal dynamics and directional accuracy of responses relative to the stimulated side. Foetal heart rate (FHR) was also measured as complementary physiological index. Both acoustic and vibrotactile stimulation elicited time-locked increases in eye and head movements, supporting their sensitivity as behavioural markers of prenatal sensory responsiveness. However, distinct modality-related developmental patterns emerged. Vibrations elicited higher movement frequency, which increased markedly with gestational age, whereas responses to acoustic stimulation remained relatively stable. Notably, eye movements during acoustic stimulation were accurately oriented towards the sound source, a pattern not observed for head movements or vibrotactile stimulation. Eye movements were also more frequent than head movements across modalities. Finally, both types of stimulation were associated with a FHR pre-to-post increase. These findings indicate that prenatal sensory responsiveness follows modality-specific developmental trajectories, with increased motor reactivity to vibratory stimulation and spatially oriented ocular responses to sounds. Hence, this study provides the first evidence that both eye and head movements are sensitive markers of foetal reactivity to non-visual stimuli. Eye movements, in particular, provide a useful approach to investigate the development of sensory orienting before birth, potentially bridging prenatal and postnatal research on perceptual and attentional development.",
+"date": "2026-12-21",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775154v1",
+"institution": "Department of Psychology, University of Turin",
+"published_doi": null,
+"pubtype": "new results",
+"first_seen": "2026-12-22",
+"jgroup": null,
+"score": 6.7,
+"topics": [
+"auditory",
+"clas"
+],
+"species": [],
+"methods": [],
+"hits": [
+"acoustic stimulation",
+"acoustic",
+"sounds",
+"sound"
+],
+"breakdown": {
+"auditory": 4.5,
+"clas": 2.2
 }
 },
 "doi:10.1523/jneurosci.0695-26.2026": {
@@ -8703,8 +8784,8 @@
 ],
 "methods": [],
 "hits": [
-"statistical learning",
 "Statistical Learning",
+"statistical learning",
 "adults"
 ],
 "breakdown": {
@@ -8742,8 +8823,8 @@
 "consolidation",
 "participants",
 "memories",
-"Memory",
 "memory",
+"Memory",
 "EEG"
 ],
 "breakdown": {
@@ -9753,10 +9834,10 @@
 ],
 "methods": [],
 "hits": [
-"auditory",
 "acoustic",
-"Cochlea",
+"auditory",
 "hearing",
+"Cochlea",
 "humans",
 "sound"
 ],
@@ -9828,8 +9909,8 @@
 "hits": [
 "Focused Ultrasound",
 "auditory",
-"human",
 "sound",
+"human",
 "EEG"
 ],
 "breakdown": {
@@ -9939,8 +10020,8 @@
 "hits": [
 "superior temporal sulcus",
 "intracranial",
-"patients",
-"auditory"
+"auditory",
+"patients"
 ],
 "breakdown": {
 "auditory": 3.0
@@ -9974,8 +10055,8 @@
 "methods": [],
 "hits": [
 "Humans",
-"monkey",
 "recall",
+"monkey",
 "memory"
 ],
 "breakdown": {
@@ -10046,8 +10127,8 @@
 ],
 "methods": [],
 "hits": [
-"optogenetic",
 "Optogenetic",
+"optogenetic",
 "mice"
 ],
 "breakdown": {
@@ -10084,8 +10165,8 @@
 ],
 "methods": [],
 "hits": [
-"optogenetic",
 "Optogenetic",
+"optogenetic",
 "mice"
 ],
 "breakdown": {
@@ -10275,8 +10356,8 @@
 "Optogenetic",
 "memories",
 "engram",
-"Engram",
-"memory"
+"memory",
+"Engram"
 ],
 "breakdown": {
 "optogenetics": 1.2,
@@ -10467,9 +10548,9 @@
 "hits": [
 "Participants",
 "memories",
-"Memory",
 "recall",
-"memory"
+"memory",
+"Memory"
 ],
 "breakdown": {
 "memory": 4.2
@@ -10501,10 +10582,10 @@
 "hits": [
 "Consolidation",
 "consolidation",
-"Memory",
-"adults",
 "recall",
-"memory"
+"memory",
+"adults",
+"Memory"
 ],
 "breakdown": {
 "memory": 4.2
@@ -10710,45 +10791,6 @@
 "vocalisations": 1.6
 }
 },
-"doi:10.1016/j.cognition.2026.106791": {
-"id": "doi:10.1016/j.cognition.2026.106791",
-"doi": "10.1016/j.cognition.2026.106791",
-"pmid": "43067299",
-"title": "Social relevance reshapes memory encoding and promotes false memories across sensory modalities.",
-"authors": "Zhang H, Qin X, Liu H, Wagner U, Lu C, Echterhoff G.",
-"abstract": "Memory is shaped not only by the information itself but also by its social relevance. The present study investigated whether, in the absence of misleading information, social relevance can increase false memory by altering encoding processes, and whether this effect depends on sensory modality. Using a social DRM paradigm combined with fNIRS, we manipulated item relevance (self-relevant, partner-relevant, irrelevant) and encoding modality (visual, auditory). Behavioral results showed that partner-relevant (vs. irrelevant) items elicited more false memories, indicating that social relevance can enhance false memory even in the absence of explicit misinformation. Neural findings revealed that socially relevant encoding elicited activity within frontal, temporal, and temporoparietal regions, consistent with the notion that social relevance may be linked to spontaneous monitoring processes. Further analyses indicated that frontal and temporal activity predicted subsequent false memory, whereas temporoparietal activity reflected social orienting rather than directly predicting memory distortion. These results suggest that false memory may arise not only from external misinformation but also from encoding biases triggered by social cues. Overall, this study provides new evidence for understanding how social contexts influence false memory and suggests that social relevance may shape subsequent memory performance through attentional and encoding-related processes.",
-"date": "2026-11-21",
-"source": "Cognition",
-"journal_names": [
-"Cognition",
-"Cognition",
-"Cognition"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1016/j.cognition.2026.106791",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-24",
-"jgroup": "cognitive",
-"score": 5.0,
-"topics": [
-"auditory",
-"memory"
-],
-"species": [],
-"methods": [],
-"hits": [
-"memories",
-"auditory",
-"Memory",
-"memory"
-],
-"breakdown": {
-"auditory": 1.5,
-"memory": 3.5
-}
-},
 "doi:10.64898/2026.11.20.768057": {
 "id": "doi:10.64898/2026.11.20.768057",
 "doi": "10.64898/2026.11.20.768057",
@@ -10811,8 +10853,8 @@
 "Consolidation",
 "consolidation",
 "rhythms",
-"Memory",
-"memory"
+"memory",
+"Memory"
 ],
 "breakdown": {
 "auditory": 1.5,
@@ -11131,9 +11173,9 @@
 ],
 "hits": [
 "calcium imaging",
+"memory",
 "Memory",
-"rhythm",
-"memory"
+"rhythm"
 ],
 "breakdown": {
 "auditory": 1.5,
@@ -11279,8 +11321,8 @@
 "eeg_meg"
 ],
 "hits": [
-"memory",
 "humans",
+"memory",
 "EEG"
 ],
 "breakdown": {
@@ -11396,8 +11438,8 @@
 "eeg_meg"
 ],
 "hits": [
-"memory",
 "humans",
+"memory",
 "EEG"
 ],
 "breakdown": {
@@ -11434,8 +11476,8 @@
 "hits": [
 "auditory",
 "hearing",
-"Humans",
 "recall",
+"Humans",
 "Mice"
 ],
 "breakdown": {
@@ -11552,8 +11594,8 @@
 ],
 "hits": [
 "Chemogenetic",
-"optogenetic",
-"Single-cell"
+"Single-cell",
+"optogenetic"
 ],
 "breakdown": {
 "optogenetics": 1.2,
@@ -11881,8 +11923,8 @@
 "hits": [
 "optogenetic",
 "memory",
-"Spike",
-"mouse"
+"mouse",
+"Spike"
 ],
 "breakdown": {
 "optogenetics": 1.2,
@@ -12656,8 +12698,8 @@
 "hits": [
 "neuronal activity",
 "fiber photometry",
-"optogenetic",
 "Optogenetic",
+"optogenetic",
 "mice"
 ],
 "breakdown": {
@@ -13309,8 +13351,8 @@
 "sequential",
 "macaques",
 "monkeys",
-"Humans",
-"memory"
+"memory",
+"Humans"
 ],
 "breakdown": {
 "memory": 0.7,
@@ -13433,6 +13475,38 @@
 "memory": 3.5
 }
 },
+"doi:10.64898/2026.12.18.775229": {
+"id": "doi:10.64898/2026.12.18.775229",
+"doi": "10.64898/2026.12.18.775229",
+"title": "Operational configurations link neural information dynamics to behavior",
+"authors": "Oderbolz, C.; Meyer, M.; Orpella, J.",
+"abstract": "How the brain generates successful behavior depends not only on what information it represents, but also the operations that act on this information. Here, we combined magnetoencephalography (MEG) with information decomposition to characterize the computational architecture of the cortex and how it is deployed during active cognition. We show that the cortex exhibits an intrinsic computational architecture that tightly follows its structural, functional and temporal organization, with synergistic and redundant information systematically distributed along the sensorimotor-association axis. Using speech perception as a model system for active cognition, we reveal that information processing is dynamically reconfigured along the right superior temporal gyrus, with gamma and alpha activity supporting complementary modes of information transformation and transfer. These frequency-specific dynamics are organized into low-dimensional configurations of coordinated information-processing operations that are highly consistent across individuals. Importantly, the fidelity of these configurations is associated with perceptual and decision-making performance. Together, these findings establish coordinated operational configurations as a fundamental level of organization in neural information processing, providing a framework for understanding the computational principles that link neural activity to cognition and behavior.",
+"date": "2026-12-21",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775229v1",
+"institution": "Georgetown University Medical Center",
+"published_doi": null,
+"pubtype": "new results",
+"first_seen": "2026-12-22",
+"jgroup": null,
+"score": 4.0,
+"topics": [
+"auditory"
+],
+"species": [],
+"methods": [
+"eeg_meg"
+],
+"hits": [
+"superior temporal gyrus",
+"speech",
+"MEG"
+],
+"breakdown": {
+"auditory": 3.0
+}
+},
 "doi:10.1038/s41380-026-03972-y": {
 "id": "doi:10.1038/s41380-026-03972-y",
 "doi": "10.1038/s41380-026-03972-y",
@@ -13466,8 +13540,8 @@
 ],
 "hits": [
 "chemogenetic",
-"mice",
-"fMRI"
+"fMRI",
+"mice"
 ],
 "breakdown": {
 "chemogenetics": 1.4
@@ -13672,8 +13746,8 @@
 "methods": [],
 "hits": [
 "speech production",
-"adults",
-"speech"
+"speech",
+"adults"
 ],
 "breakdown": {
 "auditory": 1.5,
@@ -14247,8 +14321,8 @@
 "methods": [],
 "hits": [
 "inferior colliculus",
-"patients",
 "auditory",
+"patients",
 "mice"
 ],
 "breakdown": {
@@ -14354,8 +14428,8 @@
 ],
 "hits": [
 "calcium imaging",
-"optogenetic",
 "Optogenetic",
+"optogenetic",
 "sequences",
 "memory"
 ],
@@ -14394,9 +14468,9 @@
 "species": [],
 "methods": [],
 "hits": [
-"memories",
 "rhythmic",
-"auditory"
+"auditory",
+"memories"
 ],
 "breakdown": {
 "auditory": 3.0,
@@ -14702,8 +14776,8 @@
 "hits": [
 "Channelrhodopsin",
 "memory",
-"mice",
-"ChR2"
+"ChR2",
+"mice"
 ],
 "breakdown": {
 "optogenetics": 2.4,
@@ -14979,8 +15053,8 @@
 "methods": [],
 "hits": [
 "memory",
-"human",
-"mouse"
+"mouse",
+"human"
 ],
 "breakdown": {
 "memory": 2.8
@@ -15795,37 +15869,6 @@
 "predictive_coding": 1.6
 }
 },
-"doi:10.64898/2026.11.20.768232": {
-"id": "doi:10.64898/2026.11.20.768232",
-"doi": "10.64898/2026.11.20.768232",
-"title": "Astrocyte-secreted Cathepsin D regulates hippocampal memory through extracellular matrix remodeling",
-"authors": "Kim, H.; Cha, S.; Ji, M.; Kim, G. H.; Shin, S. A.; Lee, S. E.; Lee, K. J.; Lee, S.-W.; Chae, S.; Park, H.",
-"abstract": "Astrocytes contribute to hippocampal cognitive functions, but how astrocyte-derived factors regulate memory formation remains unclear. Here, we identify astrocyte-secreted Cathepsin D (CtsD) as a regulator of hippocampal learning and memory. Proteomic profiling of hippocampal astrocytes upon learning identified candidates predicted to be secreted, among which we focused on CtsD, whose extracellular brain functions are unknown. Neutralizing extracellular CtsD or astrocyte-selective CtsD knockdown (aCtsD-KD) impaired hippocampal long term potentiation (LTP) and memory acquisition, suggesting an extracellular role for astrocytic CtsD. In aCtsD-KD mice, these deficits were accompanied by alterations in excitatory transmission and synaptic structures. aCtsD-KD also caused abnormal extracellular matrix (ECM) accumulation, and its partial digestion by chondroitinase ABC rescued the memory deficit, indicating that astrocytic CtsD-dependent ECM degradation contributes to hippocampal memory. Together, our findings suggest a CtsD-dependent astrocyte-matrix-synapse axis regulating hippocampal memory.",
-"date": "2026-11-21",
-"source": "bioRxiv",
-"kind": "preprint",
-"url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768232v1",
-"institution": "Korea Brain Research Institute (KBRI)",
-"published_doi": null,
-"pubtype": "new results",
-"first_seen": "2026-11-22",
-"jgroup": null,
-"score": 3.22,
-"topics": [
-"memory"
-],
-"species": [
-"rodent"
-],
-"methods": [],
-"hits": [
-"memory",
-"mice"
-],
-"breakdown": {
-"memory": 2.8
-}
-},
 "doi:10.64898/2026.11.24.769022": {
 "id": "doi:10.64898/2026.11.24.769022",
 "doi": "10.64898/2026.11.24.769022",
@@ -16078,6 +16121,37 @@
 "memory": 2.8
 }
 },
+"doi:10.64898/2026.12.19.774942": {
+"id": "doi:10.64898/2026.12.19.774942",
+"doi": "10.64898/2026.12.19.774942",
+"title": "Repeated mild blast traumatic brain injury induces sex-specific neuroinflammation and fear-related memory dysfunction in mice",
+"authors": "Zhang, Z.; Faruqi, S. K.; Alford, A.; Sun, S.; Beauclair, T. B.; Shi, R.",
+"abstract": "Blast traumatic brain injury (bTBI), prevalent among military personnel and war-zone civilians, is associated with chronic psychiatric sequelae such as memory deficits and post-traumatic stress disorder (PTSD). Clinical studies consistently report sex-dependent differences in behavioral outcomes after bTBI. However, heterogeneity in injury characteristics and patient demographics makes it difficult to define the relationship between bTBI and cognitive deficits. To address this question, we used a shock-tube mouse model of repeated mild bTBI to examine the early behavioral and cellular responses in both sexes. Male mice developed persistent, extinction-resistant fear memory, whereas female mice exhibited impaired cued fear memory retention after bTBI relative to their sex-matched sham controls. Brain histological analyses revealed sex-dependent, region-specific elevation of oxidative stress products, neuroinflammation, and blood-brain barrier disruption at the time point at which these behavioral abnormalities were detected. Notably, the regions exhibiting significant cellular changes are known to play key roles in fear-related learning and memory processing, consistent with the observed behavioral phenotypes. Together, our findings indicate that repeated mild bTBI induces sex-specific changes in the brain microenvironment that may underlie divergent fear-related behaviors in male and female mice, highlighting biological sex as a critical variable in blast injury pathology.",
+"date": "2026-12-21",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774942v1",
+"institution": "Purdue University College of Veterinary Medicine",
+"published_doi": null,
+"pubtype": "new results",
+"first_seen": "2026-12-22",
+"jgroup": null,
+"score": 3.22,
+"topics": [
+"memory"
+],
+"species": [
+"rodent"
+],
+"methods": [],
+"hits": [
+"memory",
+"mice"
+],
+"breakdown": {
+"memory": 2.8
+}
+},
 "doi:10.64898/2026.11.21.768355": {
 "id": "doi:10.64898/2026.11.21.768355",
 "doi": "10.64898/2026.11.21.768355",
@@ -16203,8 +16277,8 @@
 "single_unit"
 ],
 "hits": [
-"optogenetic",
-"Neuropixels"
+"Neuropixels",
+"optogenetic"
 ],
 "breakdown": {
 "optogenetics": 1.2
@@ -16807,8 +16881,8 @@
 "perturbation"
 ],
 "hits": [
-"rhythm",
 "lesion",
+"rhythm",
 "EEG"
 ],
 "breakdown": {
@@ -16876,9 +16950,9 @@
 "hits": [
 "electroencephalogra",
 "mnemonic",
-"humans",
+"memory",
 "Memory",
-"memory"
+"humans"
 ],
 "breakdown": {
 "memory": 1.4

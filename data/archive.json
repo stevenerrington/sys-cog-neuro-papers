@@ -36,125 +36,18 @@
 "hits": [
 "predictive processing",
 "Bayesian inference",
+"Predictive Coding",
 "predictive coding",
 "Predictive coding",
-"Predictive Coding",
 "single-neuron",
-"auditory",
 "Auditory",
+"auditory",
 "macaque",
 "Humans"
 ],
 "breakdown": {
 "auditory": 6.0,
 "predictive_coding": 8.0
-}
-},
-"doi:10.64898/2026.12.10.772944": {
-"id": "doi:10.64898/2026.12.10.772944",
-"doi": "10.64898/2026.12.10.772944",
-"pmid": null,
-"title": "A neural clock underlying an auditory memory",
-"authors": "Bahle AH, Fiete I, Fee MS.",
-"abstract": "Songbirds acquire their songs through a process reminiscent of speech acquisition in humans 1–5 ; juveniles form a memory of an adult tutor’s song and gradually refine their own vocalizations to produce a song imitation. However, the mechanisms underlying the formation of this memory and its recall during vocal practice are unknown. During adult production of this imitation, neurons in a premotor nucleus HVC produce sparse sequences of activity 6–8 and focal cooling of this region slows the produced song 9 , suggesting that HVC functions as a motor clock. In addition to its role during motor production however, HVC also has a critical though unknown role in the formation of the tutor song memory 10–13 . Here we hypothesize that HVC also acts as a clock for the auditory tutor memory. We first test a critical prediction of this framework: that focal cooling of HVC during tutoring will lead to a sped-up tutor song memory. Indeed, transient cooling during tutoring was associated with faster imitation of the tutor song, consistent with this prediction. We then recorded neurons in HVC during tutoring and found that auditory evoked activity formed sparse sequences and became more tutor song selective after tutoring. Finally, we use a computational model to show that Hebbian learning during tutoring explains the effect of cooling, as well as the emergence of selectivity in a circuit that stores a memory of the tutor song as a negative image. This work gives insight into the mechanism by which temporally structured memories are formed and recalled in neural circuits.",
-"date": "2026-12-12",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.12.10.772944",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-12-13",
-"jgroup": null,
-"score": 29.75,
-"topics": [
-"auditory",
-"memory",
-"auditory_memory",
-"sequences",
-"vocalisations"
-],
-"species": [
-"human",
-"other"
-],
-"methods": [
-"perturbation",
-"modelling"
-],
-"hits": [
-"computational model",
-"auditory memor",
-"vocalization",
-"Songbirds",
-"sequences",
-"auditory",
-"memories",
-"cooling",
-"humans",
-"memory",
-"speech",
-"recall"
-],
-"breakdown": {
-"auditory": 7.5,
-"memory": 4.2,
-"auditory_memory": 6.6,
-"sequences": 1.3,
-"vocalisations": 3.2
-}
-},
-"doi:10.1088/1741-2552/aebdcf": {
-"id": "doi:10.1088/1741-2552/aebdcf",
-"doi": "10.1088/1741-2552/aebdcf",
-"pmid": "42981600",
-"title": "Decoding sequence auditory expectations for clinical diagnostic and prognostic assessment of prolonged disorders of consciousness.",
-"authors": "Luo R, Huang Y, Xue C, Yu Q, Hu N, Wei Y, Liu H, Laureys SD, Di H, Meng J.",
-"abstract": "Objective. Electroencephalogram (EEG) features are important objective markers for diagnostic and prognostic evaluation of prolonged disorders of consciousness (DOC). However, task-based EEG paradigms are limited by mismatches between task demands and patients' residual awareness, as well as the limited individual assessment capacity of machine-learning-based detection frameworks. Approach. In this study, we proposed a low-demand DOC detection strategy by decoding expectations of global regularities in sequence auditory stimulation using a modified local-global paradigm. Three single-trial classification frameworks using canonical correlation analysis, principal component analysis, and xDAWN for feature extraction were developed for individualized detection of global-regularity expectations. We further established awareness evaluation criteria based on single-trial classification outcomes and evaluated their diagnostic and prognostic effectiveness in a DOC experiment. Main results. Experiments in healthy participants demonstrated that the principal components of event-related potentials associated with global regularities were preserved under the proposed detection strategy. Compared with the original local-global paradigm, this strategy significantly improved single-trial classification performance for global effects by up to 15%. Electrophysiological analyses indicated that this improvement was driven by larger EEG response differences for global effects and more stable trial-to-trial neural states. In a cohort of 20 DOC patients, the proposed evaluation criteria achieved an individual diagnostic balanced accuracy of 68.8% (sensitivity = 50%; specificity = 87.5%), and a prognostic balanced accuracy of 60.5% (sensitivity = 50%; specificity = 71%). Significance. These findings demonstrate that decoding sequential auditory expectations enables effective low-demand individualized diagnostic and prognostic assessment in DOC, advancing the clinical applicability of EEG-based awareness evaluation.",
-"date": "2026-11-23",
-"source": "Journal of Neural Engineering",
-"journal_names": [
-"Journal of neural engineering",
-"J Neural Eng",
-"J Neural Eng"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1088/1741-2552/aebdcf",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-09",
-"jgroup": "computational",
-"score": 27.88,
-"topics": [
-"auditory",
-"local_global",
-"clas",
-"sequences"
-],
-"species": [
-"human"
-],
-"methods": [
-"eeg_meg"
-],
-"hits": [
-"auditory stimulation",
-"global regularit",
-"global effect",
-"participants",
-"local-global",
-"sequential",
-"sequence",
-"auditory",
-"EEG"
-],
-"breakdown": {
-"auditory": 6.0,
-"local_global": 6.6,
-"clas": 2.2,
-"sequences": 6.5
 }
 },
 "doi:10.1523/jneurosci.1148-26.2026": {
@@ -191,19 +84,77 @@
 ],
 "hits": [
 "participants",
-"listening",
 "syntactic",
+"listening",
 "acoustic",
 "Syntax",
-"syntax",
-"speech",
 "Prosod",
 "prosod",
+"syntax",
+"speech",
 "MEG"
 ],
 "breakdown": {
 "auditory": 9.0,
 "dependencies": 11.0
+}
+},
+"doi:10.1038/s41586-026-11469-5": {
+"id": "doi:10.1038/s41586-026-11469-5",
+"doi": "10.1038/s41586-026-11469-5",
+"pmid": "43234962",
+"title": "A neural clock underlying an auditory memory.",
+"authors": "Bahle AH, Fiete IR, Fee MS.",
+"abstract": "Songbirds acquire their songs through a process reminiscent of speech acquisition in humans1-5. Juvenile birds form a memory of an adult tutor song and gradually refine their own vocalizations to produce a song imitation. The mechanisms that underlie the formation of this memory and its recall during vocal practice are unknown. During adult singing, neurons in the premotor nucleus HVC produce sparse sequences of activity6-8, and focal HVC cooling slows the song9. This effect suggests that HVC functions as a motor clock. However, HVC also has a crucial but unknown role in forming the tutor song memory10. Here we propose that HVC also acts as a clock for this auditory memory11-14. We first test a key prediction that cooling HVC during tutoring will generate a faster tutor song memory. Transient cooling during tutoring led to a sped-up imitation of the tutor song. Recordings of HVC neurons during tutoring revealed that auditory-evoked activity formed sparse sequences and became more selective for the tutor song after tutoring. Finally, we use a computational model to show that Hebbian learning during tutoring explains the effect of cooling. We also demonstrate the emergence of selectivity in a circuit that stores a memory of the tutor song as a negative image15. This work provides insight into the mechanisms by which temporally structured memories are formed and recalled in neural circuits.",
+"date": "2026-12-23",
+"source": "Nature",
+"journal_names": [
+"Nature",
+"Nature",
+"Nature"
+],
+"kind": "journal",
+"url": "https://doi.org/10.1038/s41586-026-11469-5",
+"institution": "",
+"published_doi": null,
+"pubtype": "",
+"first_seen": "2026-12-13",
+"preprint_url": "https://doi.org/10.64898/2026.12.10.772944",
+"jgroup": "flagship",
+"score": 26.0,
+"topics": [
+"auditory",
+"memory",
+"auditory_memory",
+"sequences",
+"vocalisations"
+],
+"species": [
+"other"
+],
+"methods": [
+"perturbation",
+"modelling"
+],
+"hits": [
+"computational model",
+"auditory memor",
+"vocalization",
+"sequences",
+"Songbirds",
+"memories",
+"auditory",
+"cooling",
+"recall",
+"memory",
+"speech"
+],
+"breakdown": {
+"auditory": 7.5,
+"memory": 4.2,
+"auditory_memory": 8.8,
+"sequences": 1.3,
+"vocalisations": 3.2
 }
 },
 "doi:10.64898/2026.12.18.775091": {
@@ -239,8 +190,8 @@
 "auditory",
 "hearing",
 "memory",
-"speech",
 "adults",
+"speech",
 "sounds",
 "sound"
 ],
@@ -288,9 +239,9 @@
 "sequential",
 "sequences",
 "sequence",
-"spiking",
-"monkeys",
 "macaque",
+"monkeys",
+"spiking",
 "memory"
 ],
 "breakdown": {
@@ -331,8 +282,8 @@
 "hits": [
 "electrocorticograph",
 "vocal communication",
-"single neuron",
 "vocal control",
+"single neuron",
 "vocalization",
 "acoustic",
 "marmoset",
@@ -378,15 +329,15 @@
 "eeg_meg"
 ],
 "hits": [
-"predictive processing",
 "Predictive Processing",
-"listening",
-"listeners",
+"predictive processing",
 "surprisal",
+"listeners",
+"listening",
 "acoustic",
 "syllabl",
-"speech",
 "Speech",
+"speech",
 "MEG"
 ],
 "breakdown": {
@@ -479,8 +430,8 @@
 "vocalization",
 "Auditory",
 "auditory",
-"speech",
 "prosod",
+"speech",
 "fMRI"
 ],
 "breakdown": {
@@ -526,9 +477,9 @@
 "zebra finch",
 "Zebra finch",
 "Acoustic",
+"Auditory",
 "acoustic",
 "auditory",
-"Auditory",
 "hearing",
 "adults",
 "sound"
@@ -571,12 +522,12 @@
 "single_unit"
 ],
 "hits": [
-"single neurons",
 "vocal learning",
+"single neurons",
 "zebra finch",
+"Auditory",
 "songbird",
 "auditory",
-"Auditory",
 "syllabl",
 "sounds"
 ],
@@ -614,8 +565,8 @@
 "hits": [
 "local field potentials",
 "marmosets",
-"rhythm",
-"spikes"
+"spikes",
+"rhythm"
 ],
 "breakdown": {
 "auditory": 6.0
@@ -699,12 +650,12 @@
 ],
 "hits": [
 "consolidation",
-"auditory",
 "memories",
-"memory",
-"Memory",
-"adults",
+"auditory",
 "sounds",
+"memory",
+"adults",
+"Memory",
 "sound",
 "EEG"
 ],
@@ -819,8 +770,8 @@
 "hits": [
 "speech production",
 "vocal learning",
-"auditory",
 "rhythmic",
+"auditory",
 "speech"
 ],
 "breakdown": {
@@ -861,10 +812,10 @@
 "listening",
 "acoustic",
 "auditory",
-"Hearing",
 "hearing",
-"speech",
+"Hearing",
 "Heschl",
+"speech",
 "human",
 "fMRI"
 ],
@@ -942,11 +893,11 @@
 "hits": [
 "ultrasonic vocali",
 "vocalization",
-"acoustic",
 "sequence",
+"acoustic",
 "auditory",
-"USVs",
-"mice"
+"mice",
+"USVs"
 ],
 "breakdown": {
 "auditory": 3.0,
@@ -1032,14 +983,14 @@
 ],
 "hits": [
 "rhythmic",
-"melodic",
-"oddball",
 "musical",
+"oddball",
+"melodic",
+"melody",
 "rhythm",
 "Humans",
-"melody",
-"Music",
 "music",
+"Music",
 "fMRI"
 ],
 "breakdown": {
@@ -1161,8 +1112,8 @@
 "hits": [
 "mismatch negativity",
 "Mismatch Negativity",
-"auditory",
 "children",
+"auditory",
 "speech",
 "sounds",
 "MMN"
@@ -1321,9 +1272,9 @@
 ],
 "hits": [
 "participants",
-"auditory",
 "deviants",
 "Auditory",
+"auditory",
 "oddball",
 "tones",
 "MEG"
@@ -1365,8 +1316,8 @@
 "predictive processing",
 "predictive coding",
 "Participants",
-"auditory",
 "Auditory",
+"auditory",
 "tones",
 "EEG"
 ],
@@ -1405,8 +1356,8 @@
 "magnetoencephalogra",
 "envelope tracking",
 "neural tracking",
-"listeners",
 "surprisal",
+"listeners",
 "speech"
 ],
 "breakdown": {
@@ -1451,8 +1402,8 @@
 "surprisal",
 "acoustic",
 "auditory",
-"speech",
 "Speech",
+"speech",
 "EEG"
 ],
 "breakdown": {
@@ -1494,8 +1445,8 @@
 ],
 "hits": [
 "participants",
-"listening",
 "surprisal",
+"listening",
 "acoustic",
 "auditory",
 "EEG"
@@ -1538,8 +1489,8 @@
 "oddball",
 "speech",
 "sounds",
-"sound",
 "human",
+"sound",
 "EEG"
 ],
 "breakdown": {
@@ -1621,49 +1572,6 @@
 "sequences": 6.5
 }
 },
-"doi:10.64898/2026.11.21.768331": {
-"id": "doi:10.64898/2026.11.21.768331",
-"doi": "10.64898/2026.11.21.768331",
-"pmid": null,
-"title": "Reduced bushy cell firing limits binaural coding after cochlear synaptopathy",
-"authors": "Ashida G, Tollin DJ.",
-"abstract": "Listeners can experience difficulties with spatial hearing and speech understanding in complex acoustic environments despite near-normal hearing thresholds. Cochlear synaptopathy, which reduces auditory nerve input without elevating thresholds, is one candidate mechanism, but how this peripheral deafferentation disrupts binaural processing remains unclear. We adapted a physiologically constrained computational model incorporating the auditory periphery, spherical and globular bushy cells of the cochlear nucleus and the lateral superior olive (LSO) to examine the separate and combined effects of reduced afferent input and degraded spike timing. Synaptopathy was modeled as loss of auditory nerve inputs to bushy cells, whereas central myelin dysfunction was modeled as increased temporal jitter in bushy cell outputs. Loss of auditory nerve input substantially reduced bushy cell firing rates without degrading phase locking. Despite this preserved temporal precision, binaural tuning in the LSO declined disproportionately, where moderate afferent loss produced substantial reductions in sensitivity to interaural envelope phase differences. In contrast, temporal jitter preserved bushy cell firing rates but degraded phase locking and binaural tuning. Selective loss of input to excitatory versus inhibitory pathways produced opposite changes in overall LSO firing rate, yet both reduced binaural interaction. These results identify two mechanistically distinct routes to impaired binaural coding: too few precisely timed spikes, and a sufficient number of spikes arriving with inadequate temporal precision. These results predict that correcting myelin-related timing deficits alone would leave substantial binaural coding impairment when cochlear deafferentation persists, motivating interventions that address both diminished afferent drive and impaired transmission.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.21.768331",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-24",
-"jgroup": null,
-"score": 14.38,
-"topics": [
-"auditory"
-],
-"species": [
-"human"
-],
-"methods": [
-"single_unit",
-"modelling"
-],
-"hits": [
-"computational model",
-"Listeners",
-"acoustic",
-"auditory",
-"Cochlea",
-"hearing",
-"cochlea",
-"speech",
-"spike"
-],
-"breakdown": {
-"auditory": 9.0
-}
-},
 "doi:10.64898/2026.12.10.772918": {
 "id": "doi:10.64898/2026.12.10.772918",
 "doi": "10.64898/2026.12.10.772918",
@@ -1697,8 +1605,8 @@
 "Prediction Error",
 "prediction error",
 "listeners",
-"Surprise",
 "surprise",
+"Surprise",
 "human",
 "fMRI"
 ],
@@ -1739,8 +1647,8 @@
 "hits": [
 "inferior colliculus",
 "fiber photometry",
-"vocalization",
 "Chemogenetic",
+"vocalization",
 "Auditory",
 "auditory",
 "hearing",
@@ -1829,8 +1737,8 @@
 "sequences",
 "auditory",
 "musical",
-"tones",
 "music",
+"tones",
 "MEG"
 ],
 "breakdown": {
@@ -2056,11 +1964,11 @@
 "hits": [
 "auditory",
 "speech",
-"sound",
 "pitch",
-"human",
-"tones",
 "music",
+"tones",
+"sound",
+"human",
 "fMRI"
 ],
 "breakdown": {
@@ -2180,8 +2088,8 @@
 "participants",
 "sequences",
 "rhythmic",
-"melodic",
 "musical",
+"melodic",
 "music"
 ],
 "breakdown": {
@@ -2303,11 +2211,11 @@
 "cortical tracking",
 "listening",
 "auditory",
-"Hearing",
 "hearing",
+"Hearing",
 "memory",
-"speech",
 "adults",
+"speech",
 "EEG"
 ],
 "breakdown": {
@@ -2349,8 +2257,8 @@
 "speech production",
 "participants",
 "auditory",
-"speech",
 "sounds",
+"speech",
 "sound"
 ],
 "breakdown": {
@@ -2427,9 +2335,9 @@
 "prediction error",
 "participants",
 "pure tones",
+"pure-tone",
 "listeners",
 "Listeners",
-"pure-tone",
 "hearing",
 "speech",
 "tones"
@@ -2472,12 +2380,12 @@
 "hits": [
 "Predictive processing",
 "listening",
-"auditory",
-"Auditory",
 "rhythmic",
+"Auditory",
+"auditory",
 "rhythms",
-"humans",
 "sounds",
+"humans",
 "sound"
 ],
 "breakdown": {
@@ -2520,12 +2428,12 @@
 "single_unit"
 ],
 "hits": [
-"single-unit",
 "optogenetic",
+"single-unit",
 "auditory",
+"recall",
 "humans",
 "memory",
-"recall",
 "mice"
 ],
 "breakdown": {
@@ -2689,8 +2597,8 @@
 "calcium imaging",
 "listening",
 "auditory",
-"Sounds",
 "sounds",
+"Sounds",
 "sound",
 "mouse"
 ],
@@ -2728,8 +2636,8 @@
 ],
 "hits": [
 "deep neural network",
-"listening",
 "listeners",
+"listening",
 "auditory",
 "hearing",
 "speech",
@@ -2774,8 +2682,8 @@
 "population activity",
 "vocal behavior",
 "contact calls",
-"vocalization",
 "inactivation",
+"vocalization",
 "acoustic",
 "auditory",
 "gerbils",
@@ -2784,6 +2692,47 @@
 "breakdown": {
 "auditory": 3.0,
 "vocalisations": 4.8
+}
+},
+"doi:10.31234/feut3_v1": {
+"id": "doi:10.31234/feut3_v1",
+"doi": "10.31234/feut3_v1",
+"pmid": null,
+"title": "Perfect regularity but imperfect benefits: How humans perceive isochronous sounds",
+"authors": "van der Werff J, Giomo D, Leonetti S, Ravignani A, Kotz SA, Verga L.",
+"abstract": "Isochrony, the presentation of sounds at equal time intervals, is the default temporal structure in auditory experiments, yet it is rarely found in natural environments. What does a decade of research tell us about how humans perceive and benefit from perfect temporal regularity? Following PRISMA guidelines, we screened 19,736 records and synthesized 234 experiments with healthy adults in which isochronous auditory sequences (IASs) were presented at inter-onset intervals of 250–1500 ms. We asked (1) whether IASs are processed differently than non-isochronous ones, and (2) how tempo, sound properties, sensory modality, attention, and task modulate that processing. Synchronization is most accurate at intermediate tempi (roughly 450–1100 ms), with low-pitched sounds, and with auditory rather than visual pacing. Isochrony reliably engages the motor system and shapes beta-band dynamics, even in passive listening. However, its perceptual benefits are smaller and less consistent than theory predicts: advantages for target detection in isochronous versus anisochronous contexts often fail to replicate, in-phase benefits predicted by dynamic attending theory are frequently absent, and predictable non-isochronous sequences can be just as effective. Listeners also impose grouping on physically identical sounds (subjective rhythmization). We propose that isochrony is best viewed as an especially efficient form of temporal predictability whose effects depend on tempo, sound, task, and listener. We further offer recommendations for stimulus choices, reporting, and replication.",
+"date": "2026-12-23",
+"source": "PsyArXiv",
+"journal_names": [],
+"kind": "preprint",
+"url": "https://doi.org/10.31234/feut3_v1",
+"institution": "",
+"published_doi": null,
+"pubtype": "",
+"first_seen": "2026-12-24",
+"jgroup": null,
+"score": 12.88,
+"topics": [
+"auditory",
+"sequences"
+],
+"species": [
+"human"
+],
+"methods": [],
+"hits": [
+"sequences",
+"Listeners",
+"listening",
+"listener",
+"auditory",
+"humans",
+"sounds",
+"sound"
+],
+"breakdown": {
+"auditory": 9.0,
+"sequences": 1.3
 }
 },
 "doi:10.64898/2026.12.11.26370232": {
@@ -2816,55 +2765,17 @@
 ],
 "hits": [
 "Participants",
-"Rhythmic",
 "rhythmic",
+"Rhythmic",
 "rhythm",
-"memory",
 "lesion",
+"memory",
 "Rhythm",
 "Music"
 ],
 "breakdown": {
 "auditory": 9.0,
 "memory": 0.7
-}
-},
-"doi:10.64898/2026.11.20.768133": {
-"id": "doi:10.64898/2026.11.20.768133",
-"doi": "10.64898/2026.11.20.768133",
-"pmid": null,
-"title": "Distinct effects of aging and hearing loss on mouse auditory cortex",
-"authors": "Fouda S, Sakata S.",
-"abstract": "Age-related hearing loss is accompanied by changes in auditory cortical activity, but it remains unclear which changes reflect aging itself and which depend on the loss of peripheral input. Here we compared spontaneous and sound-evoked activity in the auditory cortex of awake C57BL/6J (C57) mice, which develop early-onset hearing loss, with that of C57BL/6J × CBA/Ca F1 hybrid mice, which retain their hearing. In both strains, aging increased the irregularity of spontaneous firing and reduced the spike-timing precision of narrow-spiking neurons during natural sound presentation. In C57 mice, aging was additionally associated with a greater loss of sound-responsive neurons, increased spontaneous firing of broad-spiking neurons and more variable sound-evoked spike trains. At the level of individual neurons, the effect of sound on contrast entropy, a firing-rate-normalized measure of spike-pattern diversity, also diverged between strains with age and became negative in middle-aged and old C57’s neurons. Nevertheless, population activity discriminated spontaneous, natural sound-evoked and noise-evoked conditions with high accuracy at every age in both strains. Thus, aging and hearing loss have distinct effects on the spiking of individual auditory cortical neurons, whereas population activity continues to discriminate sound conditions.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.20.768133",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-23",
-"jgroup": null,
-"score": 12.65,
-"topics": [
-"auditory"
-],
-"species": [
-"rodent"
-],
-"methods": [
-"single_unit"
-],
-"hits": [
-"auditory",
-"hearing",
-"sound",
-"spike",
-"mice"
-],
-"breakdown": {
-"auditory": 9.0
 }
 },
 "doi:10.64898/2026.12.08.772451": {
@@ -2896,9 +2807,9 @@
 ],
 "hits": [
 "local field potential",
-"auditory",
-"Auditory",
 "rhythmic",
+"Auditory",
+"auditory",
 "rhythms",
 "mice"
 ],
@@ -2936,11 +2847,11 @@
 "hits": [
 "Listeners",
 "auditory",
-"Hearing",
 "hearing",
+"Hearing",
 "sounds",
-"sound",
 "human",
+"sound",
 "EEG"
 ],
 "breakdown": {
@@ -2978,9 +2889,9 @@
 "auditory",
 "Musical",
 "rhythm",
+"music",
 "Music",
 "human",
-"music",
 "EEG"
 ],
 "breakdown": {
@@ -3015,11 +2926,11 @@
 "methods": [],
 "hits": [
 "sequential",
-"Chunking",
 "chunking",
+"Chunking",
+"recall",
 "memory",
 "Memory",
-"recall",
 "Human"
 ],
 "breakdown": {
@@ -3064,8 +2975,8 @@
 "acoustic",
 "auditory",
 "musical",
-"Music",
 "music",
+"Music",
 "EEG"
 ],
 "breakdown": {
@@ -3106,8 +3017,8 @@
 "hits": [
 "neural tracking",
 "listeners",
-"auditory",
 "listener",
+"auditory",
 "speech",
 "sound",
 "EEG"
@@ -3146,9 +3057,9 @@
 "hits": [
 "listeners",
 "Listeners",
+"listener",
 "acoustic",
 "auditory",
-"listener",
 "musical",
 "hearing",
 "speech",
@@ -3191,8 +3102,8 @@
 "hits": [
 "Participants",
 "sequences",
-"auditory",
 "rhythmic",
+"auditory",
 "speech",
 "MEG"
 ],
@@ -3235,45 +3146,6 @@
 "breakdown": {
 "memory": 2.8,
 "sequences": 7.8
-}
-},
-"doi:10.64898/2026.11.19.26368469": {
-"id": "doi:10.64898/2026.11.19.26368469",
-"doi": "10.64898/2026.11.19.26368469",
-"pmid": null,
-"title": "Remote auditory task performance, cognition, and APOE4 across two dementia-risk cohorts",
-"authors": "Happs C, Toma A, Koychev I, Malhotra P, O’Brien JT, Ritchie CW, Muniz-Terrera G, Lad M.",
-"abstract": "Background: Difficulty hearing speech in noise is associated with cognitive ageing and dementia risk. It is unclear whether performance on remote auditory tasks reflects the apolipoprotein E (APOE) ϵ4 allele, the strongest common genetic risk factor for Alzheimer’s disease, or broader cognitive and ageing processes. Methods. We analysed two independent cohorts: the Great Minds research register of older adults and the mid-life PREVENT Dementia programme. Both completed the same remote auditory battery: digits-in-noise, speech-in-babble, auditory working-memory precision for tone frequency and for amplitude-modulation rate, and the Goldsmiths Musical Sophistication Index. Cognitive outcomes were paired-associate learning in Great Minds, and the Four Mountains Task, Supermarket Task and selected COGNITO scores in PREVENT. Associations were tested with covariate-adjusted robust regression and false-discovery-rate (FDR) correction. Results. The analytic samples comprised 164 Great Minds and 90 PREVENT participants (mean age 70.6 vs 56.8 years). APOE ϵ4 carrier status was not associated with any auditory measure in either cohort (all FDR-corrected p>0.70). In Great Minds, better speech-in-babble performance and better amplitude-modulation-rate working-memory precision were each associated with better paired-associate learning (both FDR-corrected p=0.019). In PREVENT, no auditory measure was associated with spatial-memory or COGNITO scores after age and sex adjustment and FDR correction. Conclusions. Remote auditory task performance was associated with memory in the older cohort but not with APOE ϵ4 carrier status in either cohort, although the samples could not exclude small genotype effects. Longitudinal studies are needed to determine whether remote auditory testing predicts cognitive change.",
-"date": "2026-11-23",
-"source": "medRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.19.26368469",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-24",
-"jgroup": null,
-"score": 12.12,
-"topics": [
-"auditory",
-"memory"
-],
-"species": [
-"human"
-],
-"methods": [],
-"hits": [
-"participants",
-"auditory",
-"hearing",
-"Musical",
-"memory",
-"speech"
-],
-"breakdown": {
-"auditory": 9.0,
-"memory": 0.7
 }
 },
 "doi:10.64898/2026.12.04.771513": {
@@ -3428,8 +3300,8 @@
 "participants",
 "listening",
 "Auditory",
-"monkey",
-"speech"
+"speech",
+"monkey"
 ],
 "breakdown": {
 "auditory": 7.5
@@ -3505,9 +3377,9 @@
 "hits": [
 "participants",
 "auditory",
-"Music",
+"Voxel",
 "music",
-"Voxel"
+"Music"
 ],
 "breakdown": {
 "auditory": 7.5
@@ -3551,49 +3423,48 @@
 "memory": 0.7
 }
 },
-"doi:10.1016/j.brs.2026.103264": {
-"id": "doi:10.1016/j.brs.2026.103264",
-"doi": "10.1016/j.brs.2026.103264",
-"pmid": "43072614",
-"title": "Manipulating speech perception with amplitude-modulated kilohertz magnetic perturbation (AM-kTMP).",
-"authors": "Pari RK, Merrick C, Reber P, Luu C, Ivry RB, Sheltraw D, Labruna L, Zoefel B.",
-"abstract": "Background Speech perception has been hypothesized to exploit neural activity that entrains to the rhythmic properties of the utterance. Perceptual sensitivity varies with the phase of oscillatory activity induced by speech, and with an external oscillatory perturbation induced by transcranial alternating current stimulation (tACS) over the temporal lobe. However, current non-invasive brain stimulation (NIBS) methods suffer from limitations that include peripheral nerve stimulation and hinder neural entrainment research. Methods Here we used a new form of NIBS, kilohertz transcranial magnetic perturbation (kTMP), in which a low frequency perturbation is created by the amplitude modulation (AM) of a continuous high-frequency carrier signal (3.5 kHz). As a magnetic induction method, kTMP can produce much higher electrical fields at the cortical surface than tACS and reduces cutaneous co-stimulation. Human participants (n = 40) listened to sequences of rhythmic speech while receiving kTMP with an AM component of 3.125 Hz. Results The phasic modulation of perceptual sensitivity was greater during AM-kTMP than during sham stimulation, consistent with the hypothesis that AM-kTMP entrained neural activity underlying speech perception. Participants' ratings of rhythmic sensations and other side effects did not differ between AM-kTMP and sham stimulation. Conclusions Together with its reduced peripheral stimulation, our results highlight kTMP as a promising NIBS method for modulating frequency-specific brain dynamics in speech perception.",
-"date": "2026-11-23",
-"source": "Brain Stimulation",
+"doi:10.1016/j.cub.2026.11.066": {
+"id": "doi:10.1016/j.cub.2026.11.066",
+"doi": "10.1016/j.cub.2026.11.066",
+"pmid": "43233969",
+"title": "Informational masking constrains vocal communication in treefrogs.",
+"authors": "Gupta S, Kalra L, Drummer L, Rose GJ, Bee MA.",
+"abstract": "Animals often communicate acoustically in noisy social environments, yet knowledge of how receivers extract relevant information from overlapping sounds is incomplete. Studies of animal communication in noise are typically based on a traditional filterbank model of hearing focused on energetic masking, where spectrotemporal overlap in peripheral auditory filters limits signal audibility. By contrast, studies of human speech show that background sounds can also interfere with selecting and attending to otherwise audible signals in a phenomenon known as informational masking. Whether informational masking constrains acoustic communication in nonhuman animals remains poorly understood. Using controlled laboratory experiments with treefrogs (Hyla chrysoscelis), we demonstrate that informational masking can impair crucial mate-choice decisions when vocal signals and other concurrent sounds share similar temporal features. These impacts spanned a wide range of signal-to-noise ratios, were strongest when interfering sounds fell within a frequency band salient for vocal processing, and occurred even when signals and interfering sounds stimulated different sensory organs in the inner ear. Our findings challenge conventional views on how noise impacts animals by establishing informational masking as a general communication problem shared by humans and other animals. These results highlight the need to distinguish between energetic and informational masking to understand the evolution of signaling in complex acoustic environments.",
+"date": "2026-12-23",
+"source": "Current Biology",
 "journal_names": [
-"Brain stimulation",
-"Brain Stimul",
-"Brain Stimul"
+"Current biology : CB",
+"Curr Biol",
+"Curr Biol"
 ],
 "kind": "journal",
-"url": "https://doi.org/10.1016/j.brs.2026.103264",
+"url": "https://doi.org/10.1016/j.cub.2026.11.066",
 "institution": "",
 "published_doi": null,
 "pubtype": "",
-"first_seen": "2026-11-26",
-"jgroup": "imaging",
+"first_seen": "2026-12-24",
+"jgroup": "flagship",
 "score": 11.62,
 "topics": [
 "auditory",
-"sequences"
+"vocalisations"
 ],
 "species": [
 "human"
 ],
-"methods": [
-"perturbation"
-],
+"methods": [],
 "hits": [
-"transcranial magnetic",
-"sequences",
-"rhythmic",
+"vocal communication",
+"acoustic",
+"auditory",
+"hearing",
 "speech",
-"Speech",
-"Human"
+"sounds",
+"human"
 ],
 "breakdown": {
-"auditory": 7.5,
-"sequences": 1.3
+"auditory": 4.5,
+"vocalisations": 4.8
 }
 },
 "doi:10.1016/j.bandc.2026.106514": {
@@ -3627,8 +3498,8 @@
 "eeg_meg"
 ],
 "hits": [
-"sequentially",
 "serial order",
+"sequentially",
 "sequences",
 "sequence",
 "ordinal",
@@ -3720,8 +3591,8 @@
 "auditory",
 "hearing",
 "speech",
-"sound",
-"spike"
+"spike",
+"sound"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -3756,8 +3627,8 @@
 "single-cell",
 "acoustic",
 "auditory",
-"tonotop",
 "hearing",
+"tonotop",
 "cochlea",
 "sound"
 ],
@@ -3836,9 +3707,9 @@
 "Speech production",
 "Acoustic",
 "acoustic",
-"speech",
+"Speech",
 "adults",
-"Speech"
+"speech"
 ],
 "breakdown": {
 "auditory": 7.5,
@@ -3872,11 +3743,11 @@
 "methods": [],
 "hits": [
 "pure-tone",
-"auditory",
 "Auditory",
+"auditory",
 "cochlea",
-"speech",
 "Speech",
+"speech",
 "human"
 ],
 "breakdown": {
@@ -3910,8 +3781,8 @@
 "rhythmic",
 "musical",
 "rhythm",
-"human",
-"music"
+"music",
+"human"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -3986,15 +3857,15 @@
 ],
 "methods": [],
 "hits": [
-"acoustic",
 "rhythmic",
+"acoustic",
 "rhythm",
 "speech",
 "pitch",
-"Music",
+"music",
 "Pitch",
-"human",
-"music"
+"Music",
+"human"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4033,13 +3904,13 @@
 "Participants",
 "pure tones",
 "Listeners",
+"Auditory",
 "acoustic",
 "auditory",
-"Auditory",
 "timbre",
 "sounds",
-"sound",
-"pitch"
+"pitch",
+"sound"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4075,8 +3946,8 @@
 "listening",
 "auditory",
 "tonotop",
-"humans",
 "sounds",
+"humans",
 "sound",
 "Sound",
 "bats"
@@ -4221,9 +4092,9 @@
 "hits": [
 "listening",
 "auditory",
+"music",
 "sound",
-"human",
-"music"
+"human"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4259,11 +4130,11 @@
 ],
 "methods": [],
 "hits": [
-"listening",
 "listeners",
+"listening",
 "hearing",
-"speech",
-"Speech"
+"Speech",
+"speech"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4299,9 +4170,9 @@
 "Listeners",
 "auditory",
 "sounds",
+"tones",
 "sound",
-"human",
-"tones"
+"human"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4413,9 +4284,9 @@
 "listening",
 "auditory",
 "hearing",
-"speech",
+"Speech",
 "adults",
-"Speech"
+"speech"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4489,13 +4360,50 @@
 ],
 "methods": [],
 "hits": [
-"listening",
 "listeners",
+"listening",
 "auditory",
 "hearing",
-"speech",
 "prosod",
+"speech",
 "human"
+],
+"breakdown": {
+"auditory": 9.0
+}
+},
+"doi:10.31234/osf.io/2jy4r_v3": {
+"id": "doi:10.31234/osf.io/2jy4r_v3",
+"doi": "10.31234/osf.io/2jy4r_v3",
+"pmid": null,
+"title": "Tracking Two Distributions at Once? Evidence from Bilingual Speech Perception",
+"authors": "Wong BWL, Samuel AG, Myers E, Kapnoula EC.",
+"abstract": "Speech perception involves substantial acoustic variability, requiring listeners to adapt to the statistical properties of speech cues. While previous studies show that listeners adjust speech categorization based on the variability of acoustic cues, most evidence for this effect comes from monolingual contexts. It remains unclear whether bilingual listeners can track distributional statistics across two languages simultaneously. The present study examined distributional learning in bilingual speech perception using a Visual World Paradigm with eye-tracking. Two experiments tested whether bilingual listeners adjust their perception of the /b/–/p/ contrast based on the variance of voice onset time (VOT) distributions. Spanish–Basque bilinguals (Experiment 1) and Spanish–English bilinguals (Experiment 2) were exposed to narrow or wide VOT distributions in each language, with either the same or different distributional variances across languages. Distributional learning was assessed using two measures: the slope of categorization functions based on mouse-click responses and the proportion of fixations to referents of phonological competitors. Of these two measures, only competitor fixations revealed evidence for distributional learning, with the clearest evidence observed when Spanish–Basque bilinguals encountered the same VOT variance. Although listeners remained sensitive to distributional variance when the two languages differed in variability, there was little evidence that they independently adapted to the distributional statistics of each language. We found no clear evidence that cross-language VOT overlap affected adaptation. Together, these findings suggest that bilingual listeners may draw on shared distributional knowledge across languages, with distributional sensitivity more readily detected in lexical competition than in overt categorization.",
+"date": "2026-12-24",
+"source": "PsyArXiv",
+"journal_names": [],
+"kind": "preprint",
+"url": "https://doi.org/10.31234/osf.io/2jy4r_v3",
+"institution": "",
+"published_doi": null,
+"pubtype": "",
+"first_seen": "2026-12-24",
+"jgroup": null,
+"score": 11.25,
+"topics": [
+"auditory"
+],
+"species": [
+"human",
+"rodent"
+],
+"methods": [],
+"hits": [
+"listeners",
+"acoustic",
+"Speech",
+"speech",
+"mouse"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4572,8 +4480,8 @@
 "channelrhodopsin",
 "optogenetic",
 "ChRmine",
-"GCaMP",
 "spike",
+"GCaMP",
 "mice"
 ],
 "breakdown": {
@@ -4609,8 +4517,8 @@
 "hits": [
 "Speech production",
 "acoustic",
-"speech",
 "Speech",
+"speech",
 "voxel"
 ],
 "breakdown": {
@@ -4646,8 +4554,8 @@
 "hits": [
 "ultrasonic vocali",
 "vocal behavior",
-"vocalization",
 "Vocalization",
+"vocalization",
 "mice"
 ],
 "breakdown": {
@@ -4683,16 +4591,16 @@
 ],
 "hits": [
 "pure tones",
+"Auditory",
 "acoustic",
 "auditory",
-"Auditory",
 "spiking",
+"melody",
 "ferret",
 "sounds",
-"melody",
-"sound",
 "pitch",
-"Pitch"
+"Pitch",
+"sound"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4764,10 +4672,10 @@
 ],
 "hits": [
 "pure tone",
-"Hearing",
 "hearing",
-"lesion",
+"Hearing",
 "recall",
+"lesion",
 "Human"
 ],
 "breakdown": {
@@ -4887,53 +4795,14 @@
 "auditory",
 "deviant",
 "sounds",
-"sound",
 "Human",
+"sound",
 "EEG"
 ],
 "breakdown": {
 "auditory": 4.5,
 "predictive_coding": 1.6,
 "sequences": 1.3
-}
-},
-"doi:10.7554/elife.110466": {
-"id": "doi:10.7554/elife.110466",
-"doi": "10.7554/elife.110466",
-"pmid": "43070481",
-"title": "ATP8B1-TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing.",
-"authors": "De Hoyos HN, Li S, Im JS, Luz-Ricca A, Foster T, Szeto B, Jonas R, Kim E, Amin N, Shin JB.",
-"abstract": "Sensory hair cells convert sound-induced vibrations into electrical signals through a process called mechano-electrical transduction (MET). While the protein components of the MET complex are well studied, increasing evidence indicates that MET channel properties are significantly modulated by the surrounding lipid bilayer. The asymmetric distribution of membrane lipids between the inner and outer membrane leaflets is well established to shape membrane mechanics. The recent discovery that the core MET components TMC1 and TMC2 also act as lipid scramblases suggests a direct role for membrane lipid asymmetry in the dynamic shaping of auditory transduction. Because scramblase activity of TMC1/2 disrupts lipid asymmetry, we hypothesized that an opposing flippase may be required to restore and maintain lipid asymmetry. Here, we identify the P4-ATPase ATP8B1 and its chaperone TMEM30B as selectively expressed in mouse outer hair cells (OHCs), enriched in stereocilia, and upregulated following the onset of MET and hearing. Loss of either protein results in elevated auditory brainstem response (ABR) thresholds, phosphatidylserine (PS) externalization, and rapid hair-cell degeneration, demonstrating that lipid homeostasis is crucial for OHC survival. Together, these findings establish ATP8B1 and TMEM30B as key regulators of membrane lipid asymmetry in sensory hair cells and establish TMEM30B as a novel deafness gene.",
-"date": "2026-11-23",
-"source": "eLife",
-"journal_names": [
-"eLife",
-"Elife",
-"Elife"
-],
-"kind": "journal",
-"url": "https://doi.org/10.7554/elife.110466",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-26",
-"jgroup": "flagship",
-"score": 10.35,
-"topics": [
-"auditory"
-],
-"species": [
-"rodent"
-],
-"methods": [],
-"hits": [
-"auditory",
-"hearing",
-"sound",
-"mouse"
-],
-"breakdown": {
-"auditory": 9.0
 }
 },
 "doi:10.64898/2026.12.14.773838": {
@@ -4964,9 +4833,9 @@
 "hits": [
 "inferior colliculus",
 "Inferior Colliculus",
+"Auditory",
 "acoustic",
 "auditory",
-"Auditory",
 "hearing",
 "cochlea",
 "mice"
@@ -5052,48 +4921,6 @@
 "optogenetics": 4.8
 }
 },
-"doi:10.64898/2026.11.20.26368561": {
-"id": "doi:10.64898/2026.11.20.26368561",
-"doi": "10.64898/2026.11.20.26368561",
-"pmid": null,
-"title": "Frontoparietal Hyperconnectivity as a Single-Subject Neural Signature of Chronic Tinnitus",
-"authors": "Shabestari PS, Ajmera S, Arulchelvan E, Chen F, Engelke M, Fritzsche J, Jain N, Kaniewska E, Kleinjung T, Lu H, Ralston Ruesch L, Riegger EC, Shields N, Staudinger S, Toedtli B, Wolpert SM, Wunder N, Yasoda-Mohan A, Husain FT, Campbell J, De Ridder D, Langguth B, Schlee W, Vanneste S, Cederroth CR, Neff P.",
-"abstract": "Chronic tinnitus, the persistent perception of phantom sound, affects 14 to 15\\% of adults yet lacks a validated neurophysiological biomarker, in part because group-average EEG analyses obscure the individual heterogeneity that defines the condition. In a multi-site case-control study of 544 participants (268 with tinnitus, mean age 45.4 ± 16.1 years, 52\\% female) across seven independent international sites, we applied normative modelling to quantify how far each person's resting-state EEG deviates from age- and hearing-adjusted healthy norms. Fusing spectral-power and connectivity deviations, a classifier detected tinnitus with an area under the curve of 0.832 under site-grouped cross-validation of precomputed normative features. The single most discriminative feature, rank-stable across all seven sites, was theta-band right orbitofrontal ( pars orbitalis ) connectivity, which dominated attribution by roughly an order of magnitude. Theta hyperconnectivity spanned frontoparietal and dorsal attention networks while primary auditory cortex showed negligible involvement, favouring failed top-down gating over bottom-up auditory overactivity. Features identifying tinnitus presence were orthogonal to symptom severity. These findings reframe chronic tinnitus as a frontoparietal attention-network disorder and nominate right orbitofrontal theta hyperconnectivity as a site-robust diagnostic feature. Data were collected within the TIDE project (ClinicalTrials.gov NCT06520865 ).",
-"date": "2026-11-23",
-"source": "medRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.20.26368561",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-24",
-"jgroup": null,
-"score": 10.0,
-"topics": [
-"auditory"
-],
-"species": [
-"human"
-],
-"methods": [
-"fmri",
-"eeg_meg",
-"modelling"
-],
-"hits": [
-"normative model",
-"resting-state",
-"participants",
-"auditory",
-"hearing",
-"sound",
-"EEG"
-],
-"breakdown": {
-"auditory": 4.5
-}
-},
 "doi:10.1038/s41583-026-01100-x": {
 "id": "doi:10.1038/s41583-026-01100-x",
 "doi": "10.1038/s41583-026-01100-x",
@@ -5163,8 +4990,8 @@
 "auditory",
 "musical",
 "pitch",
-"Music",
 "music",
+"Music",
 "EEG"
 ],
 "breakdown": {
@@ -5284,10 +5111,10 @@
 "hits": [
 "neural tracking",
 "listening",
-"auditory",
 "rhythmic",
-"rhythms",
+"auditory",
 "musical",
+"rhythms",
 "Musical",
 "rhythm",
 "EEG"
@@ -5411,49 +5238,6 @@
 "auditory": 7.5
 }
 },
-"doi:10.64898/2026.11.20.768209": {
-"id": "doi:10.64898/2026.11.20.768209",
-"doi": "10.64898/2026.11.20.768209",
-"pmid": null,
-"title": "Cross-domain competition for memory reactivation resources during sleep",
-"authors": "Temudo A, Nicolas J, King BR, Albouy G.",
-"abstract": "Targeted Memory Reactivation (TMR) enhances the consolidation of both declarative and procedural memories. As previous research highlights the importance of cross-domain interactions in shaping memory consolidation, we investigated here whether interacting memories from different domains can be co-reactivated by TMR during post-learning sleep, and in turn enhance consolidation. In a fully within-subject design, twenty-four young, healthy participants learned both a motor and an object sequence learning task that were linked or not by a shared ordinal structure. TMR cues associated only with the object task were presented during post-learning non-rapid eye movement (NREM) sleep which was monitored with electroencephalography (EEG) during a 90-minute nap. We tested whether reactivating object memories would indirectly reactivate the linked motor memory. Behavioral results showed no overall effect of association but indicated that TMR disrupted object memory consolidation without indirectly affecting performance on the linked motor task. Sleep EEG data point to a competition for reactivation resources whereby slow oscillation (SO; 0.5-2 Hz) and spindle activity (12-16 Hz) involved in both memory protection and potentiation during sleep were preferentially allocated to the covert consolidation of the motor trace at the expense of object memory. These findings suggest that cross-domain memories sharing a common learning structure compete for consolidation resources during post-learning sleep.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.20.768209",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-23",
-"jgroup": null,
-"score": 9.75,
-"topics": [
-"memory",
-"sequences"
-],
-"species": [
-"human"
-],
-"methods": [
-"eeg_meg"
-],
-"hits": [
-"consolidation",
-"participants",
-"sequence",
-"memories",
-"ordinal",
-"memory",
-"Memory",
-"EEG"
-],
-"breakdown": {
-"memory": 4.2,
-"sequences": 2.6
-}
-},
 "doi:10.1523/eneuro.0341-26.2026": {
 "id": "doi:10.1523/eneuro.0341-26.2026",
 "doi": "10.1523/eneuro.0341-26.2026",
@@ -5526,9 +5310,9 @@
 "species": [],
 "methods": [],
 "hits": [
-"predictive coding",
 "Predictive Coding",
 "prediction errors",
+"predictive coding",
 "precision-weight"
 ],
 "breakdown": {
@@ -5562,8 +5346,8 @@
 "methods": [],
 "hits": [
 "listeners",
-"speech",
-"Speech"
+"Speech",
+"speech"
 ],
 "breakdown": {
 "auditory": 7.5
@@ -5668,9 +5452,9 @@
 "hits": [
 "Hearing",
 "cochlea",
+"Speech",
 "humans",
-"speech",
-"Speech"
+"speech"
 ],
 "breakdown": {
 "auditory": 7.5
@@ -5706,10 +5490,10 @@
 ],
 "methods": [],
 "hits": [
-"auditory",
 "Auditory",
-"Hearing",
+"auditory",
 "hearing",
+"Hearing",
 "humans"
 ],
 "breakdown": {
@@ -5742,9 +5526,9 @@
 ],
 "methods": [],
 "hits": [
-"children",
-"auditory",
 "Auditory",
+"auditory",
+"children",
 "hearing"
 ],
 "breakdown": {
@@ -5789,46 +5573,6 @@
 "auditory": 7.5
 }
 },
-"doi:10.64898/2026.11.21.768345": {
-"id": "doi:10.64898/2026.11.21.768345",
-"doi": "10.64898/2026.11.21.768345",
-"title": "Cross- species developmental multiomics identifies RHOJ as a regulator of human-enriched cortical progenitor states",
-"authors": "Sun, Y.; Chen, K.; Yang, X.; You, B.; Zhang, F.; Meng, X.; Li, M.; Cheng, Q.; Qi, X.; Liu, Y.; Li, X.; Li, Y.; Yan, T.; Guo, X.; Luo, X.; Li, C.; Su, B.",
-"abstract": "Expansion of the primate cerebral cortex is associated with increased proliferation and diversification of neural progenitors, particularly outer radial glia (oRG), but the evolutionary developmental changes underlying these features remain unclear. Here, we integrate time-resolved, paired single-nucleus transcriptomic and chromatin-accessibility profiles from human, macaque and mouse fetal cortex to compare their radial glial developmental programs. Developmental alignment within a conserved corticogenic framework identified two human-enriched programs associated with oRG features and progenitor maintenance. We identified RHOJ, which encodes a conserved small GTPase, as an oRG-enriched gene with elevated expression in human cortex. Ectopic RHOJ expression in mouse fetal cortex increased the proportions of neural progenitors and cells with oRG-like morphology, and altered the relative abundance of SATB2+ and TBR1+ neuronal populations. An intronic RHOJ enhancer showed greater reporter activity for the human sequence than for orthologous non-human primate sequences, partly attributable to a human-specific substitution within a predicted AP-1 binding motif. In human cortical organoids, deletion of this enhancer reduced RHOJ expression, impaired organoid growth and altered progenitor and neuronal populations. These findings link human-enriched developmental programs to evolutionary modification of progenitor properties, supporting altered deployment of conserved genes as a potential contributor to cortical progenitor diversification.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"kind": "preprint",
-"url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768345v1",
-"institution": "Kunming Institute of Zoology, CAS",
-"published_doi": null,
-"pubtype": "new results",
-"first_seen": "2026-11-23",
-"jgroup": null,
-"score": 9.2,
-"topics": [
-"sequences"
-],
-"species": [
-"macaque",
-"human",
-"rodent"
-],
-"methods": [
-"single_unit"
-],
-"hits": [
-"neuronal population",
-"non-human primate",
-"sequences",
-"sequence",
-"macaque",
-"human",
-"mouse"
-],
-"breakdown": {
-"sequences": 2.6
-}
-},
 "doi:10.64898/2026.11.25.769300": {
 "id": "doi:10.64898/2026.11.25.769300",
 "doi": "10.64898/2026.11.25.769300",
@@ -5858,56 +5602,13 @@
 ],
 "hits": [
 "Focused Ultrasound",
-"auditory",
 "Auditory",
+"auditory",
 "tonotop",
 "mouse"
 ],
 "breakdown": {
 "auditory": 7.5
-}
-},
-"doi:10.64898/2026.11.20.26368386": {
-"id": "doi:10.64898/2026.11.20.26368386",
-"doi": "10.64898/2026.11.20.26368386",
-"pmid": null,
-"title": "Magnetoencephalography reveals altered synaptic gain linked to functional impairment in adolescents at familial risk for schizophrenia and bipolar disorder",
-"authors": "Jefsen OH, Gregersen M, Rohd SB, Nudel R, Hauke DJ, Bundgaard AF, Laursen AF, Veddum L, Birk M, Madsen KS, Baaré W, Larsen KM, Siebner HR, Lund T, Østergaard L, Hemager N, Thorup AAE, Nordentoft M, Greve AN, Mors O, Friston K, Shtyrov Y, Dietz M.",
-"abstract": "BACKGROUND: Auditory oddball responses, including the mismatch negativity (MMN), are impaired in patients with schizophrenia (SZ) and bipolar disorder (BP). Biophysical modelling of cortical microcircuit function and effective connectivity implicates reduced synaptic gain of excitatory pyramidal cells in patients with SZ, but whether similar alterations are present in adolescents with familial or genetic risk remains unknown. METHODS: We studied 15-year-old adolescents enrolled in The Danish High Risk and Resilience Study, VIA 15. We measured auditory oddball responses in 59 adolescents at familial high risk for SZ (FHR-SZ), 38 adolescents at familial high risk for BP (FHR-BP), and 75 population-based controls (PBC) using magnetoencephalography (MEG) during a roving oddball paradigm. We investigated sensor- and source-level evoked responses and modelled effective connectivity using dynamic causal modelling (DCM). We examined the impact of familial and polygenic risk for SZ and BP, and associations with global level of functioning and auditory psychotic experiences. RESULTS: Sensor- and source-level analyses did not detect statistically significant differences in oddball responses between adolescents at FHR-SZ and FHR-BP compared with PBC. However, DCM analyses revealed reduced oddball-dependent gain of pyramidal cells in an empirically determined left frontal source in FHR-SZ and FHR-BP adolescents compared with PBC, and this was associated with lower levels of functioning across groups. CONCLUSIONS: Biophysical modelling of auditory oddball responses identifies surprise-related differences in effective connectivity in adolescents at FHR-SZ and FHR-BP. These findings suggest that microcircuit dysregulation, particularly in frontal synaptic gain, may serve as an early marker of vulnerability.",
-"date": "2026-11-23",
-"source": "medRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.20.26368386",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-26",
-"jgroup": null,
-"score": 9.12,
-"topics": [
-"auditory",
-"predictive_coding"
-],
-"species": [
-"human"
-],
-"methods": [
-"eeg_meg"
-],
-"hits": [
-"mismatch negativity",
-"patients",
-"auditory",
-"surprise",
-"Auditory",
-"oddball",
-"MMN",
-"MEG"
-],
-"breakdown": {
-"auditory": 1.5,
-"predictive_coding": 4.8
 }
 },
 "doi:10.64898/2026.11.11.765668": {
@@ -6004,12 +5705,12 @@
 "species": [],
 "methods": [],
 "hits": [
-"auditory",
-"Auditory",
 "rhythmic",
+"Auditory",
+"auditory",
 "musical",
-"Music",
-"music"
+"music",
+"Music"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -6042,8 +5743,8 @@
 "listening",
 "auditory",
 "cochlea",
-"speech",
-"Speech"
+"Speech",
+"speech"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -6180,12 +5881,12 @@
 "methods": [],
 "hits": [
 "musical",
+"melody",
 "rhythm",
 "timbre",
-"melody",
 "pitch",
-"Music",
-"music"
+"music",
+"Music"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -6330,8 +6031,8 @@
 "eeg_meg"
 ],
 "hits": [
-"Musical",
 "musical",
+"Musical",
 "human",
 "EEG"
 ],
@@ -6366,52 +6067,12 @@
 ],
 "hits": [
 "Rhythm",
-"rhythm",
 "infant",
+"rhythm",
 "EEG"
 ],
 "breakdown": {
 "auditory": 6.0
-}
-},
-"doi:10.1016/j.pneurobio.2026.102973": {
-"id": "doi:10.1016/j.pneurobio.2026.102973",
-"doi": "10.1016/j.pneurobio.2026.102973",
-"pmid": "43072643",
-"title": "Employing microelectrode arrays and optogenetics to interrogate neural networks in neurodegenerative disease organoid models.",
-"authors": "Pesantez Torres F, Paredes-Espinosa MB, Bertucci T, Kiehl TR, Paluh JL, Sharfstein ST.",
-"abstract": "Neurodegenerative diseases are characterized by progressive neuronal dysfunction or loss and are traditionally mechanistically studied in vivo by applying a variety of non-human model systems. Human stem cell-derived 2D and 3D neuronal cultures and organoids are emerging as valuable complementary systems for in vitro modeling of human disease-relevant processes at molecular, cellular and network-levels as they increasingly offer more detailed, physiologically relevant context. The ability to genetically manipulate and rapidly scale these platforms for high-throughput analysis and drug screening makes them a vital component for advancing new therapeutic interventions. Perhaps the greatest accelerators of these neural stem cell technologies are functional interrogation tools such as microelectrode arrays (MEAs), optical electrophysiology, and optogenetic stimulation, which are transforming how neuronal activity is measured and manipulated in vitro. This review explores how emerging tools for measuring connectivity, excitability, and synaptic dynamics are integrated into high temporal and spatial-resolution studies to connect molecular pathology to systems-level behavior and drive therapeutic discovery in neurodegenerative disease.",
-"date": "2026-11-23",
-"source": "Progress in Neurobiology",
-"journal_names": [
-"Progress in neurobiology",
-"Prog Neurobiol",
-"Prog Neurobiol"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1016/j.pneurobio.2026.102973",
-"institution": "",
-"published_doi": null,
-"pubtype": "review",
-"first_seen": "2026-11-26",
-"jgroup": "reviews",
-"score": 8.5,
-"topics": [
-"optogenetics"
-],
-"species": [
-"human"
-],
-"methods": [
-"single_unit"
-],
-"hits": [
-"neuronal activity",
-"optogenetic",
-"Human"
-],
-"breakdown": {
-"optogenetics": 4.8
 }
 },
 "doi:10.1088/1741-2552/aec8b0": {
@@ -6572,9 +6233,9 @@
 "delayed-match",
 "participants",
 "auditory",
+"recall",
 "memory",
 "Memory",
-"recall",
 "EEG"
 ],
 "breakdown": {
@@ -6606,8 +6267,8 @@
 ],
 "methods": [],
 "hits": [
-"ordinal",
-"baboons"
+"baboons",
+"ordinal"
 ],
 "breakdown": {
 "sequences": 5.2
@@ -6725,10 +6386,10 @@
 "hits": [
 "intracranial",
 "vocalization",
+"recall",
 "humans",
 "memory",
-"Memory",
-"recall"
+"Memory"
 ],
 "breakdown": {
 "memory": 3.5,
@@ -6763,8 +6424,8 @@
 ],
 "hits": [
 "predictive processing",
-"listening",
 "surprisal",
+"listening",
 "auditory",
 "fMRI"
 ],
@@ -6890,10 +6551,10 @@
 "listening",
 "acoustic",
 "auditory",
-"Hearing",
 "hearing",
-"lesion",
+"Hearing",
 "gerbil",
+"lesion",
 "sound"
 ],
 "breakdown": {
@@ -6933,6 +6594,48 @@
 ],
 "breakdown": {
 "auditory": 3.0
+}
+},
+"doi:10.31234/wuc9z_v1": {
+"id": "doi:10.31234/wuc9z_v1",
+"doi": "10.31234/wuc9z_v1",
+"pmid": null,
+"title": "Content rather than modality dictates the format of working memory storage",
+"authors": "Yuan Y, Gayet S.",
+"abstract": "Working memory (WM) is commonly studied as a modality-specific storage system, inspired by the multicomponent model and the sensory recruitment hypothesis. Recent work has demonstrated that storage modality can be strategically altered to match the demands (e.g., auditory or visual) of the upcoming recall task. We considered that certain modalities may inherently benefit storage of specific representational contents. Specifically, auditory storage may benefit temporal information, while visual storage may benefit spatial information, irrespective of the sensory source of the signal. In a multi-session, fully preregistered experiment, participants performed two delayed reproduction tasks, remembering either temporal sequences or spatial patterns, which were presented either auditorily or visually. Participants reproduced the memorized temporal or spatial content using a computer mouse yielding negligible visual and auditory feedback, thereby minimizing influences of response modality. A clear interaction emerged: temporal sequences were reproduced more accurately when encoded auditorily, whereas spatial patterns were reproduced more accurately when encoded visually. Crucially, during retention, we presented auditory stimuli (five words) and visual stimuli (five dots) embedded in noise as interference. A pre-cue instructed participants trial-by-trial to repeat the words out loud (auditory interference), follow the dots by gaze (visual interference), or ignore both (no interference). We found that WM performance was hampered by content-specific interference (e.g., auditory interference during a temporal task, irrespective of presentation modality), but not by modality-specific interference. These findings show that WM storage is not determined by the encoding modality, but flexibly recruits the storage system that is optimal for the current representational content.",
+"date": "2026-12-23",
+"source": "PsyArXiv",
+"journal_names": [],
+"kind": "preprint",
+"url": "https://doi.org/10.31234/wuc9z_v1",
+"institution": "",
+"published_doi": null,
+"pubtype": "",
+"first_seen": "2026-12-24",
+"jgroup": null,
+"score": 7.88,
+"topics": [
+"auditory",
+"memory",
+"sequences"
+],
+"species": [
+"human",
+"rodent"
+],
+"methods": [],
+"hits": [
+"participants",
+"sequences",
+"auditory",
+"recall",
+"memory",
+"mouse"
+],
+"breakdown": {
+"auditory": 1.5,
+"memory": 3.5,
+"sequences": 1.3
 }
 },
 "doi:10.1523/jneurosci.1103-26.2026": {
@@ -7042,8 +6745,8 @@
 "eeg_meg"
 ],
 "hits": [
-"Statistical learning",
 "statistical learning",
+"Statistical learning",
 "participants",
 "EEG"
 ],
@@ -7148,10 +6851,10 @@
 "fmri"
 ],
 "hits": [
-"Participants",
 "recollection",
-"Memories",
+"Participants",
 "memories",
+"Memories",
 "memory",
 "Memory",
 "fMRI"
@@ -7183,8 +6886,8 @@
 "species": [],
 "methods": [],
 "hits": [
-"conspecific",
 "Conspecific",
+"conspecific",
 "sequence"
 ],
 "breakdown": {
@@ -7225,8 +6928,8 @@
 "fmri"
 ],
 "hits": [
-"participants",
 "Serial order",
+"participants",
 "memory",
 "Memory",
 "fMRI"
@@ -7265,11 +6968,11 @@
 "hits": [
 "Participants",
 "vocalization",
-"listening",
-"Listening",
 "listeners",
-"acoustic",
+"Listening",
+"listening",
 "listener",
+"acoustic",
 "sounds"
 ],
 "breakdown": {
@@ -7319,39 +7022,6 @@
 "sequences": 3.9
 }
 },
-"doi:10.31234/osf.io/bs2kp": {
-"id": "doi:10.31234/osf.io/bs2kp",
-"doi": "10.31234/osf.io/bs2kp",
-"pmid": null,
-"title": "Characterizing deaf and hard-of-hearing language experiences as arousal-regulation processes",
-"authors": "Kim C, Aichler L, Nicolarakis O, Lacy SH, Sortino R, Pizzie R.",
-"abstract": "Empirical language research with deaf and hard-of-hearing (DHH) groups often includes proficiency, age of acquisition, or language background measures but excludes people’s socioemotional context. Measuring socioemotional context depends on characterizing the socioemotional experiences associated with DHH language development and use. We used the biopsychosocial model of arousal regulation as a theoretical lens to explore 11 qualitative interviews with DHH participants. Using reflexive thematic analysis, we developed three characteristic themes: 1) Deafness is not a monolith, 2) Name it to tame it – Language Anxiety, and 3) Positive roots for resilient shoots. These themes show that DHH language experiences are heterogeneous, that negative experiences can represent language anxiety, and that positive experiences modulate arousal regulation. Our study highlights new socioemotional considerations for language processing research like how emotions influence language use, how motivations support language skills, and how communication strategies impact social interactions within DHH communities.",
-"date": "2026-11-23",
-"source": "PsyArXiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.31234/osf.io/bs2kp",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-14",
-"jgroup": null,
-"score": 7.5,
-"topics": [
-"auditory"
-],
-"species": [
-"human"
-],
-"methods": [],
-"hits": [
-"participants",
-"hearing"
-],
-"breakdown": {
-"auditory": 6.0
-}
-},
 "doi:10.1109/tbme.2026.3756998": {
 "id": "doi:10.1109/tbme.2026.3756998",
 "doi": "10.1109/tbme.2026.3756998",
@@ -7380,8 +7050,8 @@
 "species": [],
 "methods": [],
 "hits": [
-"Acoustic",
 "acoustic",
+"Acoustic",
 "Hearing",
 "hearing"
 ],
@@ -7518,9 +7188,9 @@
 "species": [],
 "methods": [],
 "hits": [
-"auditory",
+"acoustic",
 "Acoustic",
-"acoustic"
+"auditory"
 ],
 "breakdown": {
 "auditory": 7.5
@@ -7553,8 +7223,8 @@
 "methods": [],
 "hits": [
 "participants",
-"auditory",
-"Auditory"
+"Auditory",
+"auditory"
 ],
 "breakdown": {
 "auditory": 6.0
@@ -7758,6 +7428,49 @@
 "auditory": 7.5
 }
 },
+"doi:10.1016/j.neuropsychologia.2026.109649": {
+"id": "doi:10.1016/j.neuropsychologia.2026.109649",
+"doi": "10.1016/j.neuropsychologia.2026.109649",
+"pmid": "43234275",
+"title": "Hippocampal patterns and associative memory: Distinct intracranial EEG temporal encoding patterns support memory.",
+"authors": "Xue AM, Hsu S, LaRocque KF, Raccah O, Gonzalez A, Parvizi J, Wagner AD.",
+"abstract": "Episodic memory depends on neural representations encoded in the hippocampus. Experimental and computational evidence suggests that the hippocampus encodes pattern-separated representations that support later recall of episodic event elements. While extant data in humans predominantly focus on assaying the relationship between the similarity of spatial neural patterns at encoding and later memory performance, similarity of neural patterns in the temporal domain may also reveal encoding computations predictive of future memory. To examine how the similarity among temporal patterns of hippocampal activity during encoding relates to later episodic retrieval (associative cued recall and recognition memory), hippocampal activity was recorded from human participants (n=7) with implanted intracranial electrodes while they encoded arbitrary (A-B) paired-associates. Subsequent memory analyses first revealed that hippocampal high-frequency broadband power (HFB; 70-180Hz) was linked to a graded increase in memory strength; HFB power was greater during the encoding of pairs later correctly recalled relative to events later recognized and was lowest for events later forgotten. Second, and critically, subsequent memory analyses further revealed that more distinctive temporal patterns in the hippocampus during encoding -- indexed by the similarity of the HFB time series elicited by a given event to that elicited by other events -- were associated with superior subsequent memory performance. Finally, exploratory analyses revealed stimulus category effects on hippocampal HFB power during encoding and retrieval cuing. These results suggest that the temporal distinctiveness of hippocampal traces during encoding is important for subsequent retrieval of episodic event elements, consistent with theories that posit that pattern separation facilitates future remembering.",
+"date": "2026-12-23",
+"source": "Neuropsychologia",
+"journal_names": [
+"Neuropsychologia",
+"Neuropsychologia",
+"Neuropsychologia"
+],
+"kind": "journal",
+"url": "https://doi.org/10.1016/j.neuropsychologia.2026.109649",
+"institution": "",
+"published_doi": null,
+"pubtype": "",
+"first_seen": "2026-12-24",
+"jgroup": "cognitive",
+"score": 7.5,
+"topics": [
+"memory"
+],
+"species": [
+"human"
+],
+"methods": [
+"intracranial",
+"eeg_meg"
+],
+"hits": [
+"intracranial",
+"recall",
+"humans",
+"memory",
+"EEG"
+],
+"breakdown": {
+"memory": 3.5
+}
+},
 "doi:10.64898/2026.11.30.770277": {
 "id": "doi:10.64898/2026.11.30.770277",
 "doi": "10.64898/2026.11.30.770277",
@@ -7802,7 +7515,7 @@
 "pmid": "43228588",
 "title": "Distinct Kv mediated currents shape intrinsic lateral olivocochlear excitability independent of hair cell dysfunction during development and ageing.",
 "authors": "Carlton AJ.",
-"abstract": "Intrinsic lateral olivocochlear (iLOC) neurons provide vital brainstem efferent feedback to the cochlea to modulate hearing sensitivity through synapses onto type-I spiral ganglion neurons. During ageing or mutations affecting hair cell transduction in mice, efferent neurons rewire to form direct axo-somatic synapses onto inner hair cells (IHCs), recapitulating a synaptic configuration typically only restricted to the immature cochlea. Whether this rewiring reflects a compensatory mechanism or some form of attempted repair, or how iLOC biophysics change throughout ageing and this rewiring process, is not known. We utilised whole-cell patch-clamp electrophysiology to investigate iLOC activity and their underlying biophysics across the wild-type mouse lifespan. We show that iLOC neurons from mice of either sex undergo a progressive increase in excitability with post-natal development and ageing, producing more spikes for a given stimulus. This shift was driven by the developmental decline in the total size and density of the A-type Kv4 mediated potassium current and increase in Kv2 mediated current density. In ageing animals, and distinct from post-natal development, further increased firing rates were supported by an increased in the fast-activating potassium current size and density. Therefore, no reversion to an immature biophysical profile was evident. Interestingly, despite robustly eliciting efferent rewiring of IHCs, an accelerated ageing-like re-innervation genetic model did not recreate the biophysical changes in the iLOC neurons that reflected the ageing system. This work reveals distinct processes occurring within the iLOC feedback system, and shows that age-related changes in iLOC biophysics are not triggered by deficits in IHC transduction.eNeuro Assessment This valuable study addresses how the intrinsic excitability of lateral olivocochlear efferent neurons is regulated across the mouse lifespan and whether these central changes depend on inner hair cell dysfunction. These questions will be of interest to the auditory efferent and age-related hearing loss subfields. The evidence is solid: the revised analysis, which now validates the apparent capacitance against current clamp estimates and presents current-voltage relationships against command potential, supports the main conclusions, although some ageing-related differences in potassium currents depend on the test potential, the molecular identity of the fast current remains unresolved, and the aged and mutant groups rest on small numbers of animals.",
+"abstract": "Intrinsic lateral olivocochlear (iLOC) neurons provide vital brainstem efferent feedback to the cochlea to modulate hearing sensitivity through synapses onto type-I spiral ganglion neurons. During ageing or mutations affecting hair cell transduction in mice, efferent neurons rewire to form direct axo-somatic synapses onto inner hair cells (IHCs), recapitulating a synaptic configuration typically only restricted to the immature cochlea. Whether this rewiring reflects a compensatory mechanism or some form of attempted repair, or how iLOC biophysics change throughout ageing and this rewiring process, is not known. We utilised whole-cell patch-clamp electrophysiology to investigate iLOC activity and their underlying biophysics across the wild-type mouse lifespan. We show that iLOC neurons from mice of either sex undergo a progressive increase in excitability with post-natal development and ageing, producing more spikes for a given stimulus. This shift was driven by the developmental decline in the total size and density of the A-type Kv4 mediated potassium current and increase in Kv2 mediated current density. In ageing animals, and distinct from post-natal development, further increased firing rates were supported by an increased in the fast-activating potassium current size and density. Therefore, no reversion to an immature biophysical profile was evident. Interestingly, despite robustly eliciting efferent rewiring of IHCs, an accelerated ageing-like re-innervation genetic model did not recreate the biophysical changes in the iLOC neurons that reflected the ageing system. This work reveals distinct processes occurring within the iLOC feedback system, and shows that age-related changes in iLOC biophysics are not triggered by deficits in IHC transduction. eNeuro Assessment This valuable study addresses how the intrinsic excitability of lateral olivocochlear efferent neurons is regulated across the mouse lifespan and whether these central changes depend on inner hair cell dysfunction. These questions will be of interest to the auditory efferent and age-related hearing loss subfields. The evidence is solid : the revised analysis, which now validates the apparent capacitance against current clamp estimates and presents current-voltage relationships against command potential, supports the main conclusions, although some ageing-related differences in potassium currents depend on the test potential, the molecular identity of the fast current remains unresolved, and the aged and mutant groups rest on small numbers of animals.",
 "date": "2026-12-22",
 "source": "eNeuro",
 "journal_names": [
@@ -8033,8 +7746,8 @@
 ],
 "hits": [
 "chemogenetic",
-"spiking",
 "DREADDs",
+"spiking",
 "mice",
 "CNO"
 ],
@@ -8150,11 +7863,11 @@
 ],
 "hits": [
 "computational model",
-"participants",
 "recollection",
+"participants",
+"recall",
 "memory",
 "Memory",
-"recall",
 "EEG"
 ],
 "breakdown": {
@@ -8191,9 +7904,9 @@
 "fiber photometry",
 "chemogenetic",
 "optogenetic",
-"memory",
+"recall",
 "lesion",
-"recall"
+"memory"
 ],
 "breakdown": {
 "optogenetics": 1.2,
@@ -8402,8 +8115,8 @@
 "Optogenetic",
 "optogenetic",
 "memory",
-"mouse",
-"human"
+"human",
+"mouse"
 ],
 "breakdown": {
 "optogenetics": 4.8,
@@ -8479,8 +8192,8 @@
 ],
 "hits": [
 "memories",
-"adults",
 "recall",
+"adults",
 "fMRI"
 ],
 "breakdown": {
@@ -8559,8 +8272,8 @@
 "participants",
 "melodies",
 "spiking",
-"speech",
-"lesion"
+"lesion",
+"speech"
 ],
 "breakdown": {
 "auditory": 3.0
@@ -8602,9 +8315,9 @@
 "hits": [
 "Focused ultrasound",
 "acoustic",
-"human",
 "voxel",
-"spike"
+"spike",
+"human"
 ],
 "breakdown": {
 "auditory": 1.5
@@ -8800,54 +8513,13 @@
 "firing rates",
 "optogenetic",
 "memories",
-"memory",
 "recall",
+"memory",
 "mice"
 ],
 "breakdown": {
 "optogenetics": 1.2,
 "memory": 2.1
-}
-},
-"doi:10.64898/2026.11.21.768330": {
-"id": "doi:10.64898/2026.11.21.768330",
-"doi": "10.64898/2026.11.21.768330",
-"pmid": null,
-"title": "Shared and context-dependent cortico–striatal–cerebellar organization of temporal prediction",
-"authors": "Luísa Pinho A, Koranteng-Addo V, Alsibaie A, Patel N, Diedrichsen J, Grahn JA.",
-"abstract": "Temporal prediction is thought to draw on two subcortical structures: the basal ganglia for the periodic beat, and the cerebellum for the aperiodic interval. Lesion, imaging and electrophysiological studies converge on this division, yet each tests it within a single modality and task, leaving its generality unknown. We developed a battery of timing tasks for multi-task fMRI, densely sampling 31 non-clinical adults in every combination of temporal structure, sensory modality and task. Encoding engaged the same cortico–striatal–cerebellar architecture throughout. Within it, the dorsal striatum was uniquely selective for the production task. Pooled across tasks, it responded more to auditory beat than interval sequences, whereas the cerebellum did not distinguish them. Yet, removing regularity did not lower that response: the preference is for the beat, not for predictability. Temporal prediction therefore draws on a shared architecture whose striatal node is context-dependent: tuned to periodic time, and to time turned into action.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.21.768330",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-24",
-"jgroup": null,
-"score": 6.62,
-"topics": [
-"auditory",
-"sequences"
-],
-"species": [
-"human"
-],
-"methods": [
-"fmri",
-"perturbation"
-],
-"hits": [
-"sequences",
-"auditory",
-"Lesion",
-"adults",
-"fMRI"
-],
-"breakdown": {
-"auditory": 1.5,
-"sequences": 1.3
 }
 },
 "doi:10.1016/j.neucom.2026.134499": {
@@ -9100,12 +8772,12 @@
 ],
 "methods": [],
 "hits": [
-"chemogenetic",
 "Chemogenetic",
+"chemogenetic",
 "recall",
+"engram",
 "memory",
 "Memory",
-"engram",
 "mouse"
 ],
 "breakdown": {
@@ -9475,8 +9147,8 @@
 "hits": [
 "temporal order",
 "participants",
-"memory",
-"recall"
+"recall",
+"memory"
 ],
 "breakdown": {
 "memory": 3.5,
@@ -9513,8 +9185,8 @@
 ],
 "hits": [
 "participants",
-"auditory",
 "sequence",
+"auditory",
 "fMRI"
 ],
 "breakdown": {
@@ -9620,8 +9292,8 @@
 ],
 "hits": [
 "memory",
-"voxel",
-"human"
+"human",
+"voxel"
 ],
 "breakdown": {
 "memory": 2.8
@@ -10006,9 +9678,9 @@
 "methods": [],
 "hits": [
 "auditory",
-"Memory",
+"sounds",
 "memory",
-"sounds"
+"Memory"
 ],
 "breakdown": {
 "auditory": 3.0,
@@ -10122,43 +9794,6 @@
 ],
 "breakdown": {
 "sequences": 2.6
-}
-},
-"doi:10.64898/2026.11.20.768042": {
-"id": "doi:10.64898/2026.11.20.768042",
-"doi": "10.64898/2026.11.20.768042",
-"pmid": null,
-"title": "Reduced subcortical envelope phase locking in middle age without detectable changes in perceptual discrimination",
-"authors": "López-Ramos D, Bauer V, Carney LH, Ponsot E.",
-"abstract": "Cochlear synaptopathy (CS) can occur during normal aging without elevated audiometric thresholds and has been hypothesized to contribute to suprathreshold auditory difficulties. Frequency-following responses (FFRs) have been proposed as markers of CS, but whether their envelope- and temporal-fine-structure-related components are similarly affected by age, and whether such changes relate to perceptual sensitivity, remains unclear. Here, we examined associations between age-related FFR changes and perceptual sensitivity in young (n = 20, 19-32 years) and middle-aged (n = 20, 40-58 years) adults with clinically normal hearing. Participants completed psychoacoustic discrimination tasks for formant frequency, formant bandwidth, and temporal-envelope shape using stationary stimuli in quiet and background noise. FFRs were recorded using dynamic stimuli varying along the same acoustic dimensions. We quantified envelope- and temporal-fine-structure-related phase locking (PLV ENV and PLV TFS ) across harmonics and assessed how it tracked stimulus changes over time. Mean PLV ENV decreased significantly with age, and PLV ENV tracking of decreasing formant bandwidth and temporal-envelope shape weakened with age. In contrast, mean PLV TFS and temporal slopes of PLV TFS spectral centroid were not significantly associated with age. Discrimination thresholds showed no significant associations with age, either in quiet or in noise, and PLV measures did not significantly explain individual differences in discrimination thresholds. These findings indicate that age-related reductions in subcortical envelope phase locking can be detected by middle age without corresponding measurable reductions in perceptual sensitivity. Significance statement Cochlear synaptopathy (CS) is increasingly invoked as a contributor to age-related auditory decline, but its functional consequences in humans remain poorly understood. Using electrophysiological and psychophysical measures in young and middle-aged adults with clinically normal hearing, we found age-related reductions in subcortical phase locking to sound envelopes, whereas phase locking to temporal fine structure was not significantly related to age. Psychophysical discrimination thresholds, in quiet or in noise, were not significantly related to age or to any of the phase locking metrics. These findings suggest that early age-related reductions in envelope phase locking, a candidate marker of early CS, need not be accompanied by measurable impairments in basic auditory discrimination.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.20.768042",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-23",
-"jgroup": null,
-"score": 5.62,
-"topics": [
-"auditory"
-],
-"species": [
-"human"
-],
-"methods": [],
-"hits": [
-"acoustic",
-"auditory",
-"Cochlea",
-"hearing",
-"humans",
-"sound"
-],
-"breakdown": {
-"auditory": 4.5
 }
 },
 "doi:10.64898/2026.11.10.765481": {
@@ -10299,8 +9934,8 @@
 "listeners",
 "hearing",
 "sounds",
-"sound",
-"pitch"
+"pitch",
+"sound"
 ],
 "breakdown": {
 "auditory": 4.5
@@ -10370,10 +10005,10 @@
 ],
 "methods": [],
 "hits": [
+"recall",
 "memory",
-"monkey",
 "Humans",
-"recall"
+"monkey"
 ],
 "breakdown": {
 "memory": 3.5
@@ -10518,8 +10153,8 @@
 "hits": [
 "participants",
 "surprise",
-"Memory",
-"memory"
+"memory",
+"Memory"
 ],
 "breakdown": {
 "predictive_coding": 1.6,
@@ -10671,9 +10306,9 @@
 "hits": [
 "Optogenetic",
 "memories",
+"engram",
 "memory",
-"Engram",
-"engram"
+"Engram"
 ],
 "breakdown": {
 "optogenetics": 1.2,
@@ -10751,8 +10386,8 @@
 "hits": [
 "single-neuron",
 "monkeys",
-"memory",
-"rhesus"
+"rhesus",
+"memory"
 ],
 "breakdown": {
 "memory": 0.7
@@ -10864,9 +10499,9 @@
 "hits": [
 "Participants",
 "memories",
+"recall",
 "memory",
-"Memory",
-"recall"
+"Memory"
 ],
 "breakdown": {
 "memory": 4.2
@@ -10898,10 +10533,10 @@
 "hits": [
 "Consolidation",
 "consolidation",
+"recall",
 "memory",
-"Memory",
 "adults",
-"recall"
+"Memory"
 ],
 "breakdown": {
 "memory": 4.2
@@ -10977,8 +10612,8 @@
 "hits": [
 "patients",
 "memory",
-"voxel",
-"sound"
+"sound",
+"voxel"
 ],
 "breakdown": {
 "auditory": 1.5,
@@ -11064,6 +10699,42 @@
 "auditory": 4.5
 }
 },
+"doi:10.31234/a3252_v1": {
+"id": "doi:10.31234/a3252_v1",
+"doi": "10.31234/a3252_v1",
+"pmid": null,
+"title": "Motion Repulsion is stable across working-memory and attentional demands but directionally asymmetric",
+"authors": "Gamba JA, Odegaard B.",
+"abstract": "Motion repulsion is a perceptual phenomenon in which the perceived angular separation between two motion directions is systematically exaggerated. Although extensively studied, its sensitivity to concurrent working-memory demands and feature-based attentional prioritization remains unclear. Across two experiments using sequential random-dot kinematograms, we examined motion repulsion under increasing cognitive load (Experiment 1; N = 78) and attentional prioritization of stimulus features (Experiment 2; N = 41). In Experiment 1, we manipulated working-memory demands by varying the number of stimulus properties participants had to maintain throughout each trial. In Experiment 2, attentional prioritization was manipulated through cues indicating which stimulus property was most likely to change between RDKs. Both experiments revealed a robust motion repulsion effect across conditions, with minimal influence from working-memory load or attentional cueing. Importantly, combining data across experiments (N = 119), we further characterized two general properties of motion repulsion. First, repulsion was systematically stronger for positive compared to negative angular separations, revealing a directional asymmetry. Second, a mathematical decomposition of mean directional errors showed that the proportion of repulsive responses explained more variance in the overall effect (79.9%) than the conditional magnitudes of repulsive and attractive errors (66.7%). Together, these findings extend the understanding of motion repulsion by demonstrating its robustness to concurrent cognitive demands and feature-based attentional prioritization, while also highlighting general properties of its behavioral expression such as directional asymmetries and response frequency. The analytical data and analysis code are publicly available at https://doi.org/10.5281/zenodo.25548118.",
+"date": "2026-12-23",
+"source": "PsyArXiv",
+"journal_names": [],
+"kind": "preprint",
+"url": "https://doi.org/10.31234/a3252_v1",
+"institution": "",
+"published_doi": null,
+"pubtype": "",
+"first_seen": "2026-12-24",
+"jgroup": null,
+"score": 5.12,
+"topics": [
+"memory",
+"sequences"
+],
+"species": [
+"human"
+],
+"methods": [],
+"hits": [
+"participants",
+"sequential",
+"memory"
+],
+"breakdown": {
+"memory": 2.8,
+"sequences": 1.3
+}
+},
 "doi:10.1016/j.cub.2026.10.081": {
 "id": "doi:10.1016/j.cub.2026.10.081",
 "doi": "10.1016/j.cub.2026.10.081",
@@ -11105,42 +10776,6 @@
 "auditory": 1.5,
 "sequences": 1.3,
 "vocalisations": 1.6
-}
-},
-"doi:10.64898/2026.11.20.768057": {
-"id": "doi:10.64898/2026.11.20.768057",
-"doi": "10.64898/2026.11.20.768057",
-"title": "The language network responds stronger to connected than to unconnected sentences",
-"authors": "Paliga, F.; Javed, Z.; Unnerstall, M.; Haj Mohamad, S. H. M.; Neef, A.; Kube, J. M. V.; Malinova, V.; Abboud, T.; Dechent, P.; Riedel, C. H.; Neef, N. E.",
-"abstract": "Purpose: Reliable functional mapping of the language network and preoperative assessment of language lateralization are essential for safe and effective craniotomy in patients with lesions in language-eloquent brain regions, yet existing fMRI language paradigms are often time-consuming and place substantial cognitive and economic demands on patients and diagnostic services. Methods: We therefore tested ecologically valid German stimulus sets designed to optimize measurement efficiency. Forty-three healthy participants (mean age = 38 years, range = 20 - 64; 24 women) were scanned on a 3T MRI while reading or listening to 4-, 8-, and 12-word sentences and pseudoword lists or texts, each followed by a decision task. Sentences were selected from German literary classics and text passages from general-interest science magazines and matched across conditions for lexical and structural properties. Results: Region-of-interest analyses in subject-specific, functionally defined language-sensitive regions showed robust activation of the left-hemispheric language network across modalities. Within participants, texts elicited significantly larger effect sizes than sentences, and longer sentences generally produced stronger responses than shorter ones. Task manipulations expected to increase cognitive demand (short 4-word sentences with frequent probes, coherent texts requiring deeper semantic integration) did not enhance responses in the domain-general multiple demand network, indicating that executive-control activity did not overshadow language-selective activation, whereas substantial overlap between default mode and language-sensitive regions in the left temporal lobe was consistent with relatively automatic processing of connected language. Conclusions: These findings indicate that ecologically valid sentence- and text-based paradigms can provide efficient, language-specific fMRI protocols for preoperative diagnostics and individualized presurgical planning in patients with lesions near language-eloquent cortex.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"kind": "preprint",
-"url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768057v1",
-"institution": "Department of Diagnostic and Interventional Neuroradiology, University Medical Center Goettingen, Germany",
-"published_doi": null,
-"pubtype": "new results",
-"first_seen": "2026-11-23",
-"jgroup": null,
-"score": 5.0,
-"topics": [
-"auditory"
-],
-"species": [
-"human"
-],
-"methods": [
-"fmri",
-"perturbation"
-],
-"hits": [
-"participants",
-"listening",
-"lesion",
-"fMRI"
-],
-"breakdown": {
-"auditory": 1.5
 }
 },
 "doi:10.64898/2026.11.30.770343": {
@@ -11215,7 +10850,7 @@
 "pmid": "43227469",
 "title": "A Decade of cEEGrid: Technology and Applications.",
 "authors": "Gou B, Song Z, Pedersen M, Sowman P.",
-"abstract": "cEEGrid, a C-shaped flexible electrode array worn around the ear, has been applied across auditory, cognitive, brain-computer interface, clinical, and sleep applications. We ask what cEEGrid measures, how reliably it does so, and what separates laboratory feasibility from real-world use. Approach. In this scoping review and quantitative methodological audit, we examined 67 studies using cEEGrid or its direct variants. We assessed acquisition hardware, analysis algorithms, and conventions for channel naming, montages, and re-referencing, and compared reported performance with simultaneously recorded reference systems when paired data were available. Main results. Under controlled conditions, cEEGrid detected most target EEG signals, and also non-EEG signals like eye movements, heartbeats, and facial activities. Compared with the reference systems, however, task performance, amplitude, and signal-to-noise ratio were mostly lower. Mechanisms that account for these differences hinge on channel geometry: event-related potential (ERP) differences from cEEGrid largely disappeared for a cap electrode pair of similar position, spacing, and orientation. Auditory ERPs were replicated across several independent datasets, whereas evidence for other target signals remains limited. Participants were mostly healthy adults, sample sizes were small, and test-retest stability was rarely examined. Although the cEEGrid array geometry has not changed since 2015, amplifiers, channel naming, re-referencing, and artefact handling vary, and key methodological parameters are underreported, limiting cross-study comparison. Nonlinear methods often improved both cEEGrid and scalp-EEG decoding, narrowing the performance gap between the two approaches for short-window steady-state visual evoked potentials and automatic sleep scoring. Outside the laboratory, cEEGrid still captured auditory ERPs and supported home sleep staging, but few studies involved patients (7/67) or out-of-lab settings (11/67), and naturalistic sounds and movement often degraded signal quality. Significance. Current evidence supports group-level cEEGrid research under controlled conditions. Individual diagnosis and everyday monitoring require cross-day retests, individual-level results, paradigms redesigned around everyday settings, and standardised reporting. These requirements extend to wider ear-EEG research.",
+"abstract": "Objective cEEGrid, a C-shaped flexible electrode array worn around the ear, has been applied across auditory, cognitive, brain-computer interface, clinical, and sleep applications. We ask what cEEGrid measures, how reliably it does so, and what separates laboratory feasibility from real-world use. Approach. In this scoping review and quantitative methodological audit, we examined 67 studies using cEEGrid or its direct variants. We assessed acquisition hardware, analysis algorithms, and conventions for channel naming, montages, and re-referencing, and compared reported performance with simultaneously recorded reference systems when paired data were available. Main results. Under controlled conditions, cEEGrid detected most target EEG signals, and also non-EEG signals like eye movements, heartbeats, and facial activities. Compared with the reference systems, however, task performance, amplitude, and signal-to-noise ratio were mostly lower. Mechanisms that account for these differences hinge on channel geometry: event-related potential (ERP) differences from cEEGrid largely disappeared for a cap electrode pair of similar position, spacing, and orientation. Auditory ERPs were replicated across several independent datasets, whereas evidence for other target signals remains limited. Participants were mostly healthy adults, sample sizes were small, and test-retest stability was rarely examined. Although the cEEGrid array geometry has not changed since 2015, amplifiers, channel naming, re-referencing, and artefact handling vary, and key methodological parameters are underreported, limiting cross-study comparison. Nonlinear methods often improved both cEEGrid and scalp-EEG decoding, narrowing the performance gap between the two approaches for short-window steady-state visual evoked potentials and automatic sleep scoring. Outside the laboratory, cEEGrid still captured auditory ERPs and supported home sleep staging, but few studies involved patients (7/67) or out-of-lab settings (11/67), and naturalistic sounds and movement often degraded signal quality. Significance. Current evidence supports group-level cEEGrid research under controlled conditions. Individual diagnosis and everyday monitoring require cross-day retests, individual-level results, paradigms redesigned around everyday settings, and standardised reporting. These requirements extend to wider ear-EEG research.",
 "date": "2026-12-22",
 "source": "Journal of Neural Engineering",
 "journal_names": [
@@ -11242,8 +10877,8 @@
 ],
 "hits": [
 "Participants",
-"auditory",
 "Auditory",
+"auditory",
 "sounds",
 "EEG"
 ],
@@ -11838,8 +11473,8 @@
 "hits": [
 "auditory",
 "hearing",
-"Humans",
 "recall",
+"Humans",
 "Mice"
 ],
 "breakdown": {
@@ -12412,44 +12047,6 @@
 "memory": 1.4
 }
 },
-"doi:10.3758/s13423-026-03046-8": {
-"id": "doi:10.3758/s13423-026-03046-8",
-"doi": "10.3758/s13423-026-03046-8",
-"pmid": "43073490",
-"title": "Aligning episodic memory scores from different time points.",
-"authors": "Wiberg M, Lundquist A.",
-"abstract": "To measure episodic memory, recall of sentences or words with or without cues or enactment is commonly used. In longitudinal studies, participants may join at different points or drop out, yet comparison of episodic memory is still desired. The aim of this study is to explore different methods of linking scores obtained at different time points, to allow for comparability between scores from various test administrations. When the same instrument is used across timepoints, a possibility is to use a test equating method to link the scores by aligning scores from different versions or instruments on the same scale. While equating and linking is well researched for knowledge tests, few studies have applied it to health or psychology instruments, and in those cases mainly used an assumption of equivalent groups and equipercentile equating. This paper differs by focus on different methods to compare scales either within the same test group, or by using collateral information about the participants. The results showed that both proposed approaches are useful and which one to use depends on the assumptions on the data at hand.",
-"date": "2026-11-23",
-"source": "Psychonomic Bulletin & Review",
-"journal_names": [
-"Psychonomic bulletin & review",
-"Psychon Bull Rev",
-"Psychon Bull Rev"
-],
-"kind": "journal",
-"url": "https://doi.org/10.3758/s13423-026-03046-8",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-26",
-"jgroup": "cognitive",
-"score": 4.38,
-"topics": [
-"memory"
-],
-"species": [
-"human"
-],
-"methods": [],
-"hits": [
-"participants",
-"memory",
-"recall"
-],
-"breakdown": {
-"memory": 3.5
-}
-},
 "doi:10.64898/2026.11.14.766636": {
 "id": "doi:10.64898/2026.11.14.766636",
 "doi": "10.64898/2026.11.14.766636",
@@ -12517,8 +12114,8 @@
 "methods": [],
 "hits": [
 "participants",
-"memory",
-"recall"
+"recall",
+"memory"
 ],
 "breakdown": {
 "memory": 3.5
@@ -12555,8 +12152,8 @@
 "methods": [],
 "hits": [
 "children",
-"memory",
-"recall"
+"recall",
+"memory"
 ],
 "breakdown": {
 "memory": 3.5
@@ -12663,8 +12260,8 @@
 ],
 "hits": [
 "Human",
-"fMRI",
-"belt"
+"belt",
+"fMRI"
 ],
 "breakdown": {
 "auditory": 1.5
@@ -12733,8 +12330,8 @@
 "perturbation"
 ],
 "hits": [
-"acoustic",
 "patients",
+"acoustic",
 "hearing",
 "lesion",
 "mice"
@@ -13003,7 +12600,7 @@
 "pmid": "43228589",
 "title": "Basolateral Amygdala Projections to the Prelimbic Cortex Gate the Motivational Value of Reward Cues.",
 "authors": "LeCocq MR, Tue A, Casale D, Laplante I, Elrakhawy K, Samaha AN.",
-"abstract": "Reward-associated cues motivate reward seeking, with different cue types acquiring distinct associative meanings. In instrumental settings, discriminative stimuli (DSs) are encountered independently of behaviour and signal when a response will be rewarded, whereas conditioned stimuli (CSs) predict reward delivery following a seeking response. Although basolateral amygdala (BLA) projections regulate CS-guided reward seeking, their contribution to DS-guided behaviour remains largely unknown, despite DSs being especially potent triggers of reward-seeking actions. We examined the influence of BLA projections to the nucleus accumbens (NAc) core and prelimbic cortex (PrL) on DS- and CS-guided reward seeking. Female and male rats were first trained to lever press during DS+ trials for sucrose paired with a CS+, and to withhold responding during DS- trials when sucrose was unavailable. We then assessed sucrose seeking triggered by non-contingent DS+ and CS+ presentations, with sucrose omitted. The DS+ prompted the greatest increases in lever pressing, and cue-paired optogenetic stimulation of either BLA→NAc core or BLA→PrL projections did not alter this effect. We next assessed sucrose seeking reinforced by response-contingent DS+ or CS+ presentations, with sucrose omitted. Rats produced comparable numbers of presentations of each cue type, suggesting similar conditioned reinforcing value. Photostimulation of BLA→NAc core neurons did not affect this behaviour. However, photostimulation of BLA→PrL projections suppressed both (DS+)- and (CS+)-reinforced responding, while chemogenetic inhibition of BLA→PrL projections selectively reduced (CS+)-reinforced responding. These findings identify BLA→PrL circuitry as a potential regulator of cue value representation, with distinct contributions to the conditioned reinforcing vs. conditioned excitatory effects of reward-associated cues.eNeuro Assessment This study makes a fundamental contribution to understanding how amygdala circuits regulate the motivational value of reward-associated cues. It dissociates the roles of two basolateral amygdala projections in discriminative versus conditioned stimulus function, a question that has received little attention and that bears on both basic models of cue-guided behaviour and on disorders of reward seeking. The evidence is convincing: the behavioural design is appropriate and well controlled, and the complementary optogenetic and chemogenetic manipulations in female and male rats provide good support for the main conclusions.",
+"abstract": "Reward-associated cues motivate reward seeking, with different cue types acquiring distinct associative meanings. In instrumental settings, discriminative stimuli (DSs) are encountered independently of behaviour and signal when a response will be rewarded, whereas conditioned stimuli (CSs) predict reward delivery following a seeking response. Although basolateral amygdala (BLA) projections regulate CS-guided reward seeking, their contribution to DS-guided behaviour remains largely unknown, despite DSs being especially potent triggers of reward-seeking actions. We examined the influence of BLA projections to the nucleus accumbens (NAc) core and prelimbic cortex (PrL) on DS- and CS-guided reward seeking. Female and male rats were first trained to lever press during DS+ trials for sucrose paired with a CS+, and to withhold responding during DS- trials when sucrose was unavailable. We then assessed sucrose seeking triggered by non-contingent DS+ and CS+ presentations, with sucrose omitted. The DS+ prompted the greatest increases in lever pressing, and cue-paired optogenetic stimulation of either BLA→NAc core or BLA→PrL projections did not alter this effect. We next assessed sucrose seeking reinforced by response-contingent DS+ or CS+ presentations, with sucrose omitted. Rats produced comparable numbers of presentations of each cue type, suggesting similar conditioned reinforcing value. Photostimulation of BLA→NAc core neurons did not affect this behaviour. However, photostimulation of BLA→PrL projections suppressed both (DS+)- and (CS+)-reinforced responding, while chemogenetic inhibition of BLA→PrL projections selectively reduced (CS+)-reinforced responding. These findings identify BLA→PrL circuitry as a potential regulator of cue value representation, with distinct contributions to the conditioned reinforcing vs. conditioned excitatory effects of reward-associated cues. eNeuro Assessment This study makes a fundamental contribution to understanding how amygdala circuits regulate the motivational value of reward-associated cues. It dissociates the roles of two basolateral amygdala projections in discriminative versus conditioned stimulus function, a question that has received little attention and that bears on both basic models of cue-guided behaviour and on disorders of reward seeking. The evidence is convincing : the behavioural design is appropriate and well controlled, and the complementary optogenetic and chemogenetic manipulations in female and male rats provide good support for the main conclusions.",
 "date": "2026-12-22",
 "source": "eNeuro",
 "journal_names": [
@@ -13884,8 +13481,8 @@
 ],
 "hits": [
 "Bayesian model",
-"memory",
-"recall"
+"recall",
+"memory"
 ],
 "breakdown": {
 "memory": 3.5
@@ -13956,8 +13553,8 @@
 ],
 "hits": [
 "chemogenetic",
-"fMRI",
-"mice"
+"mice",
+"fMRI"
 ],
 "breakdown": {
 "chemogenetics": 1.4
@@ -14201,8 +13798,8 @@
 "Event-Related Potential",
 "Participants",
 "memories",
-"memory",
-"recall"
+"recall",
+"memory"
 ],
 "breakdown": {
 "memory": 2.1
@@ -14268,8 +13865,8 @@
 "hits": [
 "optogenetic",
 "engrams",
-"memory",
 "engram",
+"memory",
 "mouse"
 ],
 "breakdown": {
@@ -14558,8 +14155,8 @@
 "methods": [],
 "hits": [
 "children",
-"cochlea",
-"hearing"
+"hearing",
+"cochlea"
 ],
 "breakdown": {
 "auditory": 3.0
@@ -14592,8 +14189,8 @@
 "modelling"
 ],
 "hits": [
-"participants",
 "deep network",
+"participants",
 "rhythms",
 "EEG"
 ],
@@ -14776,8 +14373,8 @@
 "methods": [],
 "hits": [
 "sound",
-"pitch",
-"human"
+"human",
+"pitch"
 ],
 "breakdown": {
 "auditory": 3.0
@@ -14956,48 +14553,12 @@
 "species": [],
 "methods": [],
 "hits": [
+"rhythmic",
 "auditory",
-"memories",
-"rhythmic"
+"memories"
 ],
 "breakdown": {
 "auditory": 3.0,
-"memory": 0.7
-}
-},
-"doi:10.64898/2026.11.21.765465": {
-"id": "doi:10.64898/2026.11.21.765465",
-"doi": "10.64898/2026.11.21.765465",
-"title": "Concurrent neuronal activity gates persistent dendritic spine shrinkage during mGluR-induced long-term depression",
-"authors": "Rojo-Francas, E.; Sanchez-Rodriguez, N.; Santuy, A.; Hörpudottir, K.; Flores, J. C.; Parcerisas, A.; Soriano, E.; Ranson, A.; Zito, K.; Bosch, M.",
-"abstract": "Synaptic plasticity is a fundamental mechanism underlying learning and memory. Most excitatory synapses reside on dendritic spines, which undergo both functional and structural changes. These two forms of plasticity are typically tightly coupled: spines enlarge during synaptic strengthening (long-term potentiation, LTP) and shrink during synaptic weakening (long-term depression, LTD). While this coupling is well established for NMDA receptor (NMDAR)-dependent LTD, there are conflicting reports concerning whether spine shrinkage is coupled with metabotropic glutamate receptor (mGluR)-dependent LTD. To investigate the source of these conflicting results, we induced mGluR-LTD with the mGluR1/5 agonist DHPG in organotypic rat hippocampal slice cultures and monitored changes in spine morphology and calcium transients in CA1 pyramidal neurons expressing DsRed2 and GCaMP6. We found that mGluR activation is accompanied by long-term spine shrinkage only under conditions of elevated hippocampal neuronal activity. This form of plasticity, mGluR-induced neuronal activity-dependent structural LTD (MIND-sLTD), requires mGluR1/5 activation and de novo protein synthesis, but not NMDAR signaling. Persistent structural changes occur only when neuronal activity coincides temporally with mGluR activation. MIND-sLTD also occurs at individual synapses: mGluR activation induces persistent single-spine shrinkage only when synchronized with two-photon glutamate uncaging, independently of NMDARs. These findings identify a novel form of structural plasticity and suggest a coincidence-detection mechanism that integrates mGluR signaling with synaptic activity to consolidate long-term spine remodeling.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"kind": "preprint",
-"url": "https://www.biorxiv.org/content/10.64898/2026.11.21.765465v1",
-"institution": "Universitat Internacional de Catalunya",
-"published_doi": null,
-"pubtype": "new results",
-"first_seen": "2026-11-24",
-"jgroup": null,
-"score": 3.68,
-"topics": [
-"memory"
-],
-"species": [
-"rodent"
-],
-"methods": [
-"single_unit",
-"imaging"
-],
-"hits": [
-"neuronal activity",
-"two-photon",
-"memory",
-"rat"
-],
-"breakdown": {
 "memory": 0.7
 }
 },
@@ -15231,6 +14792,46 @@
 "optogenetics": 1.2
 }
 },
+"doi:10.1038/s41586-026-11327-4": {
+"id": "doi:10.1038/s41586-026-11327-4",
+"doi": "10.1038/s41586-026-11327-4",
+"pmid": "43234965",
+"title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex.",
+"authors": "Yaeger CE, Mojica Soto-Albors R, Liu W, Beltramini A, Harnett MT.",
+"abstract": "Learning occurs through the adjustment of synaptic weights across a variety of timescales. The prevailing model for how the neocortex acquires new information is through a slow iterative process1. This is thought to be implemented by spike-timing-dependent plasticity, which requires many pairings of precisely coordinated activity. By contrast, the hippocampus learns rapidly, using behavioural timescale synaptic plasticity to reorganize spatial representations in a single trial2,3. It is unclear whether the neocortex has plasticity mechanisms that can support rapid learning. Here we show that layer 5 pyramidal neurons in primary visual cortex of awake adult mice exhibit highly prevalent dendritic plateau potentials that drive single-shot changes in sensory representations. In acute slices, plateau potentials evoke synapse-specific plasticity with few repetitions across seconds-long pairing intervals. We further demonstrate that optogenetic manipulation of plateau potentials disrupts rapid learning of a new sensory-reward association. Our results reveal a form of plasticity that induces substantial, rapid changes in synaptic weights and contributes to fast learning in the neocortex.",
+"date": "2026-12-23",
+"source": "Nature",
+"journal_names": [
+"Nature",
+"Nature",
+"Nature"
+],
+"kind": "journal",
+"url": "https://doi.org/10.1038/s41586-026-11327-4",
+"institution": "",
+"published_doi": null,
+"pubtype": "",
+"first_seen": "2026-12-24",
+"jgroup": "flagship",
+"score": 3.68,
+"topics": [
+"optogenetics"
+],
+"species": [
+"rodent"
+],
+"methods": [
+"single_unit"
+],
+"hits": [
+"optogenetic",
+"spike",
+"mice"
+],
+"breakdown": {
+"optogenetics": 1.2
+}
+},
 "doi:10.1038/s41467-026-80407-w": {
 "id": "doi:10.1038/s41467-026-80407-w",
 "doi": "10.1038/s41467-026-80407-w",
@@ -15304,37 +14905,6 @@
 "breakdown": {
 "optogenetics": 2.4,
 "memory": 0.7
-}
-},
-"doi:10.64898/2026.11.20.768097": {
-"id": "doi:10.64898/2026.11.20.768097",
-"doi": "10.64898/2026.11.20.768097",
-"title": "Intranasal oxytocin increases early tactile engagement with a robotic dog: A within-session effect without consolidation",
-"authors": "Aydin, S.; Mitchell, K. C.; Lee, M. R.; O'Hara, M.; Gratch, J.; de Visser, E. J.; Ayaz, H.; Li, X.; Franke, A. A.; Krueger, F.",
-"abstract": "Oxytocin (OXT) is centrally involved in mammalian affiliation, but whether it modulates affiliative behavior toward artificial social agents, and how such an effect unfolds within a single interaction, is unclear. In a randomized, double-blind, placebo (PLA)-controlled study, 61 healthy adult males received 40 IU intranasal OXT or PLA before interacting with a Sony aibo robotic dog across an initial free interaction, a cooperative task-learning phase, and a final free interaction, with ten affiliative behaviors coded from video. OXT increased tactile engagement early: participants touched aibo longer during the initial free interaction, the only outcome of ten to survive family-wise correction. A weaker increase in smile frequency did not survive correction, and instrumental behavior was unaffected. Contrary to our second prediction, the advantage was not consolidated: it held through the initial interaction, closed across the intervening task, and was absent at the final one. An exploratory decomposition located the effect: participants under OXT did not initiate contact more often, and the difference was carried by how long each episode of contact was sustained. Urinary OXT confirmed group-level exposure. Because the design included no comparison condition and confounded interaction period with elapsed time and pharmacokinetics, it cannot establish bond formation, robot specificity, or consolidation as a psychological process. What it does bound is where and when OXT acted: on the maintenance of contact rather than its initiation, and only while the agent was novel, a pattern that fits salience- and novelty-based accounts better than bond formation.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"kind": "preprint",
-"url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768097v1",
-"institution": "George Mason University",
-"published_doi": null,
-"pubtype": "new results",
-"first_seen": "2026-11-23",
-"jgroup": null,
-"score": 3.5,
-"topics": [
-"memory"
-],
-"species": [
-"human"
-],
-"methods": [],
-"hits": [
-"consolidation",
-"participants"
-],
-"breakdown": {
-"memory": 2.8
 }
 },
 "doi:10.64898/2026.11.18.767539": {
@@ -15575,8 +15145,8 @@
 "methods": [],
 "hits": [
 "memory",
-"mouse",
-"human"
+"human",
+"mouse"
 ],
 "breakdown": {
 "memory": 2.8
@@ -16712,41 +16282,6 @@
 "memory": 2.8
 }
 },
-"doi:10.64898/2026.11.21.768355": {
-"id": "doi:10.64898/2026.11.21.768355",
-"doi": "10.64898/2026.11.21.768355",
-"pmid": null,
-"title": "Cognitive Load modulates the exploration-exploitation trade-off Through Reconfiguration of an IPS-Centered Decision Network",
-"authors": "Dai H, Wang L, Yin X, Liang X, Ying Y, Zeng Y, Niu L, Roiser JP, Tan X, Zhang R.",
-"abstract": "In dynamic environments where rewards continuously change, adaptive decision-making requires ongoing updates of option-value and uncertainty estimates to balance exploration and exploitation. This process depends on cognitive resources and involves coordinated interactions among multiple brain regions; however, how cognitive load affects directed exploration in such dynamic environments, and whether these effects are accompanied by changes in interactions among exploration-related brain regions, remains unclear. We embedded a working-memory load manipulation within a dynamic four-armed bandit task. Experiment 1 compared computational models and quantified load-related changes in exploration; Experiment 2 examined these behavioral effects in an independent sample and investigated their neural correlates using fMRI. Across both experiments, high load reduced the uncertainty bonus parameter ({varphi}), indicating weaker directed exploration. Experiment 2 additionally showed lower inverse temperature ({beta}) under high load, indicating more stochastic choices. Directed exploration relative to exploitation more activated the frontopolar cortex (FP), intraparietal sulcus (IPS), anterior insula (aIns), and dorsal anterior cingulate cortex (dACC). Psychophysiological interaction (PPI) analyses indicated stronger functional coupling between the right aIns and IPS under low load. Guided by the candidate connections identified by PPI, dynamic causal modeling (DCM) focused on a three-region subnetwork. Bayesian model selection favored the model with directed-exploration-related input to the IPS, while condition-specific comparisons suggested stronger aIns-to-IPS effective connectivity under low load. Together, these findings link cognitive resource demands to reduced uncertainty-guided directed exploration in a dynamic environment and suggest that this behavioral change is accompanied by selective reconfiguration of interactions within an IPS-centered decision subnetwork.",
-"date": "2026-11-23",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.21.768355",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-24",
-"jgroup": null,
-"score": 3.2,
-"topics": [
-"memory"
-],
-"species": [],
-"methods": [
-"fmri",
-"modelling"
-],
-"hits": [
-"computational model",
-"memory",
-"fMRI"
-],
-"breakdown": {
-"memory": 0.7
-}
-},
 "doi:10.64898/2026.11.30.770164": {
 "id": "doi:10.64898/2026.11.30.770164",
 "doi": "10.64898/2026.11.30.770164",
@@ -17516,6 +17051,44 @@
 ],
 "breakdown": {
 "memory": 1.4
+}
+},
+"doi:10.1073/pnas.2614181123": {
+"id": "doi:10.1073/pnas.2614181123",
+"doi": "10.1073/pnas.2614181123",
+"pmid": "43231551",
+"title": "Structural mechanism of prestin-membrane mechanotransduction.",
+"authors": "Bavi N, Haller PR, Homma K, Lin X, Milewski W, Zhao M, Sosnick TR, Perozo E.",
+"abstract": "Mammalian prestin (SLC26A5) is a solute transporter that uniquely evolved into a high-frequency piezoelectric motor that exerts forces in the plane of the bilayer, a process thought to drive cochlear amplification. The mechanism that enables prestin's electrically driven interconversion and its dependence on membrane mechanics remains unresolved. Using single-particle cryoelectron microscopy of dolphin prestin reconstituted in lipid nanodiscs of defined hydrophobic thickness, we find that membrane thinning, mimicking outer hair cell elongation during electromotility, induces a transition from a compact \"Sensor Up\" to a fully expanded \"Sensor Down\" conformation in the presence of Cl-. This captures structural endpoints of the electromotility cycle. In contrast, nanodisc structures of nonmotor prestin from zebrafish show lipid-independent elevator motions characteristic of transporters. The transporter dimer operates in an uncoupled alternating-access mode: Protomers switch between inward- and outward-facing states independently of each other and regardless of bilayer thickness. These movements redistribute charges and cross-sectional area asymmetrically across membrane leaflets, whereas prestin undergoes cooperative, symmetric expansion and contraction across the bilayer upon thinning, consistent with a force-from-lipids mechanism. Integration of mutant structures, hydrogen-deuterium exchange mass spectrometry, and electrophysiology points to a bilayer-coupled gate-core coupling network linking anion binding to voltage-dependent membrane deformation and mechanical output. Together, these results offer a high-resolution understanding of how prestin translates membrane tension into charge and motor movement during sound-evoked vibrations. They also establish how a transporter scaffold was evolutionarily converted into a membrane motor, defining membrane mechanics as a governing energetic variable underlying cochlear frequency tuning and sound amplification in mammals.",
+"date": "2026-12-23",
+"source": "PNAS",
+"journal_names": [
+"Proceedings of the National Academy of Sciences of the United States of America",
+"Proc Natl Acad Sci U S A",
+"Proc Natl Acad Sci U S A"
+],
+"kind": "journal",
+"url": "https://doi.org/10.1073/pnas.2614181123",
+"institution": "",
+"published_doi": null,
+"pubtype": "",
+"first_seen": "2026-12-24",
+"jgroup": "flagship",
+"score": 3.0,
+"topics": [
+"auditory"
+],
+"species": [
+"other"
+],
+"methods": [],
+"hits": [
+"zebrafish",
+"cochlea",
+"sound"
+],
+"breakdown": {
+"auditory": 3.0
 }
 }
 }

@@ -37,11 +37,11 @@
 "predictive processing",
 "Bayesian inference",
 "predictive coding",
-"Predictive Coding",
 "Predictive coding",
+"Predictive Coding",
 "single-neuron",
-"Auditory",
 "auditory",
+"Auditory",
 "macaque",
 "Humans"
 ],
@@ -93,12 +93,12 @@
 "vocalization",
 "Songbirds",
 "sequences",
-"memories",
 "auditory",
+"memories",
 "cooling",
-"speech",
-"recall",
 "memory",
+"recall",
+"speech",
 "humans"
 ],
 "breakdown": {
@@ -107,6 +107,48 @@
 "auditory_memory": 8.8,
 "sequences": 1.3,
 "vocalisations": 3.2
+}
+},
+"doi:10.64898/2026.12.20.774397": {
+"id": "doi:10.64898/2026.12.20.774397",
+"doi": "10.64898/2026.12.20.774397",
+"title": "A causal spatiotemporal atlas of speech production",
+"authors": "Ren, J.; Zhu, Y.; Cui, W.; Wang, F.; Zhu, Y.; Zhang, W.; Gordon, E. M.; Liu, D.; Long, Y.; Fu, X.; Friedman, G. N.; Cho, P.; Guo, N.; Wang, R.; Li, S.; Li, L.; Zhu, J.; Huang, J.; Wang, D.; Lin, Y.; Dosenbach, N. U. F.; Liu, H.",
+"abstract": "To produce speech, the brain coordinates multiple functional networks to turn a linguistic message into precisely-timed respiratory, laryngeal and orofacial movements. Yet, a functional atlas integrating the spatial organization, temporal cascade and causal roles of speech networks, critical for preserving and restoring speech, remains lacking. Here, we developed precision causal spatiotemporal mapping (C-STiM), which combines precision fMRI (n = 12; 387.3-509.3 min of rest and task fMRI per participant), electrocorticography (ECoG, n = 118 participants, 3,802 electrodes), and direct electrical stimulation (DES; n = 13; 60 sites and 1,205 trials) within the same individualized functional network frame, to define the human speech atlas. We found that speech production recruited distinct circuits for linguistic content and speech, spanning five juxtaposed networks. Of these, the language network (LANG) supports linguistic content processing, the action-mode network (AMN) speech motor sequencing, the somato-cognitive action network (SCAN) breathing coordination, and the larynx and face networks phonation and articulation. Disruption of these networks produced anomia, apraxia of speech, dyspnea, and dysarthria, respectively. Temporally, ECoG revealed a cascade from the LANG to the AMN and then to the SCAN, face and larynx networks. Spatially, the LANG, AMN and SCAN formed an anterior-posterior pathway in each of the superior, middle and inferior frontal gyri, an organization also present in the marmoset. This suggests that speech emerged in humans by specializing and repurposing a network scaffold already present in non-human primates. We provide a spatiotemporal causal atlas of speech production that can guide speech-preserving neurosurgery, network-targeted neuromodulation and speech brain-computer interfaces.",
+"date": "2026-12-26",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1",
+"institution": "Changping Laboratory",
+"published_doi": null,
+"pubtype": "new results",
+"first_seen": "2026-12-27",
+"jgroup": null,
+"score": 31.8,
+"topics": [
+"auditory",
+"vocalisations"
+],
+"species": [
+"marmoset",
+"human"
+],
+"methods": [
+"fmri",
+"intracranial"
+],
+"hits": [
+"non-human primates",
+"speech production",
+"marmoset",
+"speech",
+"human",
+"ECoG",
+"fMRI"
+],
+"breakdown": {
+"auditory": 6.0,
+"vocalisations": 6.4
 }
 },
 "doi:10.1523/jneurosci.1148-26.2026": {
@@ -143,14 +185,14 @@
 ],
 "hits": [
 "participants",
-"listening",
 "syntactic",
+"listening",
 "acoustic",
+"Prosod",
+"syntax",
+"prosod",
 "speech",
 "Syntax",
-"Prosod",
-"prosod",
-"syntax",
 "MEG"
 ],
 "breakdown": {
@@ -190,64 +232,16 @@
 "listening",
 "auditory",
 "hearing",
-"speech",
-"memory",
 "adults",
+"memory",
 "sounds",
+"speech",
 "sound"
 ],
 "breakdown": {
 "auditory": 9.0,
 "memory": 2.8,
 "auditory_memory": 8.8
-}
-},
-"doi:10.1016/j.neuron.2026.10.031": {
-"id": "doi:10.1016/j.neuron.2026.10.031",
-"doi": "10.1016/j.neuron.2026.10.031",
-"pmid": "43098138",
-"title": "Frontal ripples cooperate with mixed-selectivity neurons for compositional sequence control.",
-"authors": "Jiang X, Xiong Y, Fang W, Wang L.",
-"abstract": "In mammals, bursts of high-frequency local field potential oscillations, or \"ripples,\" often accompany sequential spatiotemporal associations. However, whether and how ripples support the control of sequences remains largely unexplored. We trained two macaque monkeys to perform a visuospatial sequence working memory task that required flexible assembly and manipulation of sequence constituents. We found that frontal ripples preferentially cooccurred with mixed-selectivity neurons that encoded multiple sequence items and that ripple rates predicted the neurons' contributions to sequence representations. Crucially, co-ripples and phasic synchronization with local spiking activity delineated a potential time window for coordinating or binding sequence constituent information. Furthermore, this binding process could be generalized to longer sequences and even sequence reconstruction. Thus, coupling of frontal cortical ripples with mixed-selectivity neurons underlies sequence formation and reorganization in working memory.",
-"date": "2026-11-26",
-"source": "Neuron",
-"journal_names": [
-"Neuron",
-"Neuron",
-"Neuron"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1016/j.neuron.2026.10.031",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-27",
-"jgroup": "flagship",
-"score": 25.0,
-"topics": [
-"memory",
-"sequences"
-],
-"species": [
-"macaque"
-],
-"methods": [
-"single_unit",
-"lfp"
-],
-"hits": [
-"local field potential",
-"sequential",
-"sequences",
-"sequence",
-"macaque",
-"monkeys",
-"spiking",
-"memory"
-],
-"breakdown": {
-"memory": 0.7,
-"sequences": 7.8
 }
 },
 "doi:10.64898/2026.12.07.771847": {
@@ -283,11 +277,11 @@
 "hits": [
 "vocal communication",
 "electrocorticograph",
-"vocal control",
 "single neuron",
+"vocal control",
 "vocalization",
-"marmoset",
 "acoustic",
+"marmoset",
 "monkeys",
 "speech",
 "human"
@@ -330,11 +324,11 @@
 "eeg_meg"
 ],
 "hits": [
-"predictive processing",
 "Predictive Processing",
-"listening",
-"surprisal",
+"predictive processing",
 "listeners",
+"surprisal",
+"listening",
 "acoustic",
 "syllabl",
 "speech",
@@ -429,10 +423,10 @@
 "superior temporal gyrus",
 "vocalization",
 "participants",
-"Auditory",
 "auditory",
-"speech",
+"Auditory",
 "prosod",
+"speech",
 "fMRI"
 ],
 "breakdown": {
@@ -474,13 +468,13 @@
 "hits": [
 "vocal communication",
 "vocal learning",
+"zebra finch",
 "tone bursts",
 "Zebra finch",
-"zebra finch",
-"Acoustic",
-"Auditory",
-"auditory",
 "acoustic",
+"auditory",
+"Auditory",
+"Acoustic",
 "hearing",
 "adults",
 "sound"
@@ -526,9 +520,9 @@
 "vocal learning",
 "single neurons",
 "zebra finch",
-"Auditory",
-"auditory",
 "songbird",
+"auditory",
+"Auditory",
 "syllabl",
 "sounds"
 ],
@@ -566,8 +560,8 @@
 "hits": [
 "local field potentials",
 "marmosets",
-"rhythm",
-"spikes"
+"spikes",
+"rhythm"
 ],
 "breakdown": {
 "auditory": 6.0
@@ -679,8 +673,8 @@
 "hits": [
 "speech production",
 "vocal learning",
-"auditory",
 "rhythmic",
+"auditory",
 "speech"
 ],
 "breakdown": {
@@ -719,12 +713,12 @@
 "hits": [
 "neuronal population",
 "listening",
-"auditory",
 "acoustic",
-"Hearing",
+"auditory",
 "hearing",
-"speech",
+"Hearing",
 "Heschl",
+"speech",
 "human",
 "fMRI"
 ],
@@ -809,8 +803,8 @@
 "predictive processing",
 "population coding",
 "optogenetic",
-"auditory",
 "acoustic",
+"auditory",
 "sound",
 "mice"
 ],
@@ -853,9 +847,9 @@
 "musical",
 "melodic",
 "oddball",
-"rhythm",
-"melody",
 "Humans",
+"melody",
+"rhythm",
 "music",
 "Music",
 "fMRI"
@@ -896,8 +890,8 @@
 "hits": [
 "medial geniculate",
 "vocalization",
-"auditory",
 "acoustic",
+"auditory",
 "sounds",
 "human",
 "fMRI"
@@ -977,58 +971,17 @@
 ],
 "methods": [],
 "hits": [
-"mismatch negativity",
 "Mismatch Negativity",
+"mismatch negativity",
 "auditory",
 "children",
-"speech",
 "sounds",
+"speech",
 "MMN"
 ],
 "breakdown": {
 "auditory": 4.5,
 "predictive_coding": 8.0
-}
-},
-"doi:10.64898/2026.11.25.26368835": {
-"id": "doi:10.64898/2026.11.25.26368835",
-"doi": "10.64898/2026.11.25.26368835",
-"pmid": null,
-"title": "Multicentre electrophysiology reveals the limits of auditory prediction responses as biomarkers of chronic tinnitus",
-"authors": "Shields N, Arulchelvan E, Chen F, Yasoda-Mohan A, Shabestari PS, Ajmera S, Engelke M, Jain N, Kaniewska E, Kleinjung T, Lu H, Ost J, Ralston L, Rambour S, Staudinger S, Tödtli B, Wolpert SM, Campbell J, Cederroth CR, De Ridder D, Husain FT, Langguth B, Neff P, Schlee W, Vanneste S.",
-"abstract": "Identifying reliable neural biomarkers of chronic tinnitus remains challenging because ageing and hearing loss independently influence auditory cortical activity. Here, we investigated auditory expectation processing in 440 adults with (n = 226) and without (n = 214) chronic tinnitus using electroencephalography during a local-global auditory paradigm across six centres. Although several electrophysiological group differences emerged in unadjusted analyses, most were substantially attenuated after adjustment for demographic and audiological factors. Two clusters remained significant within the unexpected-omission-versus-sound contrast (44 to 100 ms and 356 to 476 ms), but neither survived correction across eight contrasts. Direct comparisons between expected and unexpected omissions revealed no significant group differences. Exploratory classification using selected EEG features achieved a cross-validated area under the receiver operating characteristic curve of 0.624, increasing to 0.689 when combined with demographic and audiological predictors. However, this improvement was not reproduced in held-out validation, and EEG features showed limited predictive value for tinnitus burden or loudness. These findings highlight a fundamental distinction between electrophysiological group differences and clinically informative individual-level biomarkers, underscoring the importance of controlling for confounding factors and establishing independent predictive validity in tinnitus research.",
-"date": "2026-11-26",
-"source": "medRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.25.26368835",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-28",
-"jgroup": null,
-"score": 15.25,
-"topics": [
-"auditory",
-"local_global"
-],
-"species": [
-"human"
-],
-"methods": [
-"eeg_meg"
-],
-"hits": [
-"local-global",
-"auditory",
-"hearing",
-"adults",
-"sound",
-"EEG"
-],
-"breakdown": {
-"auditory": 9.0,
-"local_global": 2.2
 }
 },
 "doi:10.64898/2026.12.06.771736": {
@@ -1104,8 +1057,8 @@
 "Listening",
 "listener",
 "auditory",
-"speech",
-"memory"
+"memory",
+"speech"
 ],
 "breakdown": {
 "auditory": 9.0,
@@ -1180,9 +1133,9 @@
 ],
 "hits": [
 "participants",
-"Auditory",
-"auditory",
 "deviants",
+"auditory",
+"Auditory",
 "oddball",
 "tones",
 "MEG"
@@ -1224,8 +1177,8 @@
 "predictive processing",
 "predictive coding",
 "Participants",
-"Auditory",
 "auditory",
+"Auditory",
 "tones",
 "EEG"
 ],
@@ -1264,8 +1217,8 @@
 "magnetoencephalogra",
 "envelope tracking",
 "neural tracking",
-"surprisal",
 "listeners",
+"surprisal",
 "speech"
 ],
 "breakdown": {
@@ -1308,8 +1261,8 @@
 "hits": [
 "participants",
 "surprisal",
-"auditory",
 "acoustic",
+"auditory",
 "speech",
 "Speech",
 "EEG"
@@ -1353,10 +1306,10 @@
 ],
 "hits": [
 "participants",
-"listening",
 "surprisal",
-"auditory",
+"listening",
 "acoustic",
+"auditory",
 "EEG"
 ],
 "breakdown": {
@@ -1395,8 +1348,8 @@
 "hits": [
 "auditory",
 "oddball",
-"speech",
 "sounds",
+"speech",
 "sound",
 "human",
 "EEG"
@@ -1431,12 +1384,12 @@
 ],
 "methods": [],
 "hits": [
-"Sequential",
 "sequential",
+"Sequential",
 "sequence",
 "monkeys",
-"rhesus",
-"memory"
+"memory",
+"rhesus"
 ],
 "breakdown": {
 "memory": 0.7,
@@ -1472,8 +1425,8 @@
 "sequences",
 "sequence",
 "monkeys",
-"rhesus",
-"memory"
+"memory",
+"rhesus"
 ],
 "breakdown": {
 "memory": 0.7,
@@ -1509,12 +1462,12 @@
 "fmri"
 ],
 "hits": [
+"Prediction Error",
 "prediction error",
 "Prediction error",
-"Prediction Error",
 "listeners",
-"surprise",
 "Surprise",
+"surprise",
 "human",
 "fMRI"
 ],
@@ -1557,8 +1510,8 @@
 "fiber photometry",
 "vocalization",
 "Chemogenetic",
-"Auditory",
 "auditory",
+"Auditory",
 "hearing",
 "mice"
 ],
@@ -1645,8 +1598,8 @@
 "sequences",
 "auditory",
 "musical",
-"tones",
 "music",
+"tones",
 "MEG"
 ],
 "breakdown": {
@@ -1687,8 +1640,8 @@
 "neural tracking",
 "Neural tracking",
 "sequences",
-"auditory",
 "acoustic",
+"auditory",
 "hearing",
 "speech",
 "humans",
@@ -1735,8 +1688,8 @@
 "serial order",
 "single-unit",
 "sequences",
-"memories",
 "sequence",
+"memories",
 "memory",
 "human"
 ],
@@ -1822,9 +1775,9 @@
 ],
 "methods": [],
 "hits": [
+"Prediction Error",
 "prediction error",
 "Prediction error",
-"Prediction Error",
 "consolidation",
 "chemogenetic",
 "memories",
@@ -1874,9 +1827,9 @@
 "speech",
 "sound",
 "pitch",
-"tones",
 "human",
 "music",
+"tones",
 "fMRI"
 ],
 "breakdown": {
@@ -1913,9 +1866,9 @@
 ],
 "hits": [
 "intracranial",
-"Acoustic",
-"auditory",
 "acoustic",
+"auditory",
+"Acoustic",
 "cochlea",
 "Cochlea",
 "lesion",
@@ -1954,8 +1907,8 @@
 "single_unit"
 ],
 "hits": [
-"auditory",
 "patients",
+"auditory",
 "hearing",
 "speech",
 "spike",
@@ -2119,11 +2072,11 @@
 "cortical tracking",
 "listening",
 "auditory",
-"Hearing",
 "hearing",
-"speech",
-"memory",
+"Hearing",
 "adults",
+"memory",
+"speech",
 "EEG"
 ],
 "breakdown": {
@@ -2165,8 +2118,8 @@
 "speech production",
 "participants",
 "auditory",
-"speech",
 "sounds",
+"speech",
 "sound"
 ],
 "breakdown": {
@@ -2243,9 +2196,9 @@
 "prediction error",
 "participants",
 "pure tones",
-"Listeners",
 "pure-tone",
 "listeners",
+"Listeners",
 "hearing",
 "speech",
 "tones"
@@ -2288,9 +2241,9 @@
 "hits": [
 "Predictive processing",
 "listening",
-"Auditory",
-"auditory",
 "rhythmic",
+"auditory",
+"Auditory",
 "rhythms",
 "humans",
 "sounds",
@@ -2339,8 +2292,8 @@
 "single-unit",
 "optogenetic",
 "auditory",
-"recall",
 "memory",
+"recall",
 "humans",
 "mice"
 ],
@@ -2419,9 +2372,9 @@
 "hits": [
 "vocalization",
 "auditory",
+"hearing",
 "cochlea",
 "infants",
-"hearing",
 "speech"
 ],
 "breakdown": {
@@ -2464,8 +2417,8 @@
 "participants",
 "rhythmic",
 "musical",
-"rhythm",
-"Rhythm"
+"Rhythm",
+"rhythm"
 ],
 "breakdown": {
 "auditory": 9.0,
@@ -2544,8 +2497,8 @@
 ],
 "hits": [
 "deep neural network",
-"listening",
 "listeners",
+"listening",
 "auditory",
 "hearing",
 "speech",
@@ -2590,8 +2543,8 @@
 "population activity",
 "vocal behavior",
 "contact calls",
-"vocalization",
 "inactivation",
+"vocalization",
 "acoustic",
 "auditory",
 "gerbils",
@@ -2630,10 +2583,10 @@
 "participants",
 "listeners",
 "sequences",
-"auditory",
 "rhythmic",
-"rhythms",
+"auditory",
 "Rhythms",
+"rhythms",
 "speech",
 "Speech"
 ],
@@ -2674,8 +2627,8 @@
 "sequences",
 "listener",
 "auditory",
-"humans",
 "sounds",
+"humans",
 "sound"
 ],
 "breakdown": {
@@ -2715,8 +2668,8 @@
 "vocalization",
 "Vocalization",
 "acoustic",
-"mice",
-"USVs"
+"USVs",
+"mice"
 ],
 "breakdown": {
 "auditory": 1.5,
@@ -2755,10 +2708,10 @@
 "Participants",
 "rhythmic",
 "Rhythmic",
-"rhythm",
+"Rhythm",
 "memory",
 "lesion",
-"Rhythm",
+"rhythm",
 "Music"
 ],
 "breakdown": {
@@ -2795,9 +2748,9 @@
 ],
 "hits": [
 "local field potential",
-"Auditory",
-"auditory",
 "rhythmic",
+"auditory",
+"Auditory",
 "rhythms",
 "mice"
 ],
@@ -2835,8 +2788,8 @@
 "hits": [
 "Listeners",
 "auditory",
-"Hearing",
 "hearing",
+"Hearing",
 "sounds",
 "sound",
 "human",
@@ -2914,10 +2867,10 @@
 "methods": [],
 "hits": [
 "sequential",
-"chunking",
 "Chunking",
-"recall",
+"chunking",
 "memory",
+"recall",
 "Memory",
 "Human"
 ],
@@ -2960,8 +2913,8 @@
 "hits": [
 "neural tracking",
 "participants",
-"auditory",
 "acoustic",
+"auditory",
 "musical",
 "music",
 "Music",
@@ -3043,15 +2996,15 @@
 "eeg_meg"
 ],
 "hits": [
-"Listeners",
 "listeners",
-"listener",
-"auditory",
+"Listeners",
 "acoustic",
-"musical",
+"auditory",
+"listener",
 "hearing",
-"speech",
+"musical",
 "sounds",
+"speech",
 "music",
 "ERPs"
 ],
@@ -3093,8 +3046,8 @@
 "hits": [
 "acoustic",
 "melodies",
-"rhythms",
 "musical",
+"rhythms",
 "humans",
 "music",
 "EEG"
@@ -3134,8 +3087,8 @@
 "hits": [
 "Participants",
 "sequences",
-"auditory",
 "rhythmic",
+"auditory",
 "speech",
 "MEG"
 ],
@@ -3210,8 +3163,8 @@
 "participants",
 "auditory",
 "Cochlea",
-"speech",
-"memory"
+"memory",
+"speech"
 ],
 "breakdown": {
 "auditory": 9.0,
@@ -3288,8 +3241,8 @@
 "hits": [
 "sequence",
 "rhythms",
-"memory",
 "adults",
+"memory",
 "EEG"
 ],
 "breakdown": {
@@ -3404,10 +3357,10 @@
 "fmri"
 ],
 "hits": [
-"auditory",
 "acoustic",
-"speech",
+"auditory",
 "memory",
+"speech",
 "fMRI"
 ],
 "breakdown": {
@@ -3447,11 +3400,11 @@
 "methods": [],
 "hits": [
 "vocal communication",
-"auditory",
 "acoustic",
+"auditory",
 "hearing",
-"speech",
 "sounds",
+"speech",
 "human"
 ],
 "breakdown": {
@@ -3490,8 +3443,8 @@
 "eeg_meg"
 ],
 "hits": [
-"sequentially",
 "serial order",
+"sequentially",
 "sequences",
 "sequence",
 "ordinal",
@@ -3501,50 +3454,6 @@
 "breakdown": {
 "memory": 2.8,
 "sequences": 7.8
-}
-},
-"doi:10.1016/j.neuropsychologia.2026.109626": {
-"id": "doi:10.1016/j.neuropsychologia.2026.109626",
-"doi": "10.1016/j.neuropsychologia.2026.109626",
-"pmid": "43098256",
-"title": "Differences in brain responses to letter-sound and animal-sound in Arabic-speaking children learning to read.",
-"authors": "Shehadi-Haj M, Abu-Ghanima G, Ebraheem F, Farah R, Horowitz-Kraus T.",
-"abstract": "Audio-visual integration (AVI), the ability to combine auditory and visual information, is essential for language acquisition and reading. Research on Western languages has demonstrated that tasks such as letter-sound matching are essential for developing print-sound associations and improving reading fluency. This study examined the neurobiological correlates of AVI in Arabic, using two electroencephalography (EEG) tasks: letter-sound and animal-sound congruent vs. incongruent conditions, with 63 first-grade Arabic-speaking children. Latencies and amplitudes of the N200 and P300 components were compared using an RM-ANOVA across congruent and incongruent letter-sound and animal-sound conditions. Results demonstrated significantly larger N200 amplitudes during animal-sound integration, with no significant congruency effect. In contrast, the P300 showed a robust congruency effect across stimulus categories, with a larger P300 amplitude for the incongruent condition than for the congruent condition. Importantly, greater letter-animal congruency differences in N200 latency during letter-sound processing were associated with faster rapid automatized naming, stronger naming abilities, and better working memory performance. These findings suggest that letter-specific N200 latency differentiation during audiovisual integration is associated with early processing-efficiency markers that precede fluent reading development.",
-"date": "2026-11-26",
-"source": "Neuropsychologia",
-"journal_names": [
-"Neuropsychologia",
-"Neuropsychologia",
-"Neuropsychologia"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1016/j.neuropsychologia.2026.109626",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-27",
-"jgroup": "cognitive",
-"score": 11.5,
-"topics": [
-"auditory",
-"memory"
-],
-"species": [
-"human"
-],
-"methods": [
-"eeg_meg"
-],
-"hits": [
-"auditory",
-"children",
-"memory",
-"sound",
-"EEG"
-],
-"breakdown": {
-"auditory": 7.5,
-"memory": 0.7
 }
 },
 "doi:10.1371/journal.pcbi.1013964": {
@@ -3583,8 +3492,8 @@
 "auditory",
 "hearing",
 "speech",
-"spike",
-"sound"
+"sound",
+"spike"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -3617,11 +3526,11 @@
 "hits": [
 "calcium imaging",
 "single-cell",
-"auditory",
 "acoustic",
-"tonotop",
-"cochlea",
+"auditory",
 "hearing",
+"cochlea",
+"tonotop",
 "sound"
 ],
 "breakdown": {
@@ -3697,10 +3606,10 @@
 "methods": [],
 "hits": [
 "Speech production",
-"Acoustic",
 "acoustic",
-"speech",
+"Acoustic",
 "adults",
+"speech",
 "Speech"
 ],
 "breakdown": {
@@ -3735,8 +3644,8 @@
 "methods": [],
 "hits": [
 "pure-tone",
-"Auditory",
 "auditory",
+"Auditory",
 "cochlea",
 "speech",
 "Speech",
@@ -3849,8 +3758,8 @@
 ],
 "methods": [],
 "hits": [
-"acoustic",
 "rhythmic",
+"acoustic",
 "speech",
 "rhythm",
 "pitch",
@@ -3896,9 +3805,9 @@
 "Participants",
 "pure tones",
 "Listeners",
-"Auditory",
-"auditory",
 "acoustic",
+"auditory",
+"Auditory",
 "timbre",
 "sounds",
 "sound",
@@ -3938,8 +3847,8 @@
 "listening",
 "auditory",
 "tonotop",
-"humans",
 "sounds",
+"humans",
 "sound",
 "Sound",
 "bats"
@@ -3974,9 +3883,9 @@
 ],
 "methods": [],
 "hits": [
+"hearing",
 "cochlea",
 "infants",
-"hearing",
 "speech",
 "sound"
 ],
@@ -4011,11 +3920,11 @@
 "methods": [],
 "hits": [
 "auditory",
+"hearing",
 "cochlea",
 "infants",
-"hearing",
-"speech",
-"sounds"
+"sounds",
+"speech"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4122,8 +4031,8 @@
 ],
 "methods": [],
 "hits": [
-"listening",
 "listeners",
+"listening",
 "hearing",
 "speech",
 "Speech"
@@ -4158,13 +4067,13 @@
 ],
 "methods": [],
 "hits": [
-"Listeners",
 "listeners",
+"Listeners",
 "auditory",
 "sounds",
 "sound",
-"tones",
-"human"
+"human",
+"tones"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4201,10 +4110,10 @@
 ],
 "methods": [],
 "hits": [
-"auditory",
 "patients",
-"cochlea",
+"auditory",
 "hearing",
+"cochlea",
 "mice"
 ],
 "breakdown": {
@@ -4240,8 +4149,8 @@
 "listening",
 "Acoustic",
 "infants",
-"speech",
-"sounds"
+"sounds",
+"speech"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4276,8 +4185,8 @@
 "listening",
 "auditory",
 "hearing",
-"speech",
 "adults",
+"speech",
 "Speech"
 ],
 "breakdown": {
@@ -4316,11 +4225,11 @@
 "methods": [],
 "hits": [
 "auditory",
-"cochlea",
 "hearing",
+"cochlea",
 "Cochlea",
-"Mouse",
-"human"
+"human",
+"Mouse"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4352,12 +4261,12 @@
 ],
 "methods": [],
 "hits": [
-"listening",
 "listeners",
+"listening",
 "auditory",
 "hearing",
-"speech",
 "prosod",
+"speech",
 "human"
 ],
 "breakdown": {
@@ -4392,8 +4301,8 @@
 "Drosophila",
 "rhythmic",
 "rhythms",
-"rhythm",
-"adults"
+"adults",
+"rhythm"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -4553,86 +4462,6 @@
 "vocalisations": 1.6
 }
 },
-"doi:10.64898/2026.11.25.769311": {
-"id": "doi:10.64898/2026.11.25.769311",
-"doi": "10.64898/2026.11.25.769311",
-"pmid": null,
-"title": "Altered ultrasonic vocalizations in mouse models of FOXG1 syndrome",
-"authors": "Abdavinejad S, Shin D, Kwak E, Hwang H, Jeon S, Maltbie P, Lee S, Dent ML, Duvvuru V.",
-"abstract": "FOXG1 syndrome is a severe neurodevelopmental disorder with communication impairment as a defining clinical feature, yet vocal behavior has not been characterized in animal models of FOXG1. We examined neonatal ultrasonic vocalizations in two mouse models that disrupt Foxg1 in distinct developmental and cellular contexts: a NEX-Cre-driven conditional heterozygous model targeting postmitotic cortical and hippocampal excitatory neurons, and a W300X/+ knock-in model carrying a patient derived truncating mutation at the endogenous Foxg1 locus. Vocalizations were recorded at postnatal day 7 and analyzed for call number, duration, frequency range, and repertoire composition. The two models exhibited distinct vocal phenotypes. Conditional heterozygous mice produced longer calls while total vocal output, frequency range, and repertoire composition were preserved. In contrast, W300X/+ mice produced shorter calls, showed a significant shift in repertoire composition, and a non-significant trend toward reduced vocal output. The effect of genotype on call duration differed significantly between models, demonstrating opposing effects on temporal vocal structure. Frequency range was not significantly altered by genotype in either model, although sex was associated with frequency range in the conditional heterozygous cohort. These findings provide the first evidence that Foxg1 disruption alters neonatal vocal behavior and show that the resulting phenotype depends on the developmental, cellular, and molecular context of the mutation. Neonatal vocalizations therefore provide a sensitive behavioral readout for distinguishing functional consequences of disease relevant FOXG1 perturbations.",
-"date": "2026-11-26",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.25.769311",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-27",
-"jgroup": null,
-"score": 11.04,
-"topics": [
-"vocalisations"
-],
-"species": [
-"rodent"
-],
-"methods": [],
-"hits": [
-"ultrasonic vocali",
-"vocal behavior",
-"vocalization",
-"Vocalization",
-"mice"
-],
-"breakdown": {
-"vocalisations": 9.6
-}
-},
-"doi:10.64898/2026.11.25.769094": {
-"id": "doi:10.64898/2026.11.25.769094",
-"doi": "10.64898/2026.11.25.769094",
-"pmid": null,
-"title": "Auditory cortical population codes for pitch are cue dependent",
-"authors": "Tarka VM, Gaucher Q, King AJ, Willmore BD, Walker KM.",
-"abstract": "Pitch provides a powerful example of perceptual invariance, enabling us to recognize the same melody across different instruments. The fundamental frequency (F0) at which a pitch is heard can be derived from either the harmonic spacing of frequency components (“spectral” cues), the waveform periodicity (“temporal” cues), or both. It is unclear whether population codes for F0 in auditory cortex are invariant across these acoustic cue classes. We addressed this question by training a linear decoder to predict F0 from the spiking responses of 1085 neurons in ferret primary auditory cortex to 10 sound types varying in their spectral and temporal composition. F0 could be decoded accurately when trained and tested on any individual sound type. However, decoding performance generalised well across sounds only if they contained the same class of pitch cue, and poorly between complex sounds and pure tones. Onset and offset responses carried different information about the F0 of complex sounds. Finally, approximately 20 neurons were sufficient to decode F0, but F0 information was widely distributed across the neural population. These findings show that F0 is represented in primary auditory cortex in cue-dependent, temporally multiplexed subspaces, with sparse pitch representations embedded in a distributed, robust population code.",
-"date": "2026-11-26",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.25.769094",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-27",
-"jgroup": null,
-"score": 11.0,
-"topics": [
-"auditory"
-],
-"species": [
-"other"
-],
-"methods": [
-"single_unit"
-],
-"hits": [
-"pure tones",
-"Auditory",
-"auditory",
-"acoustic",
-"spiking",
-"ferret",
-"melody",
-"sounds",
-"sound",
-"pitch",
-"Pitch"
-],
-"breakdown": {
-"auditory": 9.0
-}
-},
 "doi:10.64898/2026.11.30.770224": {
 "id": "doi:10.64898/2026.11.30.770224",
 "doi": "10.64898/2026.11.30.770224",
@@ -4699,10 +4528,10 @@
 ],
 "hits": [
 "pure tone",
-"Hearing",
 "hearing",
-"recall",
+"Hearing",
 "lesion",
+"recall",
 "Human"
 ],
 "breakdown": {
@@ -4819,11 +4648,11 @@
 "hits": [
 "inferior colliculus",
 "Inferior Colliculus",
-"Auditory",
-"auditory",
 "acoustic",
-"cochlea",
+"auditory",
+"Auditory",
 "hearing",
+"cochlea",
 "mice"
 ],
 "breakdown": {
@@ -4856,8 +4685,8 @@
 "hits": [
 "inferior colliculus",
 "auditory",
-"mouse",
-"sound"
+"sound",
+"mouse"
 ],
 "breakdown": {
 "auditory": 9.0
@@ -5008,12 +4837,12 @@
 "eeg_meg"
 ],
 "hits": [
-"memories",
 "sequence",
+"memories",
 "rhythms",
+"Recall",
 "memory",
 "recall",
-"Recall",
 "Memory",
 "human",
 "MEG"
@@ -5052,11 +4881,11 @@
 "hits": [
 "neural tracking",
 "listening",
-"auditory",
 "rhythmic",
-"rhythms",
+"auditory",
 "musical",
 "Musical",
+"rhythms",
 "rhythm",
 "EEG"
 ],
@@ -5427,8 +5256,8 @@
 "cochlea",
 "Hearing",
 "speech",
-"humans",
-"Speech"
+"Speech",
+"humans"
 ],
 "breakdown": {
 "auditory": 7.5
@@ -5464,10 +5293,10 @@
 ],
 "methods": [],
 "hits": [
-"Auditory",
 "auditory",
-"Hearing",
+"Auditory",
 "hearing",
+"Hearing",
 "humans"
 ],
 "breakdown": {
@@ -5576,8 +5405,8 @@
 "hits": [
 "participants",
 "rhythm",
-"EEG",
-"TMS"
+"TMS",
+"EEG"
 ],
 "breakdown": {
 "auditory": 6.0
@@ -5612,8 +5441,8 @@
 ],
 "hits": [
 "Focused Ultrasound",
-"Auditory",
 "auditory",
+"Auditory",
 "tonotop",
 "mouse"
 ],
@@ -5713,9 +5542,9 @@
 "species": [],
 "methods": [],
 "hits": [
-"Acoustic",
-"auditory",
 "acoustic",
+"auditory",
+"Acoustic",
 "hearing",
 "sound"
 ],
@@ -5820,9 +5649,9 @@
 "methods": [],
 "hits": [
 "musical",
-"rhythm",
 "timbre",
 "melody",
+"rhythm",
 "pitch",
 "music",
 "Music"
@@ -5970,8 +5799,8 @@
 "eeg_meg"
 ],
 "hits": [
-"Musical",
 "musical",
+"Musical",
 "human",
 "EEG"
 ],
@@ -6005,9 +5834,9 @@
 "eeg_meg"
 ],
 "hits": [
-"rhythm",
-"Rhythm",
 "infant",
+"Rhythm",
+"rhythm",
 "EEG"
 ],
 "breakdown": {
@@ -6172,8 +6001,8 @@
 "delayed-match",
 "participants",
 "auditory",
-"recall",
 "memory",
+"recall",
 "Memory",
 "EEG"
 ],
@@ -6241,8 +6070,8 @@
 "hits": [
 "conspecific",
 "zebrafish",
-"Acoustic",
 "acoustic",
+"Acoustic",
 "memory"
 ],
 "breakdown": {
@@ -6325,10 +6154,10 @@
 "hits": [
 "vocalization",
 "intracranial",
-"recall",
+"Memory",
 "memory",
-"humans",
-"Memory"
+"recall",
+"humans"
 ],
 "breakdown": {
 "memory": 3.5,
@@ -6363,8 +6192,8 @@
 ],
 "hits": [
 "predictive processing",
-"listening",
 "surprisal",
+"listening",
 "auditory",
 "fMRI"
 ],
@@ -6410,9 +6239,9 @@
 "Computational model",
 "Focused Ultrasound",
 "memories",
+"Memory",
 "memory",
 "humans",
-"Memory",
 "BOLD"
 ],
 "breakdown": {
@@ -6488,12 +6317,12 @@
 "hits": [
 "single neurons",
 "listening",
-"auditory",
 "acoustic",
-"Hearing",
+"auditory",
 "hearing",
-"gerbil",
+"Hearing",
 "lesion",
+"gerbil",
 "sound"
 ],
 "breakdown": {
@@ -6567,8 +6396,8 @@
 "participants",
 "sequences",
 "auditory",
-"recall",
 "memory",
+"recall",
 "mouse"
 ],
 "breakdown": {
@@ -6719,8 +6548,8 @@
 "eeg_meg"
 ],
 "hits": [
-"Sequences",
 "sequences",
+"Sequences",
 "adults",
 "ERP"
 ],
@@ -6790,8 +6619,8 @@
 "fmri"
 ],
 "hits": [
-"recollection",
 "Participants",
+"recollection",
 "Memories",
 "memories",
 "memory",
@@ -6825,8 +6654,8 @@
 "species": [],
 "methods": [],
 "hits": [
-"conspecific",
 "Conspecific",
+"conspecific",
 "sequence"
 ],
 "breakdown": {
@@ -6867,8 +6696,8 @@
 "fmri"
 ],
 "hits": [
-"Serial order",
 "participants",
+"Serial order",
 "memory",
 "Memory",
 "fMRI"
@@ -6907,11 +6736,11 @@
 "hits": [
 "vocalization",
 "Participants",
+"listeners",
 "listening",
 "Listening",
-"listeners",
-"listener",
 "acoustic",
+"listener",
 "sounds"
 ],
 "breakdown": {
@@ -6952,8 +6781,8 @@
 "single-neuron",
 "sequentially",
 "sequential",
-"memories",
 "sequence",
+"memories",
 "mice"
 ],
 "breakdown": {
@@ -7017,8 +6846,8 @@
 "species": [],
 "methods": [],
 "hits": [
-"Acoustic",
 "acoustic",
+"Acoustic",
 "auditory"
 ],
 "breakdown": {
@@ -7221,8 +7050,8 @@
 "methods": [],
 "hits": [
 "participants",
-"Sound",
-"sound"
+"sound",
+"Sound"
 ],
 "breakdown": {
 "auditory": 6.0
@@ -7263,7 +7092,7 @@
 "pmid": "43234275",
 "title": "Hippocampal patterns and associative memory: Distinct intracranial EEG temporal encoding patterns support memory.",
 "authors": "Xue AM, Hsu S, LaRocque KF, Raccah O, Gonzalez A, Parvizi J, Wagner AD.",
-"abstract": "Episodic memory depends on neural representations encoded in the hippocampus. Experimental and computational evidence suggests that the hippocampus encodes pattern-separated representations that support later recall of episodic event elements. While extant data in humans predominantly focus on assaying the relationship between the similarity of spatial neural patterns at encoding and later memory performance, similarity of neural patterns in the temporal domain may also reveal encoding computations predictive of future memory. To examine how the similarity among temporal patterns of hippocampal activity during encoding relates to later episodic retrieval (associative cued recall and recognition memory), hippocampal activity was recorded from human participants (n=7) with implanted intracranial electrodes while they encoded arbitrary (A-B) paired-associates. Subsequent memory analyses first revealed that hippocampal high-frequency broadband power (HFB; 70-180Hz) was linked to a graded increase in memory strength; HFB power was greater during the encoding of pairs later correctly recalled relative to events later recognized and was lowest for events later forgotten. Second, and critically, subsequent memory analyses further revealed that more distinctive temporal patterns in the hippocampus during encoding -- indexed by the similarity of the HFB time series elicited by a given event to that elicited by other events -- were associated with superior subsequent memory performance. Finally, exploratory analyses revealed stimulus category effects on hippocampal HFB power during encoding and retrieval cuing. These results suggest that the temporal distinctiveness of hippocampal traces during encoding is important for subsequent retrieval of episodic event elements, consistent with theories that posit that pattern separation facilitates future remembering.",
+"abstract": "Episodic memory depends on neural representations encoded in the hippocampus. Experimental and computational evidence suggests that the hippocampus encodes pattern-separated representations that support later recall of episodic event elements. While extant data in humans predominantly focus on assaying the relationship between the similarity of spatial neural patterns at encoding and later memory performance, similarity of neural patterns in the temporal domain may also reveal encoding computations predictive of future memory. To examine how the similarity among temporal patterns of hippocampal activity during encoding relates to later episodic retrieval (associative cued recall and recognition memory), hippocampal activity was recorded from human participants (n = 7) with implanted intracranial electrodes while they encoded arbitrary (A-B) paired-associates. Subsequent memory analyses first revealed that hippocampal high-frequency broadband power (HFB; 70-180Hz) was linked to a graded increase in memory strength; HFB power was greater during the encoding of pairs later correctly recalled relative to events later recognized and was lowest for events later forgotten. Second, and critically, subsequent memory analyses further revealed that more distinctive temporal patterns in the hippocampus during encoding -- indexed by the similarity of the HFB time series elicited by a given event to that elicited by other events -- were associated with superior subsequent memory performance. Finally, exploratory analyses revealed stimulus category effects on hippocampal HFB power during encoding and retrieval cuing. These results suggest that the temporal distinctiveness of hippocampal traces during encoding is important for subsequent retrieval of episodic event elements, consistent with theories that posit that pattern separation facilitates future remembering.",
 "date": "2026-12-23",
 "source": "Neuropsychologia",
 "journal_names": [
@@ -7291,8 +7120,8 @@
 ],
 "hits": [
 "intracranial",
-"recall",
 "memory",
+"recall",
 "humans",
 "EEG"
 ],
@@ -7407,8 +7236,8 @@
 ],
 "hits": [
 "auditory",
-"cochlea",
 "hearing",
+"cochlea",
 "spikes",
 "mice"
 ],
@@ -7569,8 +7398,8 @@
 "methods": [],
 "hits": [
 "auditory",
-"speech",
 "memory",
+"speech",
 "human"
 ],
 "breakdown": {
@@ -7611,8 +7440,8 @@
 ],
 "hits": [
 "chemogenetic",
-"DREADDs",
 "spiking",
+"DREADDs",
 "mice",
 "CNO"
 ],
@@ -7730,8 +7559,8 @@
 "computational model",
 "participants",
 "recollection",
-"recall",
 "memory",
+"recall",
 "Memory",
 "EEG"
 ],
@@ -7769,9 +7598,9 @@
 "fiber photometry",
 "chemogenetic",
 "optogenetic",
-"recall",
 "memory",
-"lesion"
+"lesion",
+"recall"
 ],
 "breakdown": {
 "optogenetics": 1.2,
@@ -7843,8 +7672,8 @@
 ],
 "hits": [
 "event-related potential",
-"auditory",
 "patients",
+"auditory",
 "oddball",
 "tones"
 ],
@@ -8057,8 +7886,8 @@
 ],
 "hits": [
 "memories",
-"adults",
 "recall",
+"adults",
 "fMRI"
 ],
 "breakdown": {
@@ -8097,8 +7926,8 @@
 "fmri"
 ],
 "hits": [
-"memories",
 "Children",
+"memories",
 "memory",
 "Memory",
 "fMRI"
@@ -8137,8 +7966,8 @@
 "participants",
 "melodies",
 "spiking",
-"speech",
-"lesion"
+"lesion",
+"speech"
 ],
 "breakdown": {
 "auditory": 3.0
@@ -8299,8 +8128,8 @@
 "hits": [
 "neural network model",
 "firing rates",
-"memories",
 "mnemonic",
+"memories",
 "memory"
 ],
 "breakdown": {
@@ -8378,8 +8207,8 @@
 "firing rates",
 "optogenetic",
 "memories",
-"recall",
 "memory",
+"recall",
 "mice"
 ],
 "breakdown": {
@@ -8637,8 +8466,8 @@
 ],
 "methods": [],
 "hits": [
-"chemogenetic",
 "Chemogenetic",
+"chemogenetic",
 "engram",
 "memory",
 "recall",
@@ -8867,8 +8696,8 @@
 "hits": [
 "optogenetic",
 "memories",
-"recall",
 "memory",
+"recall",
 "mouse"
 ],
 "breakdown": {
@@ -8946,47 +8775,6 @@
 ],
 "breakdown": {
 "predictive_coding": 4.8
-}
-},
-"doi:10.1016/j.neuropsychologia.2026.109629": {
-"id": "doi:10.1016/j.neuropsychologia.2026.109629",
-"doi": "10.1016/j.neuropsychologia.2026.109629",
-"pmid": "43098258",
-"title": "Disrupted event segmentation in amnestic mild cognitive impairment: Everyday memory and entorhinal correlates.",
-"authors": "Tseng YC, Chang YL.",
-"abstract": "Event segmentation-the parsing of continuous experience into meaningful temporal units-supports everyday memory. Although prior research has examined event segmentation and memory in healthy aging and very mild dementia, it remains unclear whether explicit segmentation performance in neuropsychologically characterized amnestic mild cognitive impairment (aMCI) is differentially related to distinct components of episodic memory, including immediate and delayed memory for event gist and specific details, and how it relates to broader cognitive abilities and medial temporal lobe integrity. Healthy older adults (HOA) and individuals with aMCI viewed a naturalistic video, completed immediate memory tests, and performed explicit event segmentation during a second viewing. Structural MRI was available for a subset of participants. Compared with HOA, individuals with aMCI identified fewer event boundaries and showed lower agreement with a young-adult normative pattern. Segmentation agreement was associated with memory and working memory/executive composites in pooled analyses; within-group models were nonsignificant, and pooled associations may reflect group differences. After correction for multiple comparisons, lower segmentation agreement was associated with poorer one-day delayed detail recall in the aMCI group. Both groups showed better recognition of non-boundary than boundary objects, and better temporal order memory for across-event than within-event pairs. In the MRI subset, greater left entorhinal cortical thickness was associated with higher segmentation agreement, whereas hippocampal volume and parahippocampal cortical thickness were not. These findings identify altered explicit segmentation performance in aMCI and associations with broader cognitive functioning, delayed memory for event details, and entorhinal cortical integrity, although their causal organization remains unresolved.",
-"date": "2026-11-26",
-"source": "Neuropsychologia",
-"journal_names": [
-"Neuropsychologia",
-"Neuropsychologia",
-"Neuropsychologia"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1016/j.neuropsychologia.2026.109629",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-27",
-"jgroup": "cognitive",
-"score": 6.0,
-"topics": [
-"memory",
-"sequences"
-],
-"species": [
-"human"
-],
-"methods": [],
-"hits": [
-"temporal order",
-"participants",
-"recall",
-"memory"
-],
-"breakdown": {
-"memory": 3.5,
-"sequences": 1.3
 }
 },
 "doi:10.64898/2026.11.30.770335": {
@@ -9126,8 +8914,8 @@
 ],
 "hits": [
 "memory",
-"human",
-"voxel"
+"voxel",
+"human"
 ],
 "breakdown": {
 "memory": 2.8
@@ -9157,8 +8945,8 @@
 "species": [],
 "methods": [],
 "hits": [
-"channelrhodopsin",
 "Channelrhodopsin",
+"channelrhodopsin",
 "optogenetic"
 ],
 "breakdown": {
@@ -9424,9 +9212,9 @@
 "methods": [],
 "hits": [
 "auditory",
-"sounds",
+"Memory",
 "memory",
-"Memory"
+"sounds"
 ],
 "breakdown": {
 "auditory": 3.0,
@@ -9540,6 +9328,44 @@
 ],
 "breakdown": {
 "sequences": 2.6
+}
+},
+"doi:10.1016/j.bbr.2026.116638": {
+"id": "doi:10.1016/j.bbr.2026.116638",
+"doi": "10.1016/j.bbr.2026.116638",
+"pmid": "43241890",
+"title": "Comparing Cerebellar Non-invasive Brain Stimulation Protocols During Online Motor Sequence Learning: A Pilot Study.",
+"authors": "Melo L, Baltar A, Shirahige L, Frese A, Mello M, Albuquerque R, Nitsche MA, Monte-Silva K.",
+"abstract": "Background Motor sequence learning plays an important role in numerous daily activities. Cerebellar repetitive transcranial magnetic stimulation (crTMS) and cerebellar transcranial direct current stimulation (ctDCS) are the most commonly used non-invasive techniques to modulate cerebellar activity, yet their effects on motor performance and sequence learning remain inconsistent. Objective We explored the effects of different crTMS and ctDCS protocols on motor sequence learning using the serial reaction time task (SRTT). Methods Eighteen healthy, right-handed subjects were recruited for this single-blind, sham-controlled crossover pilot study, and 17 were analyzed (9 females, mean age 24.88 ± 2.62 years). ctDCS (cathodal, anodal, and sham) and crTMS (1Hz, 10Hz, and sham) were applied over the left cerebellar hemisphere during the SRTT in six counterbalanced sessions separated by at least seven days. Data were analyzed with linear mixed-effects models using all observed data, with complete-case sensitivity analyses. Results Sequence-specific learning and general speeding indices did not differ across stimulation conditions. In block-level comparisons, no active protocol differed from sham after correction for multiple comparisons; the largest difference, faster responses during 10Hz crTMS in sequenced Block 5, was not robust to a complete-case sensitivity analysis. No consistent stimulation effects were observed for accuracy. Conclusion These exploratory findings do not support the modulatory effect of cerebellar NIBS on online motor sequence learning. The results should be interpreted as hypothesis-generating rather than confirmatory and may inform the design of larger controlled studies to clarify whether, and under which conditions, cerebellar stimulation can influence motor sequence learning.",
+"date": "2026-12-25",
+"source": "Behavioural Brain Research",
+"journal_names": [
+"Behavioural brain research",
+"Behav Brain Res",
+"Behav Brain Res"
+],
+"kind": "journal",
+"url": "https://doi.org/10.1016/j.bbr.2026.116638",
+"institution": "",
+"published_doi": null,
+"pubtype": "review",
+"first_seen": "2026-12-27",
+"jgroup": "animal",
+"score": 5.7,
+"topics": [
+"sequences"
+],
+"species": [],
+"methods": [
+"perturbation"
+],
+"hits": [
+"transcranial magnetic",
+"sequence",
+"Sequence"
+],
+"breakdown": {
+"sequences": 5.2
 }
 },
 "doi:10.64898/2026.11.10.765481": {
@@ -9724,42 +9550,6 @@
 "auditory": 3.0
 }
 },
-"doi:10.64898/2026.11.23.768703": {
-"id": "doi:10.64898/2026.11.23.768703",
-"doi": "10.64898/2026.11.23.768703",
-"pmid": null,
-"title": "Representational geometry shapes noise-driven working memory errors",
-"authors": "Alleman M, Panichello MF, Buschman TJ, Johnston WJ.",
-"abstract": "Humans and other animals have strictly limited working memory capacity. When asked to recall one or more presented items after a delay period, subjects will occasionally recall an apparently random item: a \"guess'' response. Where do these guesses come from? Using electrophysiological recordings from across monkey neocortex during the performance of a color working memory task, we show that the neural correlates of guess responses emerge during the memory delay -- and that variable encoding precision makes guesses more likely, especially in one of our two animals. If guess responses emerge due to noise, we hypothesize that the detailed neural population geometry for color should shape the distribution of behavioral responses. We confirm this hypothesis by showing that the representational geometry specific to each animal is consistent with their idiosyncratic patterns of errors. Despite the often assumed robustness of neural population representations, noise appears to be a key bottleneck on the reliability of working memory.",
-"date": "2026-11-26",
-"source": "bioRxiv",
-"journal_names": [],
-"kind": "preprint",
-"url": "https://doi.org/10.64898/2026.11.23.768703",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-27",
-"jgroup": null,
-"score": 5.6,
-"topics": [
-"memory"
-],
-"species": [
-"other_nhp",
-"human"
-],
-"methods": [],
-"hits": [
-"recall",
-"Humans",
-"memory",
-"monkey"
-],
-"breakdown": {
-"memory": 3.5
-}
-},
 "doi:10.64898/2026.11.25.769023": {
 "id": "doi:10.64898/2026.11.25.769023",
 "doi": "10.64898/2026.11.25.769023",
@@ -9824,8 +9614,8 @@
 ],
 "methods": [],
 "hits": [
-"Optogenetic",
 "optogenetic",
+"Optogenetic",
 "mice"
 ],
 "breakdown": {
@@ -9862,8 +9652,8 @@
 ],
 "methods": [],
 "hits": [
-"Optogenetic",
 "optogenetic",
+"Optogenetic",
 "mice"
 ],
 "breakdown": {
@@ -10092,8 +9882,8 @@
 "hits": [
 "single-neuron",
 "monkeys",
-"rhesus",
-"memory"
+"memory",
+"rhesus"
 ],
 "breakdown": {
 "memory": 0.7
@@ -10205,9 +9995,9 @@
 "hits": [
 "Consolidation",
 "consolidation",
-"recall",
-"memory",
 "adults",
+"memory",
+"recall",
 "Memory"
 ],
 "breakdown": {
@@ -10284,8 +10074,8 @@
 "hits": [
 "patients",
 "memory",
-"voxel",
-"sound"
+"sound",
+"voxel"
 ],
 "breakdown": {
 "auditory": 1.5,
@@ -10506,8 +10296,8 @@
 ],
 "hits": [
 "Participants",
-"Auditory",
 "auditory",
+"Auditory",
 "sounds",
 "EEG"
 ],
@@ -10580,8 +10370,8 @@
 ],
 "hits": [
 "computational model",
-"nonhuman primates",
 "prediction errors",
+"nonhuman primates",
 "Human",
 "EEG"
 ],
@@ -10871,8 +10661,8 @@
 ],
 "hits": [
 "calcium imaging",
-"rhythm",
 "memory",
+"rhythm",
 "Memory"
 ],
 "breakdown": {
@@ -10983,8 +10773,8 @@
 "eeg_meg"
 ],
 "hits": [
-"humans",
 "memory",
+"humans",
 "EEG"
 ],
 "breakdown": {
@@ -11100,8 +10890,8 @@
 "eeg_meg"
 ],
 "hits": [
-"humans",
 "memory",
+"humans",
 "EEG"
 ],
 "breakdown": {
@@ -11176,8 +10966,8 @@
 "hits": [
 "auditory",
 "hearing",
-"recall",
 "Humans",
+"recall",
 "Mice"
 ],
 "breakdown": {
@@ -11294,8 +11084,8 @@
 ],
 "hits": [
 "Chemogenetic",
-"optogenetic",
-"Single-cell"
+"Single-cell",
+"optogenetic"
 ],
 "breakdown": {
 "optogenetics": 1.2,
@@ -11749,8 +11539,8 @@
 "methods": [],
 "hits": [
 "children",
-"recall",
-"memory"
+"memory",
+"recall"
 ],
 "breakdown": {
 "memory": 3.5
@@ -11857,8 +11647,8 @@
 ],
 "hits": [
 "Human",
-"fMRI",
-"belt"
+"belt",
+"fMRI"
 ],
 "breakdown": {
 "auditory": 1.5
@@ -12148,8 +11938,8 @@
 "hits": [
 "recurrent neural network",
 "rhythmic",
-"rhythm",
-"adults"
+"adults",
+"rhythm"
 ],
 "breakdown": {
 "auditory": 3.0
@@ -12222,8 +12012,8 @@
 ],
 "methods": [],
 "hits": [
-"Photostimulat",
 "photostimulat",
+"Photostimulat",
 "chemogenetic",
 "optogenetic",
 "rats"
@@ -12997,8 +12787,8 @@
 "sequential",
 "macaques",
 "monkeys",
-"memory",
-"Humans"
+"Humans",
+"memory"
 ],
 "breakdown": {
 "memory": 0.7,
@@ -13114,8 +12904,8 @@
 ],
 "hits": [
 "Bayesian model",
-"recall",
-"memory"
+"memory",
+"recall"
 ],
 "breakdown": {
 "memory": 3.5
@@ -13352,8 +13142,8 @@
 "methods": [],
 "hits": [
 "speech production",
-"speech",
-"adults"
+"adults",
+"speech"
 ],
 "breakdown": {
 "auditory": 1.5,
@@ -13388,82 +13178,6 @@
 "hits": [
 "memory",
 "EEG"
-],
-"breakdown": {
-"memory": 2.8
-}
-},
-"doi:10.64898/2026.11.23.768383": {
-"id": "doi:10.64898/2026.11.23.768383",
-"doi": "10.64898/2026.11.23.768383",
-"title": "Presynaptic inhibition switches hippocampal mossy fiber computations and limits vesicle pool plasticity",
-"authors": "Lin, P.; Okamoto, Y.; Tavakoli, M. R.; Danzl, J. G.; Jonas, P.; Lichter, K.",
-"abstract": "Hippocampal mossy fiber synapses act as powerful teacher synapses in CA3 memory networks, yet how their detonation properties are regulated remains unclear. Combining presynaptic and paired recordings, electron and expansion microscopy, and optogenetic stimulation in mouse hippocampal slices, we show that both exogenously applied baclofen and {gamma}-aminobutyric acid (GABA) synaptically released from inhibitory interneurons control transmission and plasticity at hippocampal mossy fiber synapses via presynaptic GABAB receptors. Presynaptic inhibition markedly changes the computational properties of the synapse, switching it from a detonation into a subdetonation mode. Powerful modulation is enabled by a combination of effects on release probability, mediated by the suppression of presynaptic Ca2+ inflow, and on the readily releasable vesicle pool, associated with a reduced number and increased dispersion of docked synaptic vesicles at the ultrastructural level. Synaptically released GABA reverses established post-tetanic potentiation, suggesting interference with vesicle storage mechanisms potentially underlying short-term memory (\"vesicle pool engram\"). Our results reveal a previously unrecognized inhibitory-excitatory interaction at a central excitatory synapse, in which presynaptic inhibition both sets the computational properties of transmission and limits the persistence of vesicle pool engrams. (181 words) TeaserGABAergic control at mossy fiber synapses tunes detonation and limits vesicle pool plasticity in hippocampal memory circuits",
-"date": "2026-11-26",
-"source": "bioRxiv",
-"kind": "preprint",
-"url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768383v1",
-"institution": "Institute of Science and Technology Austria",
-"published_doi": null,
-"pubtype": "new results",
-"first_seen": "2026-11-26",
-"jgroup": null,
-"score": 3.79,
-"topics": [
-"optogenetics",
-"memory"
-],
-"species": [
-"rodent"
-],
-"methods": [],
-"hits": [
-"optogenetic",
-"engrams",
-"engram",
-"memory",
-"mouse"
-],
-"breakdown": {
-"optogenetics": 1.2,
-"memory": 2.1
-}
-},
-"doi:10.1016/j.neuroscience.2026.11.051": {
-"id": "doi:10.1016/j.neuroscience.2026.11.051",
-"doi": "10.1016/j.neuroscience.2026.11.051",
-"pmid": "43098339",
-"title": "Frequency-dependent effects of transcranial alternating current stimulation on working memory and medial prefrontal cortex integrity in an ICV-STZ rat model of AD-like cognitive impairment.",
-"authors": "Jabbari F, Zarifkar A, Namavar MR, Zarifkar AH.",
-"abstract": "Working memory impairment is a central cognitive deficit in Alzheimer's disease (AD). In recent years, non-invasive brain stimulation techniques, particularly transcranial electrical stimulation (tES), have attracted considerable attention as potential tools for cognitive enhancement. While transcranial direct current stimulation (tDCS) has been widely investigated, transcranial alternating current stimulation (tACS) may offer additional advantages through frequency-specific modulation of neural oscillations. However, its effects in AD remain insufficiently understood. In the present study, we evaluated the behavioral and structural effects of low- and high-frequency tACS in comparison with anodal tDCS on working memory in both healthy rats and in an ICV-STZ rat model of AD-like cognitive impairment. Male Sprague Dawley rats received intracerebroventricular injections of STZ (3 mg/kg) on days 1 and 3, followed by seven consecutive days of tES. Cognitive performance was assessed using the eight-arm radial maze and novel object recognition tests. Structural alterations in the medial prefrontal cortex (mPFC) were examined using stereological techniques. Both tACS and tDCS significantly improved working memory performance in STZ-treated rats. High-frequency tACS enhanced recognition memory, whereas low-frequency stimulation reduced both working and reference memory errors. These behavioral improvements were accompanied by preservation of mPFC structure. Overall, the findings suggest that frequency-specific tACS particularly at lower frequencies may have potential for further investigation as a neuromodulatory approach for STZ-associated cognitive impairment.",
-"date": "2026-11-26",
-"source": "Neuroscience",
-"journal_names": [
-"Neuroscience",
-"Neuroscience",
-"Neuroscience"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1016/j.neuroscience.2026.11.051",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-27",
-"jgroup": "systems",
-"score": 3.79,
-"topics": [
-"memory"
-],
-"species": [
-"rodent"
-],
-"methods": [
-"perturbation"
-],
-"hits": [
-"memory",
-"tDCS",
-"rat"
 ],
 "breakdown": {
 "memory": 2.8
@@ -13708,8 +13422,8 @@
 "modelling"
 ],
 "hits": [
-"deep network",
 "participants",
+"deep network",
 "rhythms",
 "EEG"
 ],
@@ -13745,8 +13459,8 @@
 "methods": [],
 "hits": [
 "auditory",
-"human",
 "sound",
+"human",
 "mice"
 ],
 "breakdown": {
@@ -13891,9 +13605,9 @@
 ],
 "methods": [],
 "hits": [
-"human",
 "sound",
-"pitch"
+"pitch",
+"human"
 ],
 "breakdown": {
 "auditory": 3.0
@@ -14106,8 +13820,8 @@
 "species": [],
 "methods": [],
 "hits": [
-"rhythmic",
 "memories",
+"rhythmic",
 "auditory"
 ],
 "breakdown": {
@@ -14518,8 +14232,8 @@
 "hits": [
 "Channelrhodopsin",
 "memory",
-"ChR2",
-"mice"
+"mice",
+"ChR2"
 ],
 "breakdown": {
 "optogenetics": 2.4,
@@ -15267,40 +14981,6 @@
 "optogenetics": 2.4
 }
 },
-"doi:10.1038/s42256-026-01332-7": {
-"id": "doi:10.1038/s42256-026-01332-7",
-"doi": "10.1038/s42256-026-01332-7",
-"title": "A measurement noise scaling law for cellular representation learning",
-"authors": "Gowri, Gokul; Sadalski, Igor; Raviv, Dan; Yin, Peng; Rosenfeld, Jonathan; Klein, Allon",
-"abstract": "Abstract Large genomic and imaging datasets can be used to train models that learn meaningful representations of cellular systems. Across domains, model performance improves predictably with dataset size and compute budget, providing a basis for allocating data and computation. Scientific data, however, are also limited by noise arising from factors such as molecular undersampling, sequencing errors and image resolution. Here we introduce mutual information with auxiliary signals as a metric of representation model performance and study its scaling with noise. By fitting more than 2,000 representation learning models across three data modalities (gene expression, sequence and image data), we show that noise defines a distinct axis along which performance improves. Noise scaling follows a logarithmic law. We derive the law from a model of noise propagation, and use it to define noise sensitivity and model capacity as benchmarking metrics. We show that protein-sequence representations tolerate error rates in modern sequencing data, whereas single-cell transcriptomic models remain noise limited at current measurement signal-to-noise ratio levels. Within transcriptomic cell-state representation learning models, we find that transformer-based models are more noise robust but less performant than variational autoencoders. Noise scaling metrics may support future model evaluation and experimental design.",
-"date": "2026-11-26",
-"source": "Nature Machine Intelligence",
-"journal_names": [
-"Nature Machine Intelligence"
-],
-"kind": "journal",
-"url": "https://doi.org/10.1038/s42256-026-01332-7",
-"institution": "",
-"published_doi": null,
-"pubtype": "",
-"first_seen": "2026-11-26",
-"jgroup": "computational",
-"score": 3.3,
-"topics": [
-"sequences"
-],
-"species": [],
-"methods": [
-"single_unit"
-],
-"hits": [
-"single-cell",
-"sequence"
-],
-"breakdown": {
-"sequences": 1.3
-}
-},
 "doi:10.64898/2026.11.25.769229": {
 "id": "doi:10.64898/2026.11.25.769229",
 "doi": "10.64898/2026.11.25.769229",
@@ -15653,8 +15333,8 @@
 ],
 "methods": [],
 "hits": [
-"Memory",
 "memory",
+"Memory",
 "rats",
 "Cat"
 ],
@@ -16079,6 +15759,40 @@
 "auditory": 1.5
 }
 },
+"doi:10.64898/2026.12.17.774449": {
+"id": "doi:10.64898/2026.12.17.774449",
+"doi": "10.64898/2026.12.17.774449",
+"title": "Visual degradation shapes the temporal dynamics of audiovisual word matching: An ERP and decoding study",
+"authors": "Xin, Y.; An, Q.; Cong, F.; Luo, W.; zhang, g.",
+"abstract": "Audiovisual word matching requires perceptual identification of written words and evaluation of their relationship to speech, yet how visual degradation influences these processes over time remains unclear. We used event-related potentials (ERPs) and multivariate pattern analysis (MVPA) to examine visual blur and semantic congruency in an audiovisual word-matching task. Twenty-seven adults (12 males; 21.6 plus-or-minus sign 1.98 years old) judged whether spoken and written Chinese words matched in meaning, with written words presented at four Gaussian blur levels (SD = 0, 25, 36, and 50). The behavioral results revealed that increasing blur reduced accuracy and slowed responses, with significant interactions between blur and congruency in both measures. ERP analyses revealed significant main effects of blur level on N170 and P2 amplitudes, with clear words eliciting a more negative N170 and a more positive P2 than blurred words. N400 and late positive potential (LPP) amplitudes showed significant main effects of both factors and interactions between them. Four-class decoding distinguished blur levels from approximately 106 to 800 ms in both matching and mismatching conditions. Pairwise decoding distinguished clear from blurred words from approximately 106-127 ms, while slight versus moderate blur first exceeded chance around 269 ms. Above-chance congruency decoding extended from approximately 392, 453, and 616 ms to 800 ms for clear, slightly blurred, and moderately blurred words, respectively. Under severe blur, no such interval was detected within 800 ms. Consistent with the bimodal interactive activation model, these findings suggest that visual degradation affects early processing of written input and constrains its subsequent comparison with spoken words. Keywords: Audiovisual word matching; Visual degradation; Semantic congruency; ERPs; MVPA; Bimodal interactive activation model",
+"date": "2026-12-26",
+"source": "bioRxiv",
+"kind": "preprint",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774449v1",
+"institution": "Institute of Psychological and Brain Sciences, Liaoning Normal University, Dalian, Liaoning, China",
+"published_doi": null,
+"pubtype": "confirmatory results",
+"first_seen": "2026-12-27",
+"jgroup": null,
+"score": 3.12,
+"topics": [
+"auditory"
+],
+"species": [
+"human"
+],
+"methods": [
+"eeg_meg"
+],
+"hits": [
+"adults",
+"speech",
+"ERP"
+],
+"breakdown": {
+"auditory": 1.5
+}
+},
 "doi:10.64898/2026.11.21.768340": {
 "id": "doi:10.64898/2026.11.21.768340",
 "doi": "10.64898/2026.11.21.768340",
@@ -16384,8 +16098,8 @@
 "perturbation"
 ],
 "hits": [
-"rhythm",
 "lesion",
+"rhythm",
 "EEG"
 ],
 "breakdown": {
@@ -16453,9 +16167,9 @@
 "hits": [
 "electroencephalogra",
 "mnemonic",
+"Memory",
 "memory",
-"humans",
-"Memory"
+"humans"
 ],
 "breakdown": {
 "memory": 1.4
